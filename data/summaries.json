@@ -1668,6 +1668,27 @@
       },
       "updatedAt": "2026-11-19T08:28:38.807Z"
     },
+    "310881039": {
+      "id": 310881039,
+      "fullName": "veeso/termscp",
+      "text": "Es una herramienta de línea de comandos para gestionar archivos a distancia. Permite transferir y explorar archivos usando protocolos como SCP, SFTP, FTP y S3, además de ejecutar comandos en el sistema. Funciona en Windows, Linux, macOS y otros sistemas operativos.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "bo8hcr",
+        "readmeLength": 4259
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:17:45.742Z"
+    },
     "318279246": {
       "id": 318279246,
       "fullName": "CybercentreCanada/assemblyline",
@@ -2517,6 +2538,27 @@
         "readmeLength": 5101
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
+    },
+    "656227310": {
+      "id": 656227310,
+      "fullName": "darriousliu/PiPixiv",
+      "text": "Es una aplicación para Android, iOS, Windows, macOS y Linux que funciona como cliente de Pixiv. Permite leer y descargar ilustraciones y novelas, con funciones como traducción automática de texto mediante IA y gestión de cuentas múltiples. Útil para usuarios que quieren acceder a contenido de Pixiv en varios dispositivos sin usar el navegador web.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "y0ks6y",
+        "readmeLength": 3030
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:18:20.677Z"
     },
     "656923427": {
       "id": 656923427,
@@ -3900,6 +3942,28 @@
       },
       "updatedAt": "2026-11-25T08:56:07.772Z"
     },
+    "1105867170": {
+      "id": 1105867170,
+      "fullName": "maziggy/bambuddy",
+      "text": "Es un centro de comando autoalojado para impresoras Bambu Lab, funcionando sin depender de la nube. Permite gestionar impresoras desde una sola A1 hasta una granja completa, controlando el acceso por grupos y revisando trabajos antes de imprimir. Faltan_datos: true, ya que la documentación proporcionada no detalla todas las funciones específicas disponibles en la interfaz completa.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "in1wr9",
+        "readmeLength": 49890
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:17:24.167Z"
+    },
     "1107260015": {
       "id": 1107260015,
       "fullName": "elithom09/nds-what",
@@ -5067,6 +5131,49 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-21T07:24:52.488Z"
+    },
+    "1421555825": {
+      "id": 1421555825,
+      "fullName": "whovian64/pocket-native",
+      "text": "Es un proyecto que permite jugar videojuegos de Nintendo 3DS en consolas portátiles Linux y Android. Permite recompilar los juegos en tiempo de ejecución para mejorar el rendimiento en hardware como la R36S. Requiere que el usuario descargue sus propios juegos y no incluye datos precompilados ni shaders.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "bgt96x",
+        "readmeLength": 8313
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:19:06.619Z"
+    },
+    "1423733049": {
+      "id": 1423733049,
+      "fullName": "skrimby1/controlmole-3ds",
+      "text": "Es una aplicación y complemento para la consola Nintendo 3DS que limita el tiempo de juego. Permite establecer un límite diario y una hora de cama, además de mostrar puntuaciones diarias, gestionar juegos jugados y permitir personalizar al personaje. Útil para controlar cuánto tiempo se juega en la consola sin necesidad de un teléfono móvil.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "plugin"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1wl6an",
+        "readmeLength": 5384
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:19:31.097Z"
     },
     "1425852533": {
       "id": 1425852533,
@@ -6444,6 +6551,27 @@
       },
       "updatedAt": "2026-11-22T19:57:16.255Z"
     },
+    "1467898862": {
+      "id": 1467898862,
+      "fullName": "affemitwaffe091/ani3ds",
+      "text": "Es una aplicación de línea de comandos para la consola Nintendo New 3DS que permite buscar y ver animes. Permite seleccionar episodios, cambiar entre doblaje y subtítulos, y reproducir video con calidad hasta 720p usando el decodificador de hardware de la consola. Útil para ver contenido directamente en la consola sin necesidad de un ordenador o servidor.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "kijz1c",
+        "readmeLength": 5411
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:19:55.959Z"
+    },
     "1467986778": {
       "id": 1467986778,
       "fullName": "Smartdude400/flute-of-age-2ds",
@@ -6509,7 +6637,7 @@
     "1468159415": {
       "id": 1468159415,
       "fullName": "everythings-gonna-be-alright/moonlight360",
-      "text": "Es un cliente no oficial para transmitir juegos de PC a una consola Xbox 360 modificada. Permite jugar en 1080p a 60 fps con bajo retraso y controla el ordenador desde el mando de la consola. Requiere una consola con RGH/JTAG y un PC con Sunshine, Apollo o Vibeshine en la misma red.",
+      "text": "Es un cliente no oficial para transmitir juegos de PC a la consola Xbox 360 mediante la red. Permite jugar a 1080p a 60 cuadros por segundo con bajo retraso y controla el ordenador desde la consola usando ratón y teclado. Útil para jugar en la consola original sin necesidad de hardware moderno.",
       "detail": null,
       "kinds": [
         "app"
@@ -6517,7 +6645,7 @@
       "origin": "llm",
       "basis": {
         "description": "2jplur",
-        "readmeLength": 4868
+        "readmeLength": 7307
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -6525,7 +6653,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-25T21:53:01.697Z"
+      "updatedAt": "2026-11-28T20:22:19.738Z"
     },
     "1468192891": {
       "id": 1468192891,
@@ -6923,6 +7051,48 @@
       },
       "updatedAt": "2026-11-27T21:30:42.576Z"
     },
+    "1474875923": {
+      "id": 1474875923,
+      "fullName": "yousefnajjar101/retrobrew3ds",
+      "text": "Es una tienda de aplicaciones para consolas Nintendo 3DS y New 3DS que permite jugar juegos retro legales. Permite descargar juegos de consolas como Game Boy o SNES, gestionar una cola de descargas y actualizar versiones nuevas automáticamente. Útil para usuarios que quieren acceder a una gran colección de juegos retro sin necesidad de servidores externos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "113gyji",
+        "readmeLength": 5987
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:20:19.767Z"
+    },
+    "1475188933": {
+      "id": 1475188933,
+      "fullName": "syunnPC/wec7-for-3ds",
+      "text": "Es un proyecto independiente que permite ejecutar Windows Embedded Compact 7 en consolas Nintendo 3DS. Proporciona el código necesario para construir la imagen del sistema operativo y los scripts de compilación. Requiere herramientas específicas como Visual Studio 2008 y Platform Builder para su funcionamiento.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1em909i",
+        "readmeLength": 1441
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:21:54.525Z"
+    },
     "1475249843": {
       "id": 1475249843,
       "fullName": "Lesac20/devkit-online",
@@ -6941,6 +7111,48 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-28T08:02:01.007Z"
+    },
+    "1475443098": {
+      "id": 1475443098,
+      "fullName": "doctor-utsugi/smz3-universe",
+      "text": "Es una herramienta de seguimiento y generación de partidas para el juego Super Metroid en consolas como AYN Thor y Nintendo 3DS. Permite crear semillas de partida offline, gestionar hasta 32 partidas guardadas por dispositivo y aplicar reglas personalizadas como Map Rando o presets de carreras. Funciona en paralelo con el juego, mostrando en pantalla la ubicación del mapa, los ítems encontrados y los tiempos de las partidas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "iwe1re",
+        "readmeLength": 11231
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:20:45.286Z"
+    },
+    "1475501066": {
+      "id": 1475501066,
+      "fullName": "persluffy-cl/GoldenSun3D-mGBA3D",
+      "text": "Es un emulador de juegos de Game Boy Advance para la consola Nintendo 3DS que añade efectos de 3D estereoscópico. Permite jugar títulos como Golden Sun con fondos y personajes en capas a distinta profundidad, además de optimizaciones de velocidad y una edición especial con pantalla dividida para diálogos y menús. Está en fase beta y funciona con juegos de GBA y ediciones específicas de Golden Sun.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1sqpkpp",
+        "readmeLength": 14264
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-28T20:21:12.609Z"
     }
   }
 }

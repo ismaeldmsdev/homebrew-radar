@@ -2675,6 +2675,27 @@
       },
       "updatedAt": "2026-11-19T08:27:41.922Z"
     },
+    "699846531": {
+      "id": 699846531,
+      "fullName": "arianrhodsandlot/nostalgist",
+      "text": "Es una biblioteca de código abierto en JavaScript diseñada para que los desarrolladores ejecuten emuladores de consolas retro dentro de navegadores web. Permite lanzar juegos con el emulador RetroArch, guardar y cargar el estado de partida y personalizar configuraciones antes de iniciar. Está pensada específicamente para programadores que integran estas funciones en sus propios proyectos web.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "14je2ah",
+        "readmeLength": 2341
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:40:18.853Z"
+    },
     "702050953": {
       "id": 702050953,
       "fullName": "HelgeSverre/ollama-gui",
@@ -2998,6 +3019,27 @@
         "readmeLength": 8750
       },
       "updatedAt": "2026-11-19T08:24:51.773Z"
+    },
+    "828378090": {
+      "id": 828378090,
+      "fullName": "fadedled/seta-gx",
+      "text": "Seta GX es un emulador experimental de consola para la Wii. Permite ejecutar juegos de Sega Saturn con soporte para múltiples controles, archivos de disco y renderizado acelerado por hardware. Está diseñado para funcionar en sistemas de Wii mediante tarjetas SD o USB.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "ek80ua",
+        "readmeLength": 2382
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:40:41.821Z"
     },
     "834595923": {
       "id": 834595923,
@@ -5398,6 +5440,27 @@
       },
       "updatedAt": "2026-11-24T10:09:38.739Z"
     },
+    "1433354047": {
+      "id": 1433354047,
+      "fullName": "infosecanalyst-creator/exult-3ds",
+      "text": "Exult es un motor de videojuegos portado específicamente para la consola New Nintendo 3DS. Permite jugar a Ultima VII en ambas pantallas con interfaz dual, vista en 3D estereoscópica y controles adaptados al lápiz de la consola. El sistema permite instalar y actualizar el juego a través de Wi-Fi desde un ordenador Windows sin sacar la tarjeta SD.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1yxv4kg",
+        "readmeLength": 10224
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:43:54.929Z"
+    },
     "1433356643": {
       "id": 1433356643,
       "fullName": "infosecanalyst-creator/uqm-3ds",
@@ -6530,6 +6593,27 @@
       },
       "updatedAt": "2026-11-26T08:34:43.401Z"
     },
+    "1467217073": {
+      "id": 1467217073,
+      "fullName": "VanarTechlab/Hellspawn-Diablo-3DS",
+      "text": "Es un port gratuito del juego Diablo para la consola Nintendo 3DS, basado en DevilutionX y con modificaciones de Hellspawn. Permite jugar en pantalla dividida con el mundo en la parte superior y el panel de interfaz en la inferior, además de incluir misiones nuevas, cinemáticas y soporte para multijugador entre consolas. Requiere una 3DS con firmware personalizado y la copia de archivos propios de Blizzard para funcionar.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "gmzr2a",
+        "readmeLength": 2914
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:41:12.408Z"
+    },
     "1467690980": {
       "id": 1467690980,
       "fullName": "underplayer100/CyberSensation-3DS",
@@ -7013,7 +7097,7 @@
     "1474550806": {
       "id": 1474550806,
       "fullName": "TT-Emulator/TT-Emulator",
-      "text": "Es una aplicación de escritorio para Windows que emula consolas retro como GBA, NDS o 3DS. Permite cargar juegos desde carpetas o arrastrarlos, y ofrece funciones de guardado instantáneo con hasta 30 posiciones y un sistema de deshacer. Está diseñada para funcionar sin instalar nada extra, aunque requiere Windows 10 o 11 y una tarjeta gráfica compatible para algunas consolas.",
+      "text": "Es una herramienta de emulación para Windows que permite jugar juegos retro de consolas como GBA, NDS, 3DS, PS1 y Sega Saturn. Permite cargar juegos directamente desde archivos, gestionar múltiples jugadores en pantalla y usar controles de consola o teclado. Útil para usuarios que quieren jugar juegos antiguos sin instalar nada extra, siempre que tengan Windows 10 o 11.",
       "detail": null,
       "kinds": [
         "app"
@@ -7021,7 +7105,7 @@
       "origin": "llm",
       "basis": {
         "description": "hcv4ao",
-        "readmeLength": 7726
+        "readmeLength": 12921
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7029,7 +7113,27 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-28T08:03:15.914Z"
+      "updatedAt": "2026-11-29T07:45:06.205Z"
+    },
+    "1474679434": {
+      "id": 1474679434,
+      "fullName": "Nathan1188101/3DS-EDOG-SIM",
+      "text": "Es un proyecto experimental que adapta una simulación de dinámica evolutiva desde escritorio a la consola Nintendo 3DS como software de usuario (homebrew). Actualmente está en fase de aprendizaje para familiarizarse con las herramientas de desarrollo y el hardware antes de portar la simulación completa. Faltan datos sobre el estado final del proyecto.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "1o8kyhr",
+        "readmeLength": 2656
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:44:22.467Z"
     },
     "1474867621": {
       "id": 1474867621,
@@ -7071,6 +7175,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-28T20:20:19.767Z"
+    },
+    "1475060344": {
+      "id": 1475060344,
+      "fullName": "ogumaza/sppwav",
+      "text": "Es una herramienta para convertir archivos de voz de juegos de Nintendo 3DS. Permite exportar paquetes de voz (.spp) a archivos WAV y volver a importarlos, respetando la sincronización labial. Útil para desarrolladores que necesitan trabajar con los archivos de audio originales de estos juegos en Windows o macOS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "p570jq",
+        "readmeLength": 7137
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:42:05.002Z"
     },
     "1475188933": {
       "id": 1475188933,
@@ -7153,6 +7278,69 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-28T20:21:12.609Z"
+    },
+    "1476218028": {
+      "id": 1476218028,
+      "fullName": "ladianegadelha26-arch/DekUI-Switch",
+      "text": "Es un emulador de consola Nintendo Switch de código abierto basado en Azahar. Permite ejecutar juegos con soporte para giroscopio, instalación de CIA, teclado virtual y compilación asíncrona de texturas. También incluye reasignación de botones, menús en juego y soporte para trucos y mods.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hzqltw",
+        "readmeLength": 8458
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:43:27.193Z"
+    },
+    "1476327906": {
+      "id": 1476327906,
+      "fullName": "AveyCole/faded-signal",
+      "text": "Es un sintetizador y grabadora de audio diseñado para funcionar en la consola Nintendo 3DS. Permite crear música con un sintetizador polifónico, un secuenciador de 6 pistas y efectos de cinta de grabación. Útil para músicos que quieran experimentar con sonido electrónico en esa consola específica.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "nrc93e",
+        "readmeLength": 7380
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:43:01.197Z"
+    },
+    "1476331070": {
+      "id": 1476331070,
+      "fullName": "AveyCole/cirrus-3ds",
+      "text": "Es una aplicación para la consola Nintendo 3DS y New 2DS XL que muestra pronósticos meteorológicos. Permite ver un cielo procedural con nubes, sol y lluvia, además de obtener datos en tiempo real de Open-Meteo y detectar tu ubicación por IP. Útil para consultar el clima en la consola sin necesidad de internet externo, aunque requiere conexión Wi-Fi para funciones completas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "17juclp",
+        "readmeLength": 2675
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T07:42:33.333Z"
     }
   }
 }

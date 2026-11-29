@@ -857,6 +857,28 @@
       },
       "updatedAt": "2026-11-19T08:28:38.807Z"
     },
+    "103794142": {
+      "id": 103794142,
+      "fullName": "switchbrew/libnx",
+      "text": "Es una biblioteca en C para desarrolladores que crea aplicaciones de software no oficiales en la Nintendo Switch. La documentación disponible indica que es una librería exclusiva para procesadores aarch64 y se basa en libctru, pero faltan datos sobre sus funciones concretas y cómo instalarla.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "1wu7ofw",
+        "readmeLength": 105
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T20:42:57.724Z"
+    },
     "114127484": {
       "id": 114127484,
       "fullName": "zaksabeast/PokemonRNGGuides",
@@ -2604,6 +2626,27 @@
         "readmeLength": 1230
       },
       "updatedAt": "2026-11-19T08:27:41.922Z"
+    },
+    "669830822": {
+      "id": 669830822,
+      "fullName": "rulego/rulego",
+      "text": "RuleGo es un framework para programadores en Go que funciona como un motor de reglas para orquestar componentes. Permite construir sistemas flexibles que procesan datos, filtran información y ejecutan acciones como enviar correos o mensajes MQTT. Está diseñado para integrarse en aplicaciones existentes o usarse como servicio independiente en entornos como computación en el borde o IoT.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1d1b9rq",
+        "readmeLength": 8938
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T20:42:35.474Z"
     },
     "678562120": {
       "id": 678562120,
@@ -5638,6 +5681,27 @@
       },
       "updatedAt": "2026-11-23T07:51:11.585Z"
     },
+    "1442151252": {
+      "id": 1442151252,
+      "fullName": "programgames/3dssavesync",
+      "text": "Es una aplicación para sincronizar los guardados de juegos de consolas antiguas entre un 3DS modificado, emuladores de PC y un teléfono Android. Permite gestionar automáticamente los datos de juegos de DS, Game Boy, GBA y 3DS, resolviendo conflictos cuando se cambian en varios dispositivos y manteniendo copias de seguridad anteriores. Funciona sin necesidad de cuentas ni servicios en la nube, usando un servidor local o propio.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "kkxua3",
+        "readmeLength": 12253
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T20:44:21.646Z"
+    },
     "1442223436": {
       "id": 1442223436,
       "fullName": "ethanseagull/MarioKartWiiDS",
@@ -6131,6 +6195,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-24T10:16:19.149Z"
+    },
+    "1460926681": {
+      "id": 1460926681,
+      "fullName": "lonelyversemaker/PuebloCTR",
+      "text": "Es un proyecto experimental que convierte el juego de consola GameCube Pueblo en una versión jugable para la New Nintendo 3DS. Permite usar la consola como control para apuntar con giroscopio, ver un mapa interactivo en la segunda pantalla y gestionar inventario táctil. Requiere que el usuario tenga su propia copia del juego original en disco para funcionar.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "2bgo89",
+        "readmeLength": 21012
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T20:44:48.611Z"
     },
     "1461374590": {
       "id": 1461374590,
@@ -6634,6 +6719,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-22T19:57:16.255Z"
+    },
+    "1467726862": {
+      "id": 1467726862,
+      "fullName": "SerialZ61/Astra-CPS1",
+      "text": "Es un emulador de consola arcade Capcom Play System 1 diseñado para funcionar en la Nintendo 3DS original. Permite jugar juegos en el panel superior de la pantalla, gestionar la librería de ROMs y configurar interruptores DIP a través de la pantalla táctil. Incluye opciones para mostrar estadísticas o mantener la pantalla negra para ahorrar batería, además de permitir personalizar los controles físicos y guardar perfiles por consola.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "109igap",
+        "readmeLength": 4317
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T20:45:16.517Z"
     },
     "1467898862": {
       "id": 1467898862,
@@ -7175,6 +7281,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-28T20:20:19.767Z"
+    },
+    "1475042159": {
+      "id": 1475042159,
+      "fullName": "PrincessGhostface/XenonNow",
+      "text": "XenonNow es un cliente de juegos en la nube para la consola Xbox 360 modificado. Permite iniciar sesión en tu cuenta, navegar por tu biblioteca y catálogo de juegos, y transmitir partidas desde GeForce NOW con sonido y controladores. Útil para jugar títulos modernos en la consola de 2005 mediante decodificación de video H.264 y soporte para entrada de teclado y ratón.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "9oo3at",
+        "readmeLength": 7355
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-29T20:43:25.542Z"
     },
     "1475060344": {
       "id": 1475060344,

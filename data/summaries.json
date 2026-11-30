@@ -2096,6 +2096,27 @@
       },
       "updatedAt": "2026-11-19T08:27:41.922Z"
     },
+    "466909944": {
+      "id": 466909944,
+      "fullName": "k1LoW/runn",
+      "text": "runn es una herramienta de línea de comandos para ejecutar operaciones siguiendo un escenario definido. Permite probar flujos de trabajo automatizados y ejecutar llamadas HTTP, gRPC, consultas a bases de datos o comandos SSH. Útil para desarrolladores que necesitan automatizar pruebas o flujos complejos desde la terminal.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1c43swk",
+        "readmeLength": 21054
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-30T08:39:36.439Z"
+    },
     "468571027": {
       "id": 468571027,
       "fullName": "RetroDECK/RetroDECK",
@@ -4192,6 +4213,27 @@
       },
       "updatedAt": "2026-11-19T20:49:43.949Z"
     },
+    "1193901804": {
+      "id": 1193901804,
+      "fullName": "JeremKOYTB/TriCoreDownloader",
+      "text": "Es una herramienta gráfica para descargar firmwares oficiales de consolas Nintendo como Switch, Wii U y 3DS directamente desde sus servidores. Permite descargar, descriptificar, ensamblar y verificar estos archivos para instalarlos en una consola real o en un emulador. Funciona en Windows, macOS y Linux, aunque requiere un sistema operativo reciente compatible con Python 3.12 y PyQt 6 si se usa la versión de código fuente.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hqccby",
+        "readmeLength": 14235
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-30T08:40:16.011Z"
+    },
     "1201960789": {
       "id": 1201960789,
       "fullName": "xiufengsun/TokenTracker",
@@ -4987,6 +5029,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-19T20:51:55.588Z"
+    },
+    "1407234568": {
+      "id": 1407234568,
+      "fullName": "pa3ds/rust-pokemon-access-3ds",
+      "text": "Es una capa de accesibilidad para juegos de Pokémon de las generaciones 6 y 7 que se ejecutan en el emulador Azahar. Permite leer el texto de los juegos y enviarlo a lectores de pantalla como NVDA o Prism, sin pulsar botones por ti salvo en modo táctil. Está en estado pre-alfa y funciona en consola portátil Nintendo 3DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1d6m0hi",
+        "readmeLength": 11257
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-11-30T08:40:55.766Z"
     },
     "1409353352": {
       "id": 1409353352,

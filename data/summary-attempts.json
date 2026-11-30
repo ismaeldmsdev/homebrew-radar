@@ -282,6 +282,19 @@
       "problems": [
         "Con documentación escasa el texto debe decir que faltan datos."
       ]
+    },
+    "1477513271": {
+      "fullName": "huntsman33/dsix",
+      "basis": {
+        "description": "jkdhtl",
+        "readmeLength": null
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-11-30T08:41:17.705Z",
+      "problems": [
+        "Menciona «Nintendo DS» pero la documentación no lo respalda.",
+        "No menciona la plataforma principal que indica la descripción del autor."
+      ]
     }
   }
 }

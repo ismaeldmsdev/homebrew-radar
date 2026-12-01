@@ -2296,7 +2296,7 @@
     "530567234": {
       "id": 530567234,
       "fullName": "rafsoh/dimeApp",
-      "text": "Dime es una aplicación gratuita para gestionar finanzas personales diseñada siguiendo las pautas de diseño de iOS. Permite crear presupuestos por categorías, establecer gastos recurrentes con marcos de tiempo personalizados y sincronizar tus datos entre dispositivos mediante iCloud. Además, incluye autenticación biométrica para proteger la información y ofrece un tema nocturno para usarla en modo oscuro.",
+      "text": "Dime es una aplicación gratuita para gestionar finanzas personales diseñada siguiendo las pautas de diseño de iOS. Permite crear presupuestos por categorías, establecer gastos recurrentes con marcos de tiempo personalizados y sincronizar tus datos entre dispositivos mediante iCloud. Además, incluye autenticación biométrica para proteger la información y ofrece temas nocturnos y widgets informativos en la pantalla de bloqueo.",
       "detail": null,
       "kinds": [
         "app"
@@ -2304,7 +2304,7 @@
       "origin": "llm",
       "basis": {
         "description": "viynql",
-        "readmeLength": 1938
+        "readmeLength": 7387
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -2312,7 +2312,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-20T07:28:44.668Z"
+      "updatedAt": "2026-12-01T02:31:14.232Z"
     },
     "535751429": {
       "id": 535751429,
@@ -4643,6 +4643,27 @@
       },
       "updatedAt": "2026-11-20T20:37:32.067Z"
     },
+    "1334664261": {
+      "id": 1334664261,
+      "fullName": "SalustLab/3DSort",
+      "text": "Es una aplicación de escritorio para Windows, macOS y Linux que reorganiza el menú HOME de tu Nintendo 3DS desde el ordenador. Permite arrastrar y soltar juegos, carpetas y aplicaciones, con una vista previa en tiempo real de la pantalla de la consola y crea copias de seguridad automáticas antes de cada escritura. Útil para usuarios que tienen una consola con firmware personalizado como Luma3DS y quieren ordenar su menú sin usar el stylus.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1iew0as",
+        "readmeLength": 5768
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-01T02:27:24.921Z"
+    },
     "1337425850": {
       "id": 1337425850,
       "fullName": "redcode9/GBA-Rush-PSP",
@@ -5489,6 +5510,27 @@
       },
       "updatedAt": "2026-11-20T20:35:20.696Z"
     },
+    "1431314373": {
+      "id": 1431314373,
+      "fullName": "viiu-dev/anki-3ds",
+      "text": "Es una versión adaptada del programa de repetición espaciada Anki para la consola Nintendo 3DS. Permite estudiar tarjetas con imágenes y audio, sincronizar colecciones a través de AnkiWeb y gestionar configuraciones directamente en el dispositivo. Útil para estudiantes que quieren practicar idiomas o memorizar datos en la consola.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1wuaoc0",
+        "readmeLength": 1318
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-01T02:29:11.857Z"
+    },
     "1431538743": {
       "id": 1431538743,
       "fullName": "Shield-77/Shield-Updater",
@@ -5785,6 +5827,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-27T21:29:12.965Z"
+    },
+    "1443074698": {
+      "id": 1443074698,
+      "fullName": "tylergraydev/usum-onescreen",
+      "text": "Es un complemento (plugin) para el emulador Azahar 3DS que permite jugar Pokémon Ultra Sun y Ultra Moon en una sola pantalla. Permite ver menús nativos en la parte superior, acceder a la batalla, la bolsa, el Pokédex y otras funciones, además de usar controles de consola o teclado. Está en fase beta y solo funciona en Windows con el emulador Azahar 2126.2.",
+      "detail": null,
+      "kinds": [
+        "plugin"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "15jt0x8",
+        "readmeLength": 7703
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-01T02:28:43.115Z"
     },
     "1443388506": {
       "id": 1443388506,
@@ -6531,6 +6594,27 @@
       },
       "updatedAt": "2026-11-22T19:56:39.228Z"
     },
+    "1465890018": {
+      "id": 1465890018,
+      "fullName": "alya-can-eat/alya-bangers",
+      "text": "Es un reproductor de música para la consola Nintendo DS que requiere una tarjeta flash. Permite buscar canciones por artista o género en varios idiomas, visualizar discos girando y gestionar listas de reproducción con un ecualizador propio. Útil para disfrutar de tu música en esta consola específica.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "5daqk3",
+        "readmeLength": 2515
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-01T02:28:00.882Z"
+    },
     "1465985425": {
       "id": 1465985425,
       "fullName": "aamiso/A-brick-cube",
@@ -7117,6 +7201,27 @@
       },
       "updatedAt": "2026-11-24T22:39:49.892Z"
     },
+    "1470897696": {
+      "id": 1470897696,
+      "fullName": "colbyshores/3ds-updater",
+      "text": "Es una biblioteca en C++ diseñada para que los desarrolladores de software para Nintendo 3DS implementen actualizaciones automáticas en sus juegos. Permite verificar si existe una versión más reciente, descargarla y instalarla directamente sobre el título ejecutándose sin detener el juego, para luego reiniciar la partida con la nueva versión. Está pensada para integrarse en títulos de software libre (homebrew) que funcionen en la consola Nintendo 3DS.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "j7g9kj",
+        "readmeLength": 4812
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-01T02:29:53.191Z"
+    },
     "1471392255": {
       "id": 1471392255,
       "fullName": "BlazeVertex/Pushmo-Dutch",
@@ -7531,6 +7636,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-29T07:42:33.333Z"
+    },
+    "1478495263": {
+      "id": 1478495263,
+      "fullName": "CheeserLPC/mgs1-3ds",
+      "text": "Es un proyecto experimental que recompila el juego *Metal Gear Solid: Integral* para que se ejecute nativamente en la consola New Nintendo 3DS. Permite renderizado en pantalla completa con perspectiva 3D y soporta audio y guardados de memoria. Está en fase alfa activa y requiere que el usuario extraiga y compile los archivos desde su propia copia del juego original.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "10u1bbs",
+        "readmeLength": 5869
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-01T02:30:36.622Z"
     }
   }
 }

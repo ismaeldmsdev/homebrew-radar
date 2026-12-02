@@ -211,6 +211,18 @@
         "El nombre «PlayStation» no aparece en la documentación."
       ]
     },
+    "1443388506": {
+      "fullName": "coaxel2/coop-link-releases",
+      "basis": {
+        "description": "uw40qv",
+        "readmeLength": 8341
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-02T11:11:41.327Z",
+      "problems": [
+        "Menciona «tiempo real» pero la documentación no lo respalda."
+      ]
+    },
     "1449594387": {
       "fullName": "simplysanatori/AzaharVR",
       "basis": {

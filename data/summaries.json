@@ -1371,6 +1371,27 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "203938031": {
+      "id": 203938031,
+      "fullName": "200ok-ch/organice",
+      "text": "Es una aplicación web que funciona en navegadores móviles y de escritorio para gestionar archivos Org. Permite explorar funcionalidades como tareas, tablas y marcas de tiempo directamente en la interfaz. Está diseñada para usuarios que quieren organizar sus notas sin depender de Emacs.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "bdqrxk",
+        "readmeLength": 32825
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:04:13.490Z"
+    },
     "211715048": {
       "id": 211715048,
       "fullName": "timothymiller/cloudflare-ddns",
@@ -1876,6 +1897,27 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "353882108": {
+      "id": 353882108,
+      "fullName": "Core-2-Extreme/Video_player_for_3DS",
+      "text": "Es un reproductor de video diseñado específicamente para la consola Nintendo 3DS. Permite reproducir formatos como H.264, H.265 y MP3 con soporte para pistas de audio múltiples y subtítulos. Funciona en la consola mediante un explorador de archivos y ofrece funciones como búsqueda de reproducción, modo pantalla completa y zoom.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "lnw07e",
+        "readmeLength": 20266
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:06:41.500Z"
+    },
     "354955148": {
       "id": 354955148,
       "fullName": "EmulatorJS/EmulatorJS",
@@ -1996,6 +2038,27 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "413486077": {
+      "id": 413486077,
+      "fullName": "argoproj-labs/hera",
+      "text": "Hera es una biblioteca en Python que facilita la orquestación de flujos de trabajo en Argo Workflows mediante integraciones nativas. Permite construir y enviar estos flujos enteramente usando código Python, además de ofrecer una interfaz de línea de comandos experimental para convertir entre YAML y Python. Requiere que se haya desplegado un servidor Argo Workflows en un clúster Kubernetes para funcionar.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "pyee4b",
+        "readmeLength": 3719
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:05:24.870Z"
+    },
     "424247027": {
       "id": 424247027,
       "fullName": "AgnostiqHQ/covalent",
@@ -2080,6 +2143,27 @@
         "readmeLength": 1749
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
+    },
+    "459095253": {
+      "id": 459095253,
+      "fullName": "LinkStackOrg/LinkStack",
+      "text": "LinkStack es una plataforma de gestión de enlaces que permite crear una página personal con todos tus enlaces en un solo lugar. Permite alojar tu sitio web en tu propio servidor o usar la versión Docker para tener control total sobre tus datos. Es una alternativa a servicios como Linktree, ideal para profesionales que quieren privacidad y personalización sin depender de plataformas externas.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "aa4tzy",
+        "readmeLength": 7708
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:04:46.003Z"
     },
     "463354076": {
       "id": 463354076,
@@ -3173,6 +3257,27 @@
       },
       "updatedAt": "2026-11-19T08:28:38.807Z"
     },
+    "846895415": {
+      "id": 846895415,
+      "fullName": "ZhuJHua/moodiary",
+      "text": "Es una aplicación de diario de código abierto disponible para Android, iOS y macOS. Permite escribir entradas con formato rico, imágenes y audio, además de rastrear estados de ánimo con gráficos y calendarios. También incluye búsqueda completa, sincronización con servicios como WebDAV o S3, y un asistente de IA conectado a proveedores externos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1804rzk",
+        "readmeLength": 1241
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:03:38.815Z"
+    },
     "851630314": {
       "id": 851630314,
       "fullName": "nobodywho-ooo/nobodywho",
@@ -3751,6 +3856,28 @@
         "readmeLength": 24062
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
+    },
+    "1012823239": {
+      "id": 1012823239,
+      "fullName": "DevYukine/rom-converto",
+      "text": "Es una herramienta de línea de comandos y aplicación de escritorio para gestionar archivos de consolas como Nintendo 3DS, GameCube o Wii. Permite comprimir, encriptar y verificar imágenes de discos, además de organizar bibliotecas completas en carpetas por consola y formato de archivo. Útil para usuarios que necesitan procesar archivos de juegos en sistemas Windows, macOS o Linux.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1yv500g",
+        "readmeLength": 3053
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:06:01.458Z"
     },
     "1022457744": {
       "id": 1022457744,
@@ -5765,6 +5892,27 @@
       },
       "updatedAt": "2026-11-28T08:03:51.469Z"
     },
+    "1440101436": {
+      "id": 1440101436,
+      "fullName": "ethanlabs101/TerminalTanks-DS",
+      "text": "Es un juego de tanques de turnos para la consola Nintendo DS, creado como una adaptación de un programa original para ordenador. Permite jugar en modo local o conectar dos consolas para partidas inalámbricas, controlando el ángulo, potencia y disparo con los botones de la pantalla táctil. Útil para fans del juego original que quieran probarlo en su consola portátil.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "2r2f82",
+        "readmeLength": 1970
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:08:35.910Z"
+    },
     "1440549278": {
       "id": 1440549278,
       "fullName": "llamington/verity",
@@ -7637,6 +7785,27 @@
       },
       "updatedAt": "2026-11-29T07:42:33.333Z"
     },
+    "1476420501": {
+      "id": 1476420501,
+      "fullName": "aks796/xenosphere",
+      "text": "Xenosphere es una versión extendida del firmware Atmosphère para la consola Nintendo Switch. Permite ejecutar software de PS Vita, 3DS, Windows y Android de forma nativa en el dispositivo. Está disponible en versión pre-released y requiere instalación manual en la tarjeta SD del Switch.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "rrgaxp",
+        "readmeLength": 9768
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:07:59.440Z"
+    },
     "1478495263": {
       "id": 1478495263,
       "fullName": "CheeserLPC/mgs1-3ds",
@@ -7657,6 +7826,88 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-01T02:30:36.622Z"
+    },
+    "1479423712": {
+      "id": 1479423712,
+      "fullName": "Omarelcrack08/ds-theme-saddam-hussein",
+      "text": "Es un tema personalizado para la consola Nintendo DSi que modifica la apariencia de TWiLight Menu++. Permite elegir entre dos versiones: una en blanco y negro y otra a color, con fondos, íconos y música de fondo únicos. Se instala copiando carpetas específicas en la tarjeta SD de la consola para cambiar la interfaz visual.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "i9fqwr",
+        "readmeLength": 2762
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:07:22.410Z"
+    },
+    "1479583788": {
+      "id": 1479583788,
+      "fullName": "555happy/lcd-white-ds",
+      "text": "Es una aplicación de prueba para consolas Nintendo DS y sus variantes que muestra una pantalla blanca sólida en ambos lados. Permite lanzarse desde cartuchos de memoria o menús específicos y desactiva el modo de ahorro de energía. Funciona en hardware físico, aunque su comportamiento en modo sueño no está verificado.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "slvj25",
+        "readmeLength": 666
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:08:55.605Z"
+    },
+    "1480088368": {
+      "id": 1480088368,
+      "fullName": "Mirezepam/mirezepam-lite-stream-your-PC-to-your-DS-Lite-XL",
+      "text": "Es un programa experimental que permite ver y controlar tu PC desde una Nintendo DS original a través de Wi-Fi local. Permite usar la pantalla superior para ver tu ordenador y la inferior como un trackpad táctil, teclado o mando de Xbox. Solo transmite lo que cambia para ahorrar datos y usa encriptación similar a la versión para 3DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "g8rj1d",
+        "readmeLength": 3697
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:09:34.019Z"
+    },
+    "1480488820": {
+      "id": 1480488820,
+      "fullName": "0xEllison/PocketAgent3DS",
+      "text": "Es un cliente de chat de IA nativo para la consola New Nintendo 3DS que utiliza C++17 y libctru. Permite configurar endpoints compatibles con OpenAI, gestionar claves de API y enviar mensajes de texto en chino mediante una interfaz de doble pantalla. Útil para usuarios que desean probar modelos de IA directamente en su hardware sin servidores intermedios.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1kxa6nh",
+        "readmeLength": 4605
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-02T11:10:32.336Z"
     }
   }
 }

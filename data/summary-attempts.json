@@ -123,6 +123,18 @@
         "Con documentación escasa el texto debe decir que faltan datos."
       ]
     },
+    "1378858500": {
+      "fullName": "KakarottoCake/Riftwii",
+      "basis": {
+        "description": "74jg8k",
+        "readmeLength": 13810
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-03T15:12:10.240Z",
+      "problems": [
+        "No menciona la plataforma principal que indica la descripción del autor."
+      ]
+    },
     "1384100839": {
       "fullName": "ZeroGhayan/empireofLusts",
       "basis": {

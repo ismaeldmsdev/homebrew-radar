@@ -898,6 +898,27 @@
       },
       "updatedAt": "2026-11-25T21:51:49.643Z"
     },
+    "114298455": {
+      "id": 114298455,
+      "fullName": "Cxbx-Reloaded/xbox_kernel_test_suite",
+      "text": "Es una herramienta de pruebas para verificar las APIs del kernel de Xbox en hardware real. Permite ejecutar pruebas específicas configurando un archivo llamado config.txt y genera registros individuales usando un nombre definido en name.txt. Está diseñada para desarrolladores que trabajan con kernels de homebrew en consola Xbox.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "gvwyk1",
+        "readmeLength": 1907
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:12:24.695Z"
+    },
     "116140523": {
       "id": 116140523,
       "fullName": "crossterm-rs/crossterm",
@@ -2458,17 +2479,23 @@
     "582248876": {
       "id": 582248876,
       "fullName": "chocoford/ExcalidrawZ",
-      "text": "Es una aplicación nativa para Mac, iPad y iPhone que permite usar Excalidraw, una pizarra para hacer bocetos y diagramas con estilo dibujado a mano. Añade gestión de archivos, sincronización con iCloud, historial y exportación. Útil si haces diagramas con Excalidraw y prefieres una app en lugar del navegador.",
-      "detail": "También ofrece asistencia con IA e integración MCP. La versión fuera de la App Store se descarga como .dmg.",
+      "text": "Es una aplicación nativa para dispositivos Apple que funciona como cliente de Excalidraw. Permite gestionar archivos locales, sincronizar dibujos con iCloud, importar PDFs y convertir diagramas de Mermaid, además de usar un asistente de IA para crear o revisar gráficos. Útil para dibujar en Mac, iPad o iPhone sin depender de un navegador.",
+      "detail": null,
       "kinds": [
         "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
-        "description": "1b3s0y6",
-        "readmeLength": 5296
+        "description": "1gu8zgb",
+        "readmeLength": 5426
       },
-      "updatedAt": "2026-11-19T08:26:45.260Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:14:31.849Z"
     },
     "584843480": {
       "id": 584843480,
@@ -3010,6 +3037,27 @@
         "readmeLength": 2404
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
+    },
+    "763746782": {
+      "id": 763746782,
+      "fullName": "MateusRodCosta/bign-handheld-thumbnailer",
+      "text": "Es una herramienta de línea de comandos para generar miniaturas de juegos de consolas portátiles de Nintendo. Permite procesar archivos de consolas DS y 3DS, como ROMs, homebrew y archivos de instalación, extrayendo imágenes de icono según el estándar de miniaturas de escritorio libre. Útil para desarrolladores o usuarios que necesitan miniaturas para sistemas de archivos en Linux sin una interfaz gráfica dedicada.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "l9zvuk",
+        "readmeLength": 1918
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:12:55.157Z"
     },
     "767183985": {
       "id": 767183985,
@@ -4541,15 +4589,15 @@
     "1288001931": {
       "id": 1288001931,
       "fullName": "pocket-nexus/pocketjs",
-      "text": "PocketJS es una biblioteca que permite crear interfaces gráficas para dispositivos como PSP, PS Vita o escritorio. Permite escribir aplicaciones usando componentes de JavaScript, TypeScript y frameworks como SolidJS o Vue, que se renderizan en píxeles nativos sin usar un navegador web. Útil para desarrolladores que quieren portar sus juegos o apps a múltiples pantallas desde un solo código.",
+      "text": "PocketJS es una biblioteca de código abierto que permite ejecutar interfaces modernas de JavaScript en dispositivos con hardware limitado. Permite usar frameworks como SolidJS por defecto o adaptar Vue Vapor, React 19 y otros a través de su SDK de adaptadores. Funciona en consolas como Nintendo 3DS, PSP y PS Vita sin usar un navegador web ni un motor CSS tradicional.",
       "detail": null,
       "kinds": [
         "library"
       ],
       "origin": "llm",
       "basis": {
-        "description": "1n9oj07",
-        "readmeLength": 10143
+        "description": "8h3ck0",
+        "readmeLength": 10924
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -4557,7 +4605,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-20T08:28:37.695Z"
+      "updatedAt": "2026-12-03T15:15:09.118Z"
     },
     "1290225732": {
       "id": 1290225732,
@@ -5637,6 +5685,27 @@
       },
       "updatedAt": "2026-11-20T20:35:20.696Z"
     },
+    "1430931231": {
+      "id": 1430931231,
+      "fullName": "mgeuddlyii/3ds-ai-agent-tool",
+      "text": "Es una herramienta beta para la consola New Nintendo 3DS que funciona directamente en el dispositivo sin servidores externos. Permite conversar con un asistente de IA, acceder a guías de juegos offline y usar comandos de voz, todo ejecutado localmente en la consola. Está diseñada específicamente para modelos New 3DS y New 2DS XL, requiriendo firmware Luma3DS 13+ para funcionar.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "vy3mti",
+        "readmeLength": 9572
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:14:15.747Z"
+    },
     "1431314373": {
       "id": 1431314373,
       "fullName": "viiu-dev/anki-3ds",
@@ -6216,7 +6285,7 @@
     "1453471566": {
       "id": 1453471566,
       "fullName": "HFYKratos/3ds2apple",
-      "text": "Es un sistema para ejecutar juegos de Nintendo 3DS directamente en iPhone y iPad, sin usar emuladores. Permite compilar el código de los juegos en ARM64 y usar la GPU Metal para que funcionen de forma nativa. Útil para jugadores que ya tienen sus propios juegos descifrados y quieren jugarlos en dispositivos Apple.",
+      "text": "3ds2apple es una herramienta para convertir tus propios juegos de Nintendo 3DS en código ARM64 nativo y ejecutarlos en iPhone o iPad. Permite importar ROMs descifradas para que un lanzador en Windows, macOS o Linux compile el juego y lo instale en el dispositivo usando tu cuenta Apple. Útil para jugadores que quieren ejecutar sus juegos sin emulación tradicional.",
       "detail": null,
       "kinds": [
         "app"
@@ -6224,7 +6293,7 @@
       "origin": "llm",
       "basis": {
         "description": "o44qs1",
-        "readmeLength": 48977
+        "readmeLength": 75805
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -6232,7 +6301,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-27T21:31:15.354Z"
+      "updatedAt": "2026-12-03T15:15:28.408Z"
     },
     "1453857537": {
       "id": 1453857537,
@@ -7309,6 +7378,27 @@
       },
       "updatedAt": "2026-11-24T10:09:02.270Z"
     },
+    "1470449687": {
+      "id": 1470449687,
+      "fullName": "GustavoHenriqueRocha/MM3D-Switch",
+      "text": "Es un proyecto experimental que adapta el videojuego The Legend of Zelda: Majora's Mask 3D para la consola Nintendo Switch. Permite ejecutar el juego en un dispositivo propio con Atmosphère, cargando el archivo de tu cartucho original y ofreciendo opciones como pantalla única o traducción al portugués. Está destinado a usuarios que ya tienen el hardware y el cartucho descargado de su propia consola.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1rznd4u",
+        "readmeLength": 10538
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:13:26.994Z"
+    },
     "1470484327": {
       "id": 1470484327,
       "fullName": "RetroVentures-Hayden/PwnPantry",
@@ -7622,15 +7712,15 @@
     "1475060344": {
       "id": 1475060344,
       "fullName": "ogumaza/sppwav",
-      "text": "Es una herramienta para convertir archivos de voz de juegos de Nintendo 3DS. Permite exportar paquetes de voz (.spp) a archivos WAV y volver a importarlos, respetando la sincronización labial. Útil para desarrolladores que necesitan trabajar con los archivos de audio originales de estos juegos en Windows o macOS.",
+      "text": "Es una herramienta para convertir los paquetes de voz (.spp) de juegos de Nintendo DS y 3DS a archivos WAV y viceversa. Permite exportar clips de audio a archivos WAV de 16 bits mono y importar archivos WAV para repaquetarlos, respetando la codificación G.722.1 Annex C. Funciona arrastrando archivos en Windows o macOS, o escribiendo órdenes en la terminal para gestionar nombres de clips y scripts.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "p570jq",
-        "readmeLength": 7137
+        "description": "1p2gueg",
+        "readmeLength": 11220
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7638,7 +7728,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-29T07:42:05.002Z"
+      "updatedAt": "2026-12-03T15:15:48.702Z"
     },
     "1475188933": {
       "id": 1475188933,
@@ -7721,6 +7811,48 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-28T20:21:12.609Z"
+    },
+    "1475560093": {
+      "id": 1475560093,
+      "fullName": "cosh03/pspurp",
+      "text": "Es una aplicación de escritorio para Windows y Linux que permite jugar juegos de la consola PSP. Permite importar archivos de juegos, descargarlos desde itch.io y sincronizar tus guardados en la memoria del dispositivo. Útil para usuarios que quieren ejecutar juegos retro en su PSP con una interfaz moderna.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1vldgmw",
+        "readmeLength": 6725
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:11:38.186Z"
+    },
+    "1476169544": {
+      "id": 1476169544,
+      "fullName": "KaykCaputo/Whats3DS",
+      "text": "Es un cliente de WhatsApp nativo para la consola Nintendo 3DS. Permite acceder a la aplicación desde la consola mediante escaneo de códigos QR y gestión de dispositivos vinculados. Está diseñado para usuarios que tienen consola con firmware personalizado y necesitan reducir el tiempo en el smartphone.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "19yueid",
+        "readmeLength": 1052
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:13:07.109Z"
     },
     "1476218028": {
       "id": 1476218028,
@@ -7908,6 +8040,48 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-02T11:10:32.336Z"
+    },
+    "1480608685": {
+      "id": 1480608685,
+      "fullName": "OpenROMs/z3ds-compress",
+      "text": "Es una herramienta de línea de comandos para comprimir y descomprimir archivos de consola Nintendo 3DS. Permite trabajar con formatos como .cci, .cia, .cxi y .3dsx para usarlos en el emulador Azahar, garantizando que los archivos resultantes sean idénticos a los originales. Útil para usuarios que necesitan preparar archivos específicos para emulación en sistemas Windows o Linux.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "la944e",
+        "readmeLength": 1755
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:13:55.141Z"
+    },
+    "1481099023": {
+      "id": 1481099023,
+      "fullName": "kerobero0311/homebrew-station",
+      "text": "Es una guía en francés para instalar homebrews en consolas Nintendo como Switch, 3DS, DSi, DS, Wii y Wii U. Permite consultar un catálogo de 57 herramientas con sus últimas versiones y enlaces de descarga oficiales, sin piratería. Útil para usuarios que buscan recursos legales para estas plataformas específicas.",
+      "detail": null,
+      "kinds": [
+        "list"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "12t33ty",
+        "readmeLength": 928
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-03T15:13:39.004Z"
     }
   }
 }

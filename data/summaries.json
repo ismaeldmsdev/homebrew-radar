@@ -2080,6 +2080,25 @@
       },
       "updatedAt": "2026-12-02T11:05:24.870Z"
     },
+    "418228488": {
+      "id": 418228488,
+      "fullName": "FluBBaOfWard/NitroSwan",
+      "text": "Es un emulador para consolas Bandai WonderSwan y Benesse PocketChallenge que funciona en Nintendo DS y 3DS. Permite cargar juegos, guardar estados de partida y configurar controles o paletas de colores. Útil para jugar títulos antiguos en dispositivos modernos.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "76nxrz",
+        "readmeLength": 6075
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:34:42.476Z"
+    },
     "424247027": {
       "id": 424247027,
       "fullName": "AgnostiqHQ/covalent",
@@ -3186,6 +3205,25 @@
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
     },
+    "814802084": {
+      "id": 814802084,
+      "fullName": "dkosmari/devkitpro-autoconf",
+      "text": "Es una colección de macros para Autoconf que facilitan el uso de la herramienta devkitPro en proyectos de software. Permite automatizar la configuración de entornos de desarrollo para consolas como Nintendo 3DS, GameCube, Nintendo DS, Switch, Wii, Wii U y Nintendo Switch. Está diseñada para programadores que desarrollan sus propios proyectos en estas plataformas.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "i7g1i0",
+        "readmeLength": 1052
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:36:34.223Z"
+    },
     "819092197": {
       "id": 819092197,
       "fullName": "xenia-manager/xenia-manager",
@@ -3772,6 +3810,27 @@
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
     },
+    "978316230": {
+      "id": 978316230,
+      "fullName": "kossakovsky/selfhost-ai",
+      "text": "Es una herramienta para instalar en un servidor propio una colección de herramientas de inteligencia artificial y automatización. Permite desplegar servicios como n8n para automatización, Ollama para modelos de lenguaje locales, Open WebUI para chat y OpenClaw para agentes, además de bases de datos y monitoreo. Funciona como alternativa gratuita a servicios como Zapier o Make, gestionando todo mediante un instalador con un solo comando en Docker Compose.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "11hwwgf",
+        "readmeLength": 6450
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:34:26.795Z"
+    },
     "980286881": {
       "id": 980286881,
       "fullName": "amicalhq/amical",
@@ -4264,6 +4323,28 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-27T08:48:15.883Z"
+    },
+    "1109901849": {
+      "id": 1109901849,
+      "fullName": "guhcostan/mac-cleaner-cli",
+      "text": "Es una herramienta de línea de comandos para macOS que libera espacio en el disco eliminando cachés, registros y archivos sobrantes. Permite escanear el sistema, mostrar qué se encuentra y limpiar solo lo que el usuario elige manualmente. También ofrece una aplicación de barra de menú que limpia automáticamente cada día o con un clic, gestionando categorías seguras y riesgosas sin borrar datos importantes.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "9erq8r",
+        "readmeLength": 12006
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:33:19.932Z"
     },
     "1131512003": {
       "id": 1131512003,
@@ -4776,6 +4857,25 @@
       },
       "updatedAt": "2026-11-24T22:38:47.484Z"
     },
+    "1326535868": {
+      "id": 1326535868,
+      "fullName": "Dimasick-git/switch-oled-refresh-rate",
+      "text": "Es un proyecto de investigación sobre la pantalla OLED de la consola Nintendo Switch. Permite mapear mediante mediciones qué elementos del sistema impiden alcanzar frecuencias de actualización superiores a los 64 Hz y detalla el algoritmo de temporización DSI utilizado por el controlador de pantalla. Está pensado para desarrolladores de software de bajo nivel que buscan entender y modificar el hardware de la consola.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "jgw17",
+        "readmeLength": 6440
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:38:02.972Z"
+    },
     "1330299249": {
       "id": 1330299249,
       "fullName": "dwalter/ShinyGen",
@@ -5247,6 +5347,27 @@
       },
       "updatedAt": "2026-11-30T08:40:55.766Z"
     },
+    "1407624333": {
+      "id": 1407624333,
+      "fullName": "R2two/R2RETRO",
+      "text": "Es un emulador homebrew para PlayStation 4 que permite jugar a seis sistemas clásicos como Nintendo 64 o Game Boy. Permite navegar por un menú inspirado en XMB, guardar partidas, hacer capturas de pantalla y acelerar el avance del juego. Está en desarrollo activo y su versión actual es experimental.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1ab7gqa",
+        "readmeLength": 8220
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:36:09.575Z"
+    },
     "1409353352": {
       "id": 1409353352,
       "fullName": "darkxex/SwanStationPS5",
@@ -5496,6 +5617,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-28T20:19:06.619Z"
+    },
+    "1423512945": {
+      "id": 1423512945,
+      "fullName": "scarletnx/amberlith",
+      "text": "Es una suite de pruebas para consolas y sus emuladores, con un motor específico para cada máquina como Switch, Android, Vita, 3DS, DS, GBA, PS3, PS2 y PS1. Permite ejecutar casos de prueba que verifican los resultados esperados, comparan informes entre diferentes máquinas y ejecutan las propias suites de pruebas de las consolas. Útil para desarrolladores de homebrew y pruebas de conformidad en múltiples plataformas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "qbl4py",
+        "readmeLength": 1787
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:34:59.830Z"
     },
     "1423733049": {
       "id": 1423733049,
@@ -6144,6 +6286,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-19T20:50:11.356Z"
+    },
+    "1448514288": {
+      "id": 1448514288,
+      "fullName": "codescv/psx3ds",
+      "text": "Es un emulador de consola PlayStation 1 para la Nintendo 3DS, escrito en C11 y ensamblador ARMv6K. Permite ejecutar juegos antiguos aprovechando el procesador ARM11 y la GPU PICA200 de la consola, con soporte para discos CHD comprimidos y múltiples núcleos. Está optimizado para funcionar en hardware específico sin añadir plataformas externas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "z4z1q4",
+        "readmeLength": 18627
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:35:37.034Z"
     },
     "1449628373": {
       "id": 1449628373,
@@ -8082,6 +8245,66 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-03T15:13:39.004Z"
+    },
+    "1482706150": {
+      "id": 1482706150,
+      "fullName": "unowncollectables/Serious-Sam-New3ds",
+      "text": "Es un proyecto experimental que intenta portar el videojuego Serious Sam a la consola Nintendo 3DS. Actualmente está en desarrollo temprano y solo contiene código y documentación, sin incluir los archivos del juego para que el usuario los aporte él mismo. Faltan datos sobre el estado final del proyecto o si la versión completa ya está lista para jugar.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "1wjbvfr",
+        "readmeLength": 5716
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:37:08.006Z"
+    },
+    "1482707354": {
+      "id": 1482707354,
+      "fullName": "unowncollectables/Jak-and-Daxter-New3ds",
+      "text": "Es un proyecto experimental que portó el videojuego Jak and Daxter a la consola New Nintendo 3DS. Permite ejecutar el juego a 60 cuadros por segundo utilizando un motor de renderizado propio y un backend ARM11, aunque requiere que el usuario proporcione su propia imagen del disco original de PS2 para funcionar. Está en desarrollo temprano y está diseñado para ejecutarse en hardware real de la consola.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "sga851",
+        "readmeLength": 3685
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:38:22.859Z"
+    },
+    "1483264351": {
+      "id": 1483264351,
+      "fullName": "wat-suzuki/mono3ds-rgds",
+      "text": "Es un firmware personalizado experimental para la consola Nintendo RG DS. Permite ejecutar juegos de 3DS a través del emulador Azahar, ofreciendo menú en juego, capturas de pantalla y ajuste de brillo. Está diseñado como un proyecto de hobby sin uso práctico general.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1uzk70c",
+        "readmeLength": 1658
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-04T13:36:22.075Z"
     }
   }
 }

@@ -17,10 +17,10 @@
       "fullName": "premohq/PlayTendoh",
       "basis": {
         "description": "1ps5q3d",
-        "readmeLength": 18067
+        "readmeLength": 18418
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-11-20T08:28:01.988Z",
+      "at": "2026-12-04T13:33:01.593Z",
       "problems": [
         "El nombre «PlayStation» no aparece en la documentación."
       ]
@@ -47,6 +47,19 @@
       "at": "2026-11-24T10:07:44.490Z",
       "problems": [
         "Menciona «tiempo real» pero la documentación no lo respalda."
+      ]
+    },
+    "976776792": {
+      "fullName": "f-io/LIVI",
+      "basis": {
+        "description": "15u78zg",
+        "readmeLength": 15645
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-04T13:33:49.274Z",
+      "problems": [
+        "Debe terminar en punto.",
+        "Con documentación escasa el texto debe decir que faltan datos."
       ]
     },
     "1038196040": {
@@ -146,6 +159,20 @@
       "problems": [
         "Debe tener 2 o 3 frases (tiene 1).",
         "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
+    "1386396088": {
+      "fullName": "folium-app/Folium",
+      "basis": {
+        "description": "1x1taft",
+        "readmeLength": 145
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-04T13:35:52.571Z",
+      "problems": [
+        "El nombre «Game» no aparece en la documentación.",
+        "El nombre «Boy» no aparece en la documentación.",
+        "El nombre «Advance» no aparece en la documentación."
       ]
     },
     "1403658157": {
@@ -318,6 +345,18 @@
       "problems": [
         "Menciona «Nintendo DS» pero la documentación no lo respalda.",
         "No menciona la plataforma principal que indica la descripción del autor."
+      ]
+    },
+    "1482706759": {
+      "fullName": "unowncollectables/Star-Wars-Jedi-Knight-New3ds",
+      "basis": {
+        "description": "k5mhc4",
+        "readmeLength": 6333
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-04T13:37:40.200Z",
+      "problems": [
+        "Menciona «código abierto» pero la documentación no lo respalda."
       ]
     }
   }

@@ -286,6 +286,20 @@
         "Menciona «código abierto» pero la documentación no lo respalda."
       ]
     },
+    "1461490885": {
+      "fullName": "Coleynorris/Console3DS",
+      "basis": {
+        "description": "yv04ep",
+        "readmeLength": 6529
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-05T08:04:06.259Z",
+      "problems": [
+        "Menciona «código abierto» pero la documentación no lo respalda.",
+        "Menciona «tiempo real» pero la documentación no lo respalda.",
+        "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
     "1467618290": {
       "fullName": "hiimivex/Arcadia",
       "basis": {
@@ -357,6 +371,18 @@
       "at": "2026-12-04T13:37:40.200Z",
       "problems": [
         "Menciona «código abierto» pero la documentación no lo respalda."
+      ]
+    },
+    "1484247220": {
+      "fullName": "xensorious/fighting-game",
+      "basis": {
+        "description": "1oi94d1",
+        "readmeLength": null
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-05T08:05:04.949Z",
+      "problems": [
+        "Con documentación escasa el texto debe decir que faltan datos."
       ]
     }
   }

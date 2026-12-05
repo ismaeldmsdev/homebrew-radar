@@ -1064,6 +1064,27 @@
       },
       "updatedAt": "2026-11-19T08:27:41.922Z"
     },
+    "137991390": {
+      "id": 137991390,
+      "fullName": "knightfox75/nds_nflib",
+      "text": "Es una biblioteca escrita en C para desarrollar software en la consola Nintendo DS. Permite gestionar mapas de 256 colores, sprites animados y motores de texto, además de manejar sonidos y mapas de colisión. Está diseñada para facilitar la creación de juegos en esa plataforma específica.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1wd1h74",
+        "readmeLength": 4245
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:01:40.173Z"
+    },
     "139285966": {
       "id": 139285966,
       "fullName": "cfw-guide/dsi.cfw.guide",
@@ -3630,17 +3651,23 @@
     "936331478": {
       "id": 936331478,
       "fullName": "erez-c137/NetSpeedTray",
-      "text": "Es una pequeña utilidad para Windows que muestra en la barra de tareas la velocidad de subida y bajada de tu conexión en tiempo real. También puede mostrar el uso del procesador y la tarjeta gráfica, temperaturas y consumo. Útil si quieres vigilar tu red y tu equipo de un vistazo.",
-      "detail": "Está firmada digitalmente, no tiene anuncios ni telemetría y se puede instalar desde Microsoft Store o como versión portátil.",
+      "text": "Es una aplicación para Windows que muestra la velocidad de la red, el uso del procesador y la temperatura de la tarjeta gráfica directamente en la barra de tareas. Permite ver datos en tiempo real, acceder al historial de consumo de datos y gestionar la posición del widget en la barra. Está diseñada para funcionar en Windows 10 o 11 sin necesidad de permisos de administrador.",
+      "detail": null,
       "kinds": [
         "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
-        "description": "17kd4k4",
-        "readmeLength": 28439
+        "description": "rl8fv3",
+        "readmeLength": 29359
       },
-      "updatedAt": "2026-11-19T08:27:41.922Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:06:15.471Z"
     },
     "936511251": {
       "id": 936511251,
@@ -5063,6 +5090,27 @@
       },
       "updatedAt": "2026-11-27T21:28:57.281Z"
     },
+    "1382120401": {
+      "id": 1382120401,
+      "fullName": "TheNxtBigThing8/LUAp0rt",
+      "text": "LUAp0rt es una plataforma de emulación multi-sistema para PlayStation 5 que permite jugar juegos de Game Boy Advance, Super Nintendo, PlayStation y Nintendo 64 desde un USB. Funciona mediante Luac0re, un lanzador que gestiona video, sonido y guardados de forma unificada. Requiere que conectes un USB formateado y añadas tus propias copias de juegos antes de usarlo en la consola.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1s4zqml",
+        "readmeLength": 11122
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:01:05.114Z"
+    },
     "1387704818": {
       "id": 1387704818,
       "fullName": "fearkov/3dsrecomp",
@@ -6332,18 +6380,23 @@
     "1450078301": {
       "id": 1450078301,
       "fullName": "BolgarMaxym97/3ds-recorder",
-      "text": "Es un módulo para Nintendo 3DS con Luma3DS que graba todo lo que aparece en la consola, juegos y menús, en ambas pantallas y con sonido. Convierte las grabaciones a MP4 en la propia consola y las envía al móvil por wifi mediante un código QR. Útil para grabar partidas sin capturadora.",
-      "detail": "Funciona en 3DS y New 3DS, puede guardar siempre los últimos 30 segundos y se activa con una combinación de botones.",
+      "text": "Es un programa para grabar la pantalla completa de la consola Nintendo 3DS, incluyendo juegos, el menú HOME y aplicaciones, con sonido. Permite grabar ambas pantallas simultáneamente, guardar los botones pulsados en la grabación y convertir los videos a MP4 directamente en la consola para enviarse al móvil mediante código QR. Requiere estar instalado en la consola con el firmware Luma3DS y una red Wi-Fi para funcionar.",
+      "detail": null,
       "kinds": [
-        "config",
-        "plugin"
+        "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
         "description": "te1gz5",
-        "readmeLength": 5520
+        "readmeLength": 8308
       },
-      "updatedAt": "2026-11-19T08:29:38.702Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:07:39.647Z"
     },
     "1450513785": {
       "id": 1450513785,
@@ -7623,6 +7676,27 @@
       },
       "updatedAt": "2026-12-01T02:29:53.191Z"
     },
+    "1470916159": {
+      "id": 1470916159,
+      "fullName": "xpxcd-14/flow3ds",
+      "text": "Es un clon del juego Flow Free creado para la consola Nintendo 3DS. Permite jugar a puzzles con diferentes modos como partidas libres, pruebas diarias o temporizadas, y ofrece pistas para ayudar a resolver los niveles. Está disponible para descargar e instalar directamente en la consola mediante archivos específicos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "11abtvt",
+        "readmeLength": 2246
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:02:13.784Z"
+    },
     "1471392255": {
       "id": 1471392255,
       "fullName": "BlazeVertex/Pushmo-Dutch",
@@ -7933,6 +8007,27 @@
       },
       "updatedAt": "2026-11-28T08:02:01.007Z"
     },
+    "1475332658": {
+      "id": 1475332658,
+      "fullName": "rzkowskii/DC-3DS",
+      "text": "Es un proyecto de reverse engineering en Python que reconstruye juegos clásicos de Dreamcast para ejecutarse nativamente en consolas Nintendo 3DS. Permite decodificar formatos, mapear código y generar programas originales en C o libctru para cargar los propios activos de los discos. Útil para desarrolladores que quieran llevar adelante el trabajo de convertir títulos antiguos sin usar emuladores.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1ewekby",
+        "readmeLength": 7497
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:04:42.599Z"
+    },
     "1475443098": {
       "id": 1475443098,
       "fullName": "doctor-utsugi/smz3-universe",
@@ -7978,15 +8073,15 @@
     "1475560093": {
       "id": 1475560093,
       "fullName": "cosh03/pspurp",
-      "text": "Es una aplicación de escritorio para Windows y Linux que permite jugar juegos de la consola PSP. Permite importar archivos de juegos, descargarlos desde itch.io y sincronizar tus guardados en la memoria del dispositivo. Útil para usuarios que quieren ejecutar juegos retro en su PSP con una interfaz moderna.",
+      "text": "Es una aplicación de escritorio para Windows y Linux que permite jugar juegos de consola antigua en una PSP con firmware personalizado. Permite importar juegos de itch.io, convertir archivos y sincronizar tus guardados en la memoria de la consola. Útil para usuarios que quieren jugar títulos de plataformas como RPG Maker o PICO-8 en su PSP.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "1vldgmw",
-        "readmeLength": 6725
+        "description": "sltztm",
+        "readmeLength": 6841
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7994,7 +8089,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-03T15:11:38.186Z"
+      "updatedAt": "2026-12-05T08:06:54.592Z"
     },
     "1476169544": {
       "id": 1476169544,
@@ -8100,6 +8195,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-02T11:07:59.440Z"
+    },
+    "1477094605": {
+      "id": 1477094605,
+      "fullName": "sp00nznet/rogue-recomp",
+      "text": "Es un proyecto que reconstruye el juego clásico Rogue desde su código original en C hasta versiones ejecutables para Windows, Linux, macOS y Nintendo 3DS. Permite ejecutar la partida en una ventana nativa en esos sistemas o en la consola 3DS sin necesidad de emuladores antiguos. Requiere que el usuario tenga su propia copia del archivo original del juego para que el proceso de reconstrucción funcione.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hjf4iy",
+        "readmeLength": 3938
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T08:02:54.124Z"
     },
     "1478495263": {
       "id": 1478495263,

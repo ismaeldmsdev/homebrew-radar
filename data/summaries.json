@@ -1476,6 +1476,27 @@
       },
       "updatedAt": "2026-11-20T08:29:57.384Z"
     },
+    "219699507": {
+      "id": 219699507,
+      "fullName": "orhun/kmon",
+      "text": "Kmon es una herramienta de gestión y monitorización para el núcleo (kernel) del sistema operativo Linux. Permite visualizar información sobre el estado del kernel, la memoria y los procesos, ofreciendo una vista en línea de texto (TUI) de las actividades del sistema. Está escrita en Rust y está diseñada específicamente para entornos Linux, permitiendo un control directo sobre componentes como la gestión de memoria y dispositivos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "ux3iyb",
+        "readmeLength": 12655
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:40:47.774Z"
+    },
     "229187949": {
       "id": 229187949,
       "fullName": "shivammathur/homebrew-php",
@@ -3576,19 +3597,23 @@
     "918778709": {
       "id": 918778709,
       "fullName": "evalstate/fast-agent",
-      "text": "Es una herramienta de terminal y entorno de programación para crear, usar y evaluar agentes de IA. Permite trabajar con distintos modelos, conectarse a servidores MCP y usarla como asistente de programación. Pensada para desarrolladores que construyen o prueban agentes.",
-      "detail": "Se instala con uv y admite modelos locales mediante llama.cpp y clientes ACP.",
+      "text": "Es una biblioteca en Python que permite a los modelos de IA ejecutar comandos y tareas directamente en tu terminal. Permite ejecutar órdenes de shell en paralelo, buscar herramientas específicas en catálogos grandes y guardar estados intermedios de forma persistente. Está diseñada para funcionar dentro de tu terminal principal sin necesidad de pantallas alternativas.",
+      "detail": null,
       "kinds": [
-        "config",
-        "cli",
         "library"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
         "description": "1vrf8xt",
-        "readmeLength": 13483
+        "readmeLength": 5314
       },
-      "updatedAt": "2026-11-19T08:24:51.773Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:46:34.774Z"
     },
     "920297904": {
       "id": 920297904,
@@ -4843,6 +4868,27 @@
       },
       "updatedAt": "2026-11-20T07:28:13.489Z"
     },
+    "1311963163": {
+      "id": 1311963163,
+      "fullName": "EMIX028/MinecraftDS",
+      "text": "Es un proyecto de demostración técnico para la consola Nintendo DS que recrea elementos de Minecraft. Permite renderizar bloques en 3D, gestionar mundos por secciones y realizar movimientos del jugador con colisiones. Está diseñado para ejecutarse en hardware de Nintendo DS o emuladores compatibles como melonDS o DeSmuMe.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1p7fcu1",
+        "readmeLength": 2345
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:43:03.487Z"
+    },
     "1325376122": {
       "id": 1325376122,
       "fullName": "pocket-nexus/pocket-voxel",
@@ -5090,6 +5136,27 @@
       },
       "updatedAt": "2026-11-27T21:28:57.281Z"
     },
+    "1373315987": {
+      "id": 1373315987,
+      "fullName": "zando95/CTR-3D",
+      "text": "Es un proyecto de software para la consola Nintendo 3DS que permite jugar a Crash Team Racing. Permite ejecutar el juego con gráficos mejorados por la GPU de la consola y ofrece opciones para personalizar la experiencia visual. Requiere una consola modificada con firmware personalizado para funcionar correctamente.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1vpn7qj",
+        "readmeLength": 15156
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:43:28.329Z"
+    },
     "1382120401": {
       "id": 1382120401,
       "fullName": "TheNxtBigThing8/LUAp0rt",
@@ -5152,6 +5219,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-21T07:27:20.519Z"
+    },
+    "1389305211": {
+      "id": 1389305211,
+      "fullName": "ZallaxDev/emerald-3ds",
+      "text": "Es un port nativo del juego Pokémon Emerald diseñado para la consola Nintendo 3DS. Permite jugar con una interfaz táctil en la pantalla inferior y un mundo tridimensional completo. Incluye opciones para activar un entorno de bloques (voxel) y cambiar entre día y noche automáticamente.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "14dpgz3",
+        "readmeLength": 8748
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:43:53.267Z"
     },
     "1392150242": {
       "id": 1392150242,
@@ -5644,6 +5732,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-21T07:24:52.488Z"
+    },
+    "1421490781": {
+      "id": 1421490781,
+      "fullName": "mooki000/kanken-training-2-decomp",
+      "text": "Es un proyecto de código abierto en C++ que intenta reconstruir la fuente original de un juego para Nintendo 3DS. Permite generar una aplicación de estudio para Windows e iPad basada en el comportamiento recuperado del juego. Útil para desarrolladores interesados en analizar o recrear software antiguo de consolas.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hx6gjw",
+        "readmeLength": 3082
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:45:16.677Z"
     },
     "1421555825": {
       "id": 1421555825,
@@ -8091,6 +8200,27 @@
       },
       "updatedAt": "2026-12-05T08:06:54.592Z"
     },
+    "1476126935": {
+      "id": 1476126935,
+      "fullName": "MicheleYin/apricot-native",
+      "text": "Es una herramienta para recompilar juegos de Nintendo 3DS en código nativo para dispositivos Android y Linux. Permite ejecutar partidas directamente en hardware sin emulación en tiempo real, usando un proceso llamado ahead-of-time (AOT) con el motor 3dsrecomp. Está diseñada para funcionar en consolas portátiles como la AYN Thor o el Anbernic RG DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1k6d6si",
+        "readmeLength": 14449
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:44:21.816Z"
+    },
     "1476169544": {
       "id": 1476169544,
       "fullName": "KaykCaputo/Whats3DS",
@@ -8421,6 +8551,68 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-04T13:36:22.075Z"
+    },
+    "1484527436": {
+      "id": 1484527436,
+      "fullName": "ooooorion/PSKatana",
+      "text": "Es un proyecto experimental en Python que reescribe la lógica de Sonic Adventure para PlayStation 1, requiriendo tu propio disco original. Faltan datos sobre los controles y la interfaz de usuario, ya que la documentación no especifica cómo se juega ni qué funciones visuales incluye finalmente.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "8y30qq",
+        "readmeLength": 2640
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:46:08.864Z"
+    },
+    "1484591922": {
+      "id": 1484591922,
+      "fullName": "DWeaka/LEKKER-OS",
+      "text": "Es un sistema operativo para la consola Nintendo DSi con una pantalla de inicio y seis juegos originales. Permite cambiar el menú por uno con colores verdes y dorados, escuchar música original y jugar a los seis juegos incluidos, además de ejecutar otras consolas como Game Boy. Útil para transformar la consola en una máquina de juegos con temática local.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1w7kn0q",
+        "readmeLength": 4373
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:41:45.730Z"
+    },
+    "1485014000": {
+      "id": 1485014000,
+      "fullName": "ronokopl/ThemezerBrowser-3DS",
+      "text": "Es una aplicación para la consola Nintendo 3DS que permite navegar y descargar temas, fondos y insignias desde la web Themezer.net. Permite instalar estos elementos directamente en Anemone3DS y gestionar una cola de descargas. Requiere una consola con firmware personalizado (Luma3DS) y funciona como un complemento dentro del sistema Anemone3DS.",
+      "detail": null,
+      "kinds": [
+        "plugin"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "6buzxg",
+        "readmeLength": 6159
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-05T20:44:50.613Z"
     }
   }
 }

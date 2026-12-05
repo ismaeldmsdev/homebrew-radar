@@ -232,9 +232,9 @@
         "readmeLength": 4262
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-11-21T19:36:59.503Z",
+      "at": "2026-12-05T20:42:38.396Z",
       "problems": [
-        "Menciona «libre» pero la documentación no lo respalda.",
+        "No menciona la plataforma principal que indica la descripción del autor.",
         "Con documentación escasa el texto debe decir que faltan datos."
       ]
     },
@@ -322,6 +322,18 @@
       "at": "2026-11-27T08:48:09.789Z",
       "problems": [
         "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
+    "1472912620": {
+      "fullName": "mkworldbigfan/Fruit-Tunes",
+      "basis": {
+        "description": "gwjec4",
+        "readmeLength": 4778
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-05T20:47:26.866Z",
+      "problems": [
+        "Menciona «sincroniza» pero la documentación no lo respalda."
       ]
     },
     "1473122518": {

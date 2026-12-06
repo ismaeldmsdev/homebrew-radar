@@ -396,6 +396,18 @@
       "problems": [
         "Con documentación escasa el texto debe decir que faltan datos."
       ]
+    },
+    "1485262515": {
+      "fullName": "Bonesoflazy/3ds-homebrew",
+      "basis": {
+        "description": "1whqwub",
+        "readmeLength": null
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-06T07:49:50.919Z",
+      "problems": [
+        "No parece estar redactado en español."
+      ]
     }
   }
 }

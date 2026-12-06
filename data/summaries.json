@@ -4398,6 +4398,47 @@
       },
       "updatedAt": "2026-12-04T13:33:19.932Z"
     },
+    "1110882844": {
+      "id": 1110882844,
+      "fullName": "oipoistar/tinta",
+      "text": "Tinta es una aplicación de escritorio para Windows que lee y edita archivos Markdown y Mermaid. Permite visualizar diagramas matemáticos nativos, navegar con una tabla de contenidos y cambiar entre diez temas predefinidos. Está diseñada para funcionar muy rápido sin necesidad de instalar nada extra en el sistema.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "5e4h0w",
+        "readmeLength": 23978
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:46:15.416Z"
+    },
+    "1110905532": {
+      "id": 1110905532,
+      "fullName": "Andiweli/andiweli.github.io",
+      "text": "Es un sitio web personal alojado en GitHub que muestra proyectos relacionados con consolas y sistemas como Android, Windows o PS Vita. Funciona como una página informativa donde se presentan enlaces o recursos sobre temas específicos como homebrew o Ouya. Faltan datos sobre el contenido exacto de la página, ya que no hay documentación disponible.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "161hd4z",
+        "readmeLength": null
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:49:02.040Z"
+    },
     "1131512003": {
       "id": 1131512003,
       "fullName": "phantomptr/ps5upload",
@@ -6407,6 +6448,28 @@
       },
       "updatedAt": "2026-11-24T22:38:22.618Z"
     },
+    "1445144912": {
+      "id": 1445144912,
+      "fullName": "Gr3nSkyDragon/PokeUDS",
+      "text": "Es una aplicación en desarrollo (estado alfa) para programadores que utiliza una placa ESP32 para simular una segunda consola Nintendo 3DS. Permite realizar intercambios de Pokémon y recibir regalos misteriosos con juegos de la serie en modo local inalámbrico, gestionando la migración de Pokémon entre generaciones y construyendo personajes legales. Está diseñada para funcionar en ordenadores con hardware específico y requiere configuración previa del entorno.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "attnu9",
+        "readmeLength": 14070
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:48:23.949Z"
+    },
     "1445217332": {
       "id": 1445217332,
       "fullName": "sammwyy/gtasands",
@@ -6443,6 +6506,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-19T20:50:11.356Z"
+    },
+    "1445943031": {
+      "id": 1445943031,
+      "fullName": "Faith-Branch-Software-LLC/albw-rando-archipeligo-3ds",
+      "text": "Es una aplicación para consola Nintendo 3DS que genera semillas aleatorias para el juego The Legend of Zelda: A Link Between Worlds. Permite crear y gestionar semillas, guardar registros de spoilers y configurar plugins para mejorar la experiencia de juego. Útil para jugadores que buscan partidas aleatorias en consolas de Nintendo 3DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hime8q",
+        "readmeLength": 6080
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:47:29.829Z"
     },
     "1448514288": {
       "id": 1448514288,
@@ -7831,15 +7915,15 @@
     "1471645109": {
       "id": 1471645109,
       "fullName": "Sabicool/clamshell",
-      "text": "Clamshell es un cliente de tarjetas de memoria compatible con Anki diseñado específicamente para la consola New Nintendo 3DS. Permite repasar colecciones con el mismo sistema de programación que la versión de escritorio (FSRS), sincronizar datos con un servidor Anki autoalojado y mostrar tarjetas con formato HTML, CSS y matemáticas complejas. Está en fase alfa y está pensado para funcionar en dispositivos de Nintendo 3DS.",
+      "text": "Es un cliente de tarjetas de memoria compatible con Anki diseñado específicamente para la consola New Nintendo 3DS. Permite sincronizar colecciones con AnkiWeb o servidores propios, ejecutar algoritmos de repetición espaciada y renderizar plantillas con JavaScript y matemáticas complejas. Está en fase alfa y requiere una New 3DS o New 2DS XL para funcionar.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "1vujs2l",
-        "readmeLength": 11394
+        "description": "101t3b4",
+        "readmeLength": 16796
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7847,7 +7931,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-27T21:30:01.589Z"
+      "updatedAt": "2026-12-06T07:50:40.067Z"
     },
     "1472118436": {
       "id": 1472118436,
@@ -7955,15 +8039,15 @@
     "1474550806": {
       "id": 1474550806,
       "fullName": "TT-Emulator/TT-Emulator",
-      "text": "Es una herramienta de emulación para Windows que permite jugar juegos retro de consolas como GBA, NDS, 3DS, PS1 y Sega Saturn. Permite cargar juegos directamente desde archivos, gestionar múltiples jugadores en pantalla y usar controles de consola o teclado. Útil para usuarios que quieren jugar juegos antiguos sin instalar nada extra, siempre que tengan Windows 10 o 11.",
+      "text": "Es un programa para Windows que permite jugar a videojuegos antiguos de varias consolas en un solo lugar. Permite acceder a 29 sistemas diferentes, guardar el progreso en archivos específicos, volver a reproducir desde donde se detuvo y mapear controles. Está diseñado para funcionar sin instalar nada extra, copiando solo una carpeta al ordenador.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "hcv4ao",
-        "readmeLength": 12921
+        "description": "eemoy6",
+        "readmeLength": 15032
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7971,7 +8055,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-29T07:45:06.205Z"
+      "updatedAt": "2026-12-06T07:50:14.992Z"
     },
     "1474679434": {
       "id": 1474679434,
@@ -8368,6 +8452,27 @@
       },
       "updatedAt": "2026-12-01T02:30:36.622Z"
     },
+    "1478950298": {
+      "id": 1478950298,
+      "fullName": "aks796/Vista",
+      "text": "Es un emulador para la consola Nintendo Switch que permite ejecutar juegos de PlayStation Vita. Permite jugar títulos y software propio con una pantalla de inicio estilo Vita, un catálogo de más de 200 versiones de juegos y renderizado nativo en resolución de mano. Requiere una consola Switch con Atmosphère, parches de firma y tus propios archivos de juegos instalados.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1c01ep6",
+        "readmeLength": 4633
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:46:40.868Z"
+    },
     "1479423712": {
       "id": 1479423712,
       "fullName": "Omarelcrack08/ds-theme-saddam-hussein",
@@ -8533,6 +8638,47 @@
       },
       "updatedAt": "2026-12-04T13:38:22.859Z"
     },
+    "1483025935": {
+      "id": 1483025935,
+      "fullName": "creator1116/n-gon-3ds",
+      "text": "Es un juego de plataformas con física en 2D y elementos de supervivencia adaptado para la consola New Nintendo 3DS XL. Faltan datos sobre los controles específicos y los requisitos de configuración para ejecutarlo en el dispositivo.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "r09kp",
+        "readmeLength": 165
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:49:28.779Z"
+    },
+    "1483037008": {
+      "id": 1483037008,
+      "fullName": "Jaludex/3ds-Jnumcalc",
+      "text": "Es una aplicación para la consola Nintendo 3DS que combina una calculadora científica, un gráfico interactivo y herramientas de métodos numéricos. Permite realizar cálculos avanzados como raíces, interpolación, integración y sistemas de ecuaciones lineales, además de visualizar funciones gráficas en dos pantallas. Está diseñada específicamente para hardware de Nintendo 3DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1vowzf5",
+        "readmeLength": 3531
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:47:55.574Z"
+    },
     "1483264351": {
       "id": 1483264351,
       "fullName": "wat-suzuki/mono3ds-rgds",
@@ -8613,6 +8759,48 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-05T20:44:50.613Z"
+    },
+    "1485357981": {
+      "id": 1485357981,
+      "fullName": "andresdvx/poket-music",
+      "text": "Es un reproductor de música para la consola Nintendo 3DS y 2DS que funciona sin conexión. Permite reproducir archivos WAV, MP3 y Ogg Vorbis desde la tarjeta SD y guardar tu biblioteca, listas de reproducción y punto de reanudación. Útil para escuchar música en la consola sin depender de internet.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "imtkrj",
+        "readmeLength": 11939
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:48:47.450Z"
+    },
+    "1485452710": {
+      "id": 1485452710,
+      "fullName": "qiuyang1008/CheatEngine-Emulator-Memory-Plugin",
+      "text": "Es un complemento para Cheat Engine que permite usar códigos de consola en emuladores. Permite mapear la memoria de emuladores como Switch o SNES directamente a las direcciones nativas de la consola para que los trucos funcionen sin problemas. Útil para jugadores que quieren aplicar códigos de consola en emuladores de PC.",
+      "detail": null,
+      "kinds": [
+        "plugin"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "bdufhd",
+        "readmeLength": 3964
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T07:47:06.342Z"
     }
   }
 }

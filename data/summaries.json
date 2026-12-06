@@ -297,6 +297,27 @@
       },
       "updatedAt": "2026-11-20T20:40:32.752Z"
     },
+    "15120144": {
+      "id": 15120144,
+      "fullName": "federicoiosue/Omni-Notes",
+      "text": "Omni-Notes es una aplicación de notas abierta para dispositivos Android. Permite adjuntar imágenes y archivos, organizar notas con etiquetas, buscar contenido y gestionar listas de tareas. Está diseñada para funcionar en versiones antiguas de Android y soporta más de 30 idiomas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "sx5wd3",
+        "readmeLength": 4390
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:42:09.167Z"
+    },
     "16851127": {
       "id": 16851127,
       "fullName": "pydoit/doit",
@@ -670,6 +691,27 @@
         "readmeLength": 8626
       },
       "updatedAt": "2026-11-19T08:27:41.922Z"
+    },
+    "67674352": {
+      "id": 67674352,
+      "fullName": "OWASP/masvs",
+      "text": "Es un estándar de la industria para verificar la seguridad de aplicaciones móviles. Permite establecer métricas para comparar apps existentes, ofrecer guía durante el desarrollo y servir como base para auditorías de compra. Útil para desarrolladores y dueños de aplicaciones que buscan cumplir con requisitos de privacidad y seguridad.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1w159mz",
+        "readmeLength": 1361
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:42:26.051Z"
     },
     "68465360": {
       "id": 68465360,
@@ -4439,6 +4481,27 @@
       },
       "updatedAt": "2026-12-06T07:49:02.040Z"
     },
+    "1111335968": {
+      "id": 1111335968,
+      "fullName": "waybarrios/vllm-mlx",
+      "text": "Es un servidor de inferencia para modelos de inteligencia artificial que funciona en ordenadores con procesadores Apple Silicon. Permite ejecutar modelos compatibles con OpenAI y Anthropic, además de soportar visión y audio, utilizando la memoria unificada del sistema. Útil para desarrolladores que quieren probar modelos locales en Macs sin necesidad de convertir nada.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "bnfbgs",
+        "readmeLength": 5941
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:42:50.137Z"
+    },
     "1131512003": {
       "id": 1131512003,
       "fullName": "phantomptr/ps5upload",
@@ -4887,6 +4950,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-21T07:26:31.694Z"
+    },
+    "1304005269": {
+      "id": 1304005269,
+      "fullName": "whatadeer/MyFarm",
+      "text": "Es un juego de supervivencia y agricultura diseñado para la consola Nintendo 3DS. Permite explotar un mundo abierto generado proceduralmente con herramientas básicas, recolectar recursos, domesticar animales y desarrollar habilidades como la minería o la pesca. El juego incluye un ciclo día/noche real, estaciones del año y renderizado en 3D estereoscópico nativo de la consola.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "18j0aps",
+        "readmeLength": 17510
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:44:47.246Z"
     },
     "1310758816": {
       "id": 1310758816,
@@ -5608,6 +5692,48 @@
       },
       "updatedAt": "2026-11-26T08:35:12.723Z"
     },
+    "1412468039": {
+      "id": 1412468039,
+      "fullName": "vs-sr-dev/ndskit",
+      "text": "Es una herramienta de desarrollo para programadores que permite portar juegos de Nintendo DS a PC. Ofrece un decodificador de código ARM, un recompilador estático a C++ y un entorno de ejecución que simula el hardware de la consola. Útil para crear versiones nativas de juegos sin depender de emuladores tradicionales.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "16v9nre",
+        "readmeLength": 4801
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:45:33.664Z"
+    },
+    "1412468146": {
+      "id": 1412468146,
+      "fullName": "vs-sr-dev/pc-nostalgia",
+      "text": "Es un proyecto experimental que reescribe el juego Nostalgia para PC en C++ usando Python. Permite cargar tus propias cartuchos descargados para jugar las batallas y el prólogo en un entorno que simula el hardware de la Nintendo DS. Útil para desarrolladores que quieran experimentar con la emulación de consolas antiguas en sus propios sistemas.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "15xugtd",
+        "readmeLength": 4614
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:47:12.397Z"
+    },
     "1415749885": {
       "id": 1415749885,
       "fullName": "griches/PS5_SwitchWaker",
@@ -6322,6 +6448,27 @@
       },
       "updatedAt": "2026-12-02T11:08:35.910Z"
     },
+    "1440176892": {
+      "id": 1440176892,
+      "fullName": "vs-sr-dev/pc-finalfantasy12revenantwings",
+      "text": "Es un proyecto de análisis y recompilación de código en Python para emular Final Fantasy XII: Revenant Wings en PC. Permite estudiar la estructura del cartucho original y convertir sus programas en C++ para ejecutarlos en un entorno que simula el hardware de la Nintendo DS. Útil para desarrolladores interesados en reverse engineering y emulación de consolas antiguas.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1r7cdl0",
+        "readmeLength": 5104
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:46:46.748Z"
+    },
     "1440549278": {
       "id": 1440549278,
       "fullName": "llamington/verity",
@@ -6771,6 +6918,27 @@
       },
       "updatedAt": "2026-11-24T00:07:18.931Z"
     },
+    "1455924779": {
+      "id": 1455924779,
+      "fullName": "tahaenasraoui-debug/kgb",
+      "text": "Es una aplicación web que extrae juegos de consola de Nintendo de archivos `.cia` de la Virtual Console de 3DS directamente en el navegador. Permite recuperar ROMs de GBA, GB y GBC, generar tarjetas de título para DS y ejecutar los juegos extraídos localmente sin subir nada a servidores externos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1txfhae",
+        "readmeLength": 4278
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:43:36.159Z"
+    },
     "1455997011": {
       "id": 1455997011,
       "fullName": "AureoLightz/CitroWaker",
@@ -6870,6 +7038,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-22T19:57:53.182Z"
+    },
+    "1457464060": {
+      "id": 1457464060,
+      "fullName": "Hailey-Ross/AzaharPlus",
+      "text": "AzaharPlus es una versión modificada del emulador de consola Nintendo 3DS, diseñada para funcionar con el lanzador nativeMons. Permite descargar archivos del sistema desde servidores oficiales sin necesitar un dispositivo físico, genera datos para Amiibo y ofrece trucos integrados para mejorar la experiencia de juego. También incluye una función experimental llamada ZipPass para compartir datos de StreetPass mediante archivos comprimidos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "x3ytkx",
+        "readmeLength": 2881
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:44:01.198Z"
     },
     "1457535004": {
       "id": 1457535004,
@@ -8801,6 +8990,69 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-06T07:47:06.342Z"
+    },
+    "1486081564": {
+      "id": 1486081564,
+      "fullName": "SancioPanza88/Disney-2D-Animation-Studio-NDSi",
+      "text": "Es un editor de animación 2D para la consola Nintendo DSi, desarrollado en C++ y diseñado para funcionar como software propio (homebrew). Permite dibujar cuadro a cuadro en la pantalla táctil, gestionar capas, importar imágenes desde tarjetas SD y exportar proyectos en formato .d2a. Está pensado para usuarios que quieran crear animaciones tradicionales o con sprites en esta plataforma específica.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "fypr5q",
+        "readmeLength": 4137
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:47:37.491Z"
+    },
+    "1486100241": {
+      "id": 1486100241,
+      "fullName": "shrkk/ani3ds",
+      "text": "Es una aplicación para consolas Nintendo 3DS y 2DS que permite ver anime directamente en el dispositivo sin necesidad de un ordenador. Permite navegar por secciones como episodios nuevos o continuar viendo, con subtítulos ajustables y recuperación automática si se pierde la conexión. Útil para ver contenido en la propia consola sin servidores externos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "16conu8",
+        "readmeLength": 1924
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:47:59.090Z"
+    },
+    "1486114347": {
+      "id": 1486114347,
+      "fullName": "Monta0127/FlappyBird-AuroraOS",
+      "text": "Es un juego de Flappy Bird adaptado para AuroraOS, un sistema operativo personalizado para Nintendo 3DS. Permite jugar tocando la pantalla para volar y evita los tubos, obteniendo medallas por puntuaciones y guardando el mejor resultado. Está diseñado específicamente para ejecutarse en este entorno de desarrollo de hardware.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1js78r7",
+        "readmeLength": 1029
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-06T20:44:22.600Z"
     }
   }
 }

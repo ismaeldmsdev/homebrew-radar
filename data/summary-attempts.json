@@ -32,7 +32,7 @@
         "readmeLength": 205
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-11-22T20:00:10.321Z",
+      "at": "2026-12-06T20:45:09.531Z",
       "problems": [
         "No parece estar redactado en español."
       ]
@@ -185,6 +185,19 @@
       "at": "2026-11-21T19:32:52.611Z",
       "problems": [
         "El nombre «PlayStation» no aparece en la documentación."
+      ]
+    },
+    "1412468097": {
+      "fullName": "vs-sr-dev/pc-moon",
+      "basis": {
+        "description": "547ks7",
+        "readmeLength": 6218
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-06T20:46:21.099Z",
+      "problems": [
+        "Menciona «código abierto» pero la documentación no lo respalda.",
+        "Con documentación escasa el texto debe decir que faltan datos."
       ]
     },
     "1423937563": {
@@ -407,6 +420,18 @@
       "at": "2026-12-06T07:49:50.919Z",
       "problems": [
         "No parece estar redactado en español."
+      ]
+    },
+    "1486123605": {
+      "fullName": "Kondodude778/MKDD3DS",
+      "basis": {
+        "description": "ymjs7k",
+        "readmeLength": 1765
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-06T20:48:39.068Z",
+      "problems": [
+        "Con documentación escasa el texto debe decir que faltan datos."
       ]
     }
   }

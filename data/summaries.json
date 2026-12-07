@@ -1746,17 +1746,23 @@
     "301463691": {
       "id": 301463691,
       "fullName": "ransome1/sleek",
-      "text": "Es una aplicación de listas de tareas para Windows, macOS y Linux basada en el formato todo.txt, que guarda las tareas en un archivo de texto. Permite filtrarlas por etiquetas, agruparlas y buscarlas, y archivar las terminadas. Útil si quieres una lista de tareas sencilla y compatible con otras apps de todo.txt.",
-      "detail": "Vigila el archivo de tareas para mostrar los cambios que hagan otras aplicaciones y está disponible en varios idiomas.",
+      "text": "Es una aplicación de escritorio para Windows, macOS y Linux que gestiona listas de tareas basadas en el formato todo.txt. Permite crear tareas, buscar texto completo, filtrar por etiquetas y agrupar tareas de forma personalizada. También soporta la creación de alarmas y la archivación de tareas completadas en archivos separados.",
+      "detail": null,
       "kinds": [
         "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
-        "description": "fig5ff",
+        "description": "brwlnx",
         "readmeLength": 2290
       },
-      "updatedAt": "2026-11-19T08:25:51.666Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:40:15.241Z"
     },
     "305793798": {
       "id": 305793798,
@@ -4324,6 +4330,27 @@
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
     },
+    "1093596767": {
+      "id": 1093596767,
+      "fullName": "Shrey113/Adb-Device-Manager-2",
+      "text": "Es una aplicación de escritorio para Windows y Linux que gestiona dispositivos Android. Permite reflejar la pantalla del móvil y controlar llamadas, notificaciones o reproducción multimedia mediante dos modos: uno que usa conexión directa por USB o inalámbrica, y otro que sincroniza todo sin cables usando Wi-Fi local. Útil para usuarios que quieren controlar su teléfono desde el ordenador de forma segura y transparente.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "dccwpv",
+        "readmeLength": 2865
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:29:09.397Z"
+    },
     "1097610670": {
       "id": 1097610670,
       "fullName": "FirstEverTech/Universal-Intel-Chipset-Updater",
@@ -4971,6 +4998,28 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-06T20:44:47.246Z"
+    },
+    "1307151540": {
+      "id": 1307151540,
+      "fullName": "PS4-OpenGNM/opengnm-psbc",
+      "text": "Es una biblioteca y herramienta de compilación para convertir código gráfico SPIR-V en formatos binarios compatibles con PlayStation 4 y PlayStation 5. Permite generar archivos de shaders específicos para las diferentes arquitecturas de GPU de ambas consolas, incluyendo soporte para todas las etapas de shaders como vértice, fragmento y computación. Útil para desarrolladores que crean aplicaciones propias o homebrew en estas plataformas.",
+      "detail": null,
+      "kinds": [
+        "cli",
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "23pqao",
+        "readmeLength": 2692
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:36:08.483Z"
     },
     "1310758816": {
       "id": 1310758816,
@@ -7239,6 +7288,28 @@
       },
       "updatedAt": "2026-11-19T08:29:38.702Z"
     },
+    "1462317223": {
+      "id": 1462317223,
+      "fullName": "michvllni/mcp-azahar",
+      "text": "Es un servidor MCP y una línea de comandos para automatizar pruebas de software en la consola Nintendo 3DS usando el emulador Azahar. Permite lanzar aplicaciones, enviar entradas, tomar capturas de pantalla, leer y escribir en la memoria, guardar partidas y verificar el estado del programa. Está diseñado para ejecutarse en entornos locales o en sistemas de integración continua, requiriendo Azahar versión 2127.0 o superior y Go para construirlo desde el código fuente.",
+      "detail": null,
+      "kinds": [
+        "selfhosted",
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "7h5qh9",
+        "readmeLength": 10639
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:31:55.415Z"
+    },
     "1462328399": {
       "id": 1462328399,
       "fullName": "fabianquilpue/Laura_WordProcessor_3DS",
@@ -7538,15 +7609,15 @@
     "1466783785": {
       "id": 1466783785,
       "fullName": "pleft/PSP2DC",
-      "text": "Es un proyecto de hardware que convierte una consola PSP en controlador y pantalla para una Dreamcast. Permite jugar a la Dreamcast usando los botones de la PSP y ver la pantalla del VMU en el dispositivo, además de usar la PSP como teclado o memoria. Funciona mediante un adaptador con chip RP2040-Zero que se conecta por USB y utiliza el bus Maple.",
+      "text": "Es un adaptador USB que convierte una PSP en controlador y pantalla para una Dreamcast. Permite jugar con los botones de la PSP, ver la pantalla del VMU en ella, usar la memoria de la PSP como tarjetas de memoria y actuar como teclado. Funciona como un complemento para programas de Dreamcast como KallistiOS.",
       "detail": null,
       "kinds": [
-        "config"
+        "plugin"
       ],
       "origin": "llm",
       "basis": {
-        "description": "t06d9f",
-        "readmeLength": 10530
+        "description": "8j7h23",
+        "readmeLength": 10810
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7554,7 +7625,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-27T21:28:08.484Z"
+      "updatedAt": "2026-12-07T08:41:37.499Z"
     },
     "1466840764": {
       "id": 1466840764,
@@ -8723,6 +8794,27 @@
       },
       "updatedAt": "2026-12-02T11:09:34.019Z"
     },
+    "1480451404": {
+      "id": 1480451404,
+      "fullName": "CheeserLPC/PSX2CTR",
+      "text": "PSX2CTR es una biblioteca o SDK en C que permite recompilar juegos de PlayStation 1 para ejecutarse en la consola New Nintendo 3DS. Permite traducir el código MIPS original a C11 y renderizar gráficos directamente en la GPU PICA200 de la consola. Está diseñado principalmente para desarrolladores que quieran portar juegos antiguos a hardware moderno sin usar emuladores tradicionales.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "99enqy",
+        "readmeLength": 9613
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:34:37.357Z"
+    },
     "1480488820": {
       "id": 1480488820,
       "fullName": "0xEllison/PocketAgent3DS",
@@ -8887,6 +8979,46 @@
       },
       "updatedAt": "2026-12-04T13:36:22.075Z"
     },
+    "1483861183": {
+      "id": 1483861183,
+      "fullName": "onurerensavci/PicOs",
+      "text": "PicOs es una herramienta gratuita para gestionar tarjetas SD de cartuchos flash para Nintendo DS que ejecutan Pico Launcher. Permite descargar carátulas de juegos, crear copias de seguridad de partidas, ordenar juegos por puntuación Metacritic e instalar actualizaciones del lanzador directamente en la tarjeta. Está disponible para Windows, Linux y macOS sin necesidad de instalar nada en el ordenador.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1bm1qk4",
+        "readmeLength": 5617
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:35:19.497Z"
+    },
+    "1483983821": {
+      "id": 1483983821,
+      "fullName": "mchjcr/Pet3DS",
+      "text": "Es un conjunto de mascotas animadas para el menú HOME de las consolas Nintendo 3DS antiguas y nuevas. Permite elegir hasta tres personajes, configurar su estilo y comportamiento, e instalarlos directamente en el sistema. Útil para usuarios que tengan Luma3DS instalado en su consola y quieran personalizar su menú principal con personajes de videojuegos y anime.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "3yqt3",
+        "readmeLength": 4250
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:30:24.234Z"
+    },
     "1484527436": {
       "id": 1484527436,
       "fullName": "ooooorion/PSKatana",
@@ -8991,6 +9123,25 @@
       },
       "updatedAt": "2026-12-06T07:47:06.342Z"
     },
+    "1486034091": {
+      "id": 1486034091,
+      "fullName": "sansy02/azahar-fold3ds",
+      "text": "Es un emulador de Nintendo 3DS diseñado para dispositivos Android plegables como el Samsung Galaxy Z Fold7. Permite ejecutar juegos en formato .3ds, .z3ds o .cia con soporte para decryption y descarga de archivos oficiales, además de simular la apariencia física de diferentes consolas con botones táctiles y vibración. Está basado en Azahar RF y AzaharPlus.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "hdlgo2",
+        "readmeLength": 1632
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:36:59.897Z"
+    },
     "1486081564": {
       "id": 1486081564,
       "fullName": "SancioPanza88/Disney-2D-Animation-Studio-NDSi",
@@ -9053,6 +9204,70 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-06T20:44:22.600Z"
+    },
+    "1486402605": {
+      "id": 1486402605,
+      "fullName": "jrbarkin/ff7-3ds",
+      "text": "Es un proyecto experimental que ejecuta Final Fantasy VII en la consola Nintendo 3DS sin usar un emulador. Permite correr la lógica del juego original en el procesador ARM11 de la consola, reemplazando solo los componentes de Windows por servicios nativos como Citro3D para gráficos y NDSP para sonido. Está diseñado para funcionar en la familia New 3DS y requiere que el usuario traiga su propia copia de Steam.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "6vyaqi",
+        "readmeLength": 15014
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:31:08.784Z"
+    },
+    "1486499194": {
+      "id": 1486499194,
+      "fullName": "goyagoya2986/Tricord-3rd-Enhanced",
+      "text": "Es una versión mejorada del cliente de Discord para la consola Nintendo 3DS. Permite enviar imágenes y videos desde la tarjeta SD, reproducir mensajes de voz y guardar archivos adjuntos en el dispositivo. Útil para usuarios que quieren usar Discord en su 3DS con funciones extra.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "kp3p0g",
+        "readmeLength": 4454
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:32:32.861Z"
+    },
+    "1486569577": {
+      "id": 1486569577,
+      "fullName": "CheeserLPC/Spyro-PSX2CTR-N3DS",
+      "text": "Es un proyecto experimental que recompila el juego Spyro the Dragon para la consola New Nintendo 3DS. Permite ejecutarlo a 60 fps con pantalla ancha y actualizaciones automáticas, pero requiere que el usuario construya el archivo de juego desde su propia copia del disco original. Faltan datos sobre los requisitos exactos de instalación y la disponibilidad de las fuentes del juego legalmente obtenidas.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "n8p4cl",
+        "readmeLength": 9223
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-07T08:33:53.165Z"
     }
   }
 }

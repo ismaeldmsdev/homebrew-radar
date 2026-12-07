@@ -106,21 +106,9 @@
         "readmeLength": 4268
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-11-23T07:58:00.706Z",
+      "at": "2026-12-07T08:38:25.913Z",
       "problems": [
         "Menciona «código abierto» pero la documentación no lo respalda."
-      ]
-    },
-    "1307151540": {
-      "fullName": "PS4-OpenGNM/opengnm-psbc",
-      "basis": {
-        "description": "23pqao",
-        "readmeLength": 2692
-      },
-      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-11-23T07:53:09.425Z",
-      "problems": [
-        "Longitud fuera de rango (483 caracteres)."
       ]
     },
     "1376170277": {
@@ -430,6 +418,18 @@
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
       "at": "2026-12-06T20:48:39.068Z",
+      "problems": [
+        "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
+    "1486682067": {
+      "fullName": "EduDicaseGameplay/NewSuperMarioBros2-X360",
+      "basis": {
+        "description": "1hgosps",
+        "readmeLength": 1789
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-07T08:39:38.795Z",
       "problems": [
         "Con documentación escasa el texto debe decir que faltan datos."
       ]

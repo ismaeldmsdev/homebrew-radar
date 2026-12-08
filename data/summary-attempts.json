@@ -374,6 +374,18 @@
         "No menciona la plataforma principal que indica la descripción del autor."
       ]
     },
+    "1482469917": {
+      "fullName": "bukovinianforest/DarkSouls3DS",
+      "basis": {
+        "description": "8h0s8q",
+        "readmeLength": 4034
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-08T02:19:59.648Z",
+      "problems": [
+        "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
     "1482706759": {
       "fullName": "unowncollectables/Star-Wars-Jedi-Knight-New3ds",
       "basis": {

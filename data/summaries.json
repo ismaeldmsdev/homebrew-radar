@@ -1643,6 +1643,27 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "253628037": {
+      "id": 253628037,
+      "fullName": "rrroyal/Harbour",
+      "text": "Es una aplicación para gestionar servidores Docker y Portainer en dispositivos iOS, iPadOS y macOS. Permite visualizar detalles de contenedores como su estado y logs, además de desplegar y eliminar stacks sin necesidad de conexión a internet. Funciona como cliente móvil para controlar tu infraestructura desde el teléfono o tablet.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "pm01fi",
+        "readmeLength": 790
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:15:49.682Z"
+    },
     "258649062": {
       "id": 258649062,
       "fullName": "2fast-team/2fast",
@@ -4086,6 +4107,44 @@
       },
       "updatedAt": "2026-12-02T11:06:01.458Z"
     },
+    "1014382849": {
+      "id": 1014382849,
+      "fullName": "Yoyito3D1/Compus-CandyCrush",
+      "text": "Es un repositorio con código en ensamblador ARM y C para la consola Nintendo DS. Permite implementar la lógica de caída de fichas, dibujar fondos y escalar gráficos usando temporizadores. Útil para estudiantes que desarrollan juegos de emparejamiento en hardware antiguo.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "stawm1",
+        "readmeLength": 3946
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:17:55.563Z"
+    },
+    "1018618241": {
+      "id": 1018618241,
+      "fullName": "Yoyito3D1/ESO_GarlicOS",
+      "text": "Es un sistema operativo educativo para la consola Nintendo DS, escrito en ensamblador ARM. Permite ejecutar hasta 15 procesos con un sistema de programación por turnos que se actualiza en cada interrupción VBlank, además de gestionar tiempos de espera, uso de CPU y semáforos binarios. Está diseñado como proyecto universitario para aprender sobre estructuras de sistemas operativos en hardware específico.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "95j4ur",
+        "readmeLength": 4208
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:18:58.946Z"
+    },
     "1022457744": {
       "id": 1022457744,
       "fullName": "nonbili/Nora",
@@ -4529,6 +4588,27 @@
       },
       "updatedAt": "2026-12-06T20:42:50.137Z"
     },
+    "1111978380": {
+      "id": 1111978380,
+      "fullName": "dongdongbh/Mindwtr",
+      "text": "Es una aplicación gratuita para gestionar tareas y ideas en ordenadores y móviles. Permite capturar actividades, dividir planes en pasos concretos y realizar revisiones semanales guiadas. Funciona sin necesidad de crear cuenta ni conexión a internet.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "x251qc",
+        "readmeLength": 5761
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:15:29.378Z"
+    },
     "1131512003": {
       "id": 1131512003,
       "fullName": "phantomptr/ps5upload",
@@ -4956,6 +5036,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-20T07:28:29.593Z"
+    },
+    "1303048530": {
+      "id": 1303048530,
+      "fullName": "Wiilink-J/3DS_DSi_Suite",
+      "text": "Es una herramienta gráfica en Python para gestionar archivos de Nintendo 3DS y DSi. Permite instalar archivos CIA y NDS, incluso mediante códigos QR, y configura conexiones inalámbricas para descargar contenido. Funciona directamente en el hardware de consolas antiguas y nuevas de Nintendo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1haje4b",
+        "readmeLength": 13921
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:16:19.548Z"
     },
     "1303476280": {
       "id": 1303476280,
@@ -7961,6 +8062,27 @@
       },
       "updatedAt": "2026-11-24T00:06:12.647Z"
     },
+    "1469118917": {
+      "id": 1469118917,
+      "fullName": "badda71/uae3DSng",
+      "text": "Es un emulador de consola para Nintendo 3DS que permite jugar juegos de Amiga. Funciona en la consola New 3DS y soporta juegos de disco (WHDLoad) con buena velocidad, aunque en modelos antiguos podría ir más lento. Está en desarrollo y requiere configuración técnica para construirlo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "bwn4l3",
+        "readmeLength": 7367
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:16:51.937Z"
+    },
     "1469318277": {
       "id": 1469318277,
       "fullName": "finthetechguy/ctrpass",
@@ -9104,16 +9226,16 @@
     },
     "1485452710": {
       "id": 1485452710,
-      "fullName": "qiuyang1008/CheatEngine-Emulator-Memory-Plugin",
-      "text": "Es un complemento para Cheat Engine que permite usar códigos de consola en emuladores. Permite mapear la memoria de emuladores como Switch o SNES directamente a las direcciones nativas de la consola para que los trucos funcionen sin problemas. Útil para jugadores que quieren aplicar códigos de consola en emuladores de PC.",
+      "fullName": "qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin",
+      "text": "Es un complemento para Cheat Engine que permite analizar la memoria de emuladores de videojuegos retro. Permite detectar automáticamente los procesos de emuladores compatibles y resolver direcciones de memoria específicas para cada uno. Útil para programadores que quieran usar Cheat Engine para modificar juegos en consolas virtuales como Nintendo Switch o 3DS.",
       "detail": null,
       "kinds": [
         "plugin"
       ],
       "origin": "llm",
       "basis": {
-        "description": "bdufhd",
-        "readmeLength": 3964
+        "description": "1fj002k",
+        "readmeLength": 15995
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -9121,7 +9243,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-06T07:47:06.342Z"
+      "updatedAt": "2026-12-08T02:21:27.136Z"
     },
     "1486034091": {
       "id": 1486034091,
@@ -9268,6 +9390,47 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-07T08:33:53.165Z"
+    },
+    "1487353887": {
+      "id": 1487353887,
+      "fullName": "SilentMystification/ctr-devkit",
+      "text": "Es un conjunto de herramientas de desarrollo en C para crear juegos o aplicaciones propias (homebrew) en la consola Nintendo 3DS. Permite gestionar fallos del sistema mediante un manejador de colapsos, actualizar actualizaciones OTA, supervisar el rendimiento y medir métricas de rendimiento. Está diseñado exclusivamente para programadores que trabajan con libctru en esta plataforma.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "sdv64c",
+        "readmeLength": 24701
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:20:33.374Z"
+    },
+    "1487728359": {
+      "id": 1487728359,
+      "fullName": "jaxenisr/azahar-metro",
+      "text": "Es una interfaz de estilo metro diseñada para el emulador Azahar de Nintendo 3DS. Permite gestionar la apariencia visual dentro del programa que simula la consola. Faltan datos sobre su funcionamiento concreto y requisitos de instalación.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "zvoes1",
+        "readmeLength": null
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T02:20:56.615Z"
     }
   }
 }

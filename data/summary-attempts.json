@@ -111,6 +111,18 @@
         "Menciona «código abierto» pero la documentación no lo respalda."
       ]
     },
+    "1308026315": {
+      "fullName": "Team-BrewSearch/CTGP-7-Mod-Manager",
+      "basis": {
+        "description": "154k2dx",
+        "readmeLength": 1231
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-08T23:44:55.614Z",
+      "problems": [
+        "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
     "1376170277": {
       "fullName": "morrisonion/TID-DB",
       "basis": {
@@ -299,6 +311,18 @@
         "Menciona «código abierto» pero la documentación no lo respalda.",
         "Menciona «tiempo real» pero la documentación no lo respalda.",
         "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
+    "1465042309": {
+      "fullName": "silviognotti/HK3DS",
+      "basis": {
+        "description": "9hha4r",
+        "readmeLength": 8502
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-08T23:46:07.478Z",
+      "problems": [
+        "Menciona «código abierto» pero la documentación no lo respalda."
       ]
     },
     "1467618290": {

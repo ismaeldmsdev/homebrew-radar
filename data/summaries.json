@@ -2170,6 +2170,25 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "403321149": {
+      "id": 403321149,
+      "fullName": "FluBBaOfWard/NitroGrafx",
+      "text": "Es un emulador para la consola PC-Engine/TurboGrafx-16 diseñado para funcionar en Nintendo DS y 3DS. Permite cargar juegos desde tarjetas de memoria o discos CD-ROM, gestionar múltiples jugadores y guardar o restaurar el estado de la partida. Está pensado para usuarios que quieren jugar a juegos antiguos en sus dispositivos portátiles.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "j7bosr",
+        "readmeLength": 4617
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:42:32.815Z"
+    },
     "413486077": {
       "id": 413486077,
       "fullName": "argoproj-labs/hera",
@@ -3132,6 +3151,28 @@
       },
       "updatedAt": "2026-11-19T08:29:38.702Z"
     },
+    "747929369": {
+      "id": 747929369,
+      "fullName": "logdyhq/logdy-core",
+      "text": "Logdy es una herramienta ligera que funciona como un visor de registros en tiempo real para desarrolladores. Permite filtrar y analizar logs desde archivos, sockets o APIs mediante una interfaz web integrada, además de soportarse como biblioteca en Go. Está disponible como programa independiente o como servicio en Raspberry Pi.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "aetqvl",
+        "readmeLength": 4399
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:41:52.914Z"
+    },
     "749092533": {
       "id": 749092533,
       "fullName": "open-wanderer/wanderer",
@@ -3873,18 +3914,23 @@
     "957592072": {
       "id": 957592072,
       "fullName": "metadist/synaplan",
-      "text": "Es una plataforma para crear asistentes de IA que responden con los documentos de tu organización en tu web, WhatsApp, correo, Outlook o Nextcloud. Permite combinar modelos locales y en la nube y ver cuánto cuesta cada respuesta. Pensada para empresas que quieren controlar sus datos y su gasto en IA.",
-      "detail": "Alojarla en tu propio servidor es gratis; la versión alojada por sus autores es de pago o requiere invitación.",
+      "text": "Es una plataforma de IA de código abierto que permite crear agentes inteligentes para gestionar documentos y conectarlos con canales como WhatsApp, email, Outlook o Nextcloud. Permite ejecutar modelos locales con Ollama junto con modelos en la nube de proveedores como OpenAI o Anthropic, mostrando el coste de cada respuesta. Útil para empresas que quieren controlar dónde se procesan sus datos y qué modelos se usan en sus flujos de trabajo.",
+      "detail": null,
       "kinds": [
-        "selfhosted",
-        "config"
+        "selfhosted"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
         "description": "1vxvoft",
-        "readmeLength": 4986
+        "readmeLength": 7488
       },
-      "updatedAt": "2026-11-19T08:27:41.922Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:48:10.503Z"
     },
     "959123498": {
       "id": 959123498,
@@ -5473,6 +5519,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-24T22:39:37.774Z"
+    },
+    "1387837422": {
+      "id": 1387837422,
+      "fullName": "endercodezz/P3P3DS",
+      "text": "P3P3DS es un proyecto de investigación independiente que permite ejecutar Shin Megami Tensei: Persona 3 Portable en consolas New Nintendo 3DS. Actualmente es jugable sin sonido ni película de apertura, pero permite guardar partidas y renderizar escenas de batalla con diferentes velocidades según la consola. Está en desarrollo temprano y requiere pruebas en hardware real.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "mg499u",
+        "readmeLength": 30196
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:43:14.542Z"
     },
     "1388370711": {
       "id": 1388370711,
@@ -8792,6 +8859,27 @@
       },
       "updatedAt": "2026-12-02T11:07:59.440Z"
     },
+    "1476963792": {
+      "id": 1476963792,
+      "fullName": "FelixRud1337/pocket-gba-bios-dumper",
+      "text": "Es un programa experimental para descargar la BIOS de tu propia consola Game Boy Advance usando solo un Analogue Pocket y un cable de enlace. Permite respaldar los datos de guardado de juegos, incluyendo memoria Flash de 128 KB. Está diseñado para funcionar con hardware físico real y no requiere PC ni cartuchos de memoria.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1y64bph",
+        "readmeLength": 9170
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:44:00.937Z"
+    },
     "1477094605": {
       "id": 1477094605,
       "fullName": "sp00nznet/rogue-recomp",
@@ -9182,6 +9270,27 @@
       },
       "updatedAt": "2026-12-05T20:41:45.730Z"
     },
+    "1484690367": {
+      "id": 1484690367,
+      "fullName": "Halyard-Interactive/popcorn-and-play",
+      "text": "Es una aplicación para la consola Nintendo 3DS que funciona conectada a un ordenador con Windows. Permite ver videos de YouTube en la consola, gestionar suscripciones y historial, y reproducir contenido sin internet guardándolo en la tarjeta SD. Útil para ver YouTube en la 3DS con funciones extra como saltar publicidad y cambiar de capítulo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1wzrhat",
+        "readmeLength": 6401
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:46:45.856Z"
+    },
     "1485014000": {
       "id": 1485014000,
       "fullName": "ronokopl/ThemezerBrowser-3DS",
@@ -9244,6 +9353,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-08T02:21:27.136Z"
+    },
+    "1485794004": {
+      "id": 1485794004,
+      "fullName": "timoshapirozjok/franbow-3ds",
+      "text": "Este repositorio contiene parches y guías para ejecutar la consola Cinnamon en la Nintendo 3DS. Permite instalar una aplicación dedicada que carga gráficos y audio preprocesados directamente en el sistema, además de gestionar controles específicos como el círculo de dirección y botones A y B. Es útil para usuarios que ya poseen una copia de Fran Bow y quieren jugarla en su consola modificada sin necesidad de usar el lanzador principal.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hbkxqg",
+        "readmeLength": 3833
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-08T23:47:27.530Z"
     },
     "1486034091": {
       "id": 1486034091,

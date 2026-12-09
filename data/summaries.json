@@ -2066,6 +2066,27 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "365067598": {
+      "id": 365067598,
+      "fullName": "4xmen/anubias",
+      "text": "Anubias es una herramienta de desarrollo para crear aplicaciones móviles y de escritorio. Permite diseñar interfaces con componentes arrastrables y escribir código que se parece al JavaScript. Útil para programadores que quieren construir apps para Android, iOS, Windows, Linux o macOS sin complicaciones.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1xbjmkx",
+        "readmeLength": 1280
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:39:50.502Z"
+    },
     "365300077": {
       "id": 365300077,
       "fullName": "OliveTin/OliveTin",
@@ -3914,14 +3935,14 @@
     "957592072": {
       "id": 957592072,
       "fullName": "metadist/synaplan",
-      "text": "Es una plataforma de IA de código abierto que permite crear agentes inteligentes para gestionar documentos y conectarlos con canales como WhatsApp, email, Outlook o Nextcloud. Permite ejecutar modelos locales con Ollama junto con modelos en la nube de proveedores como OpenAI o Anthropic, mostrando el coste de cada respuesta. Útil para empresas que quieren controlar dónde se procesan sus datos y qué modelos se usan en sus flujos de trabajo.",
+      "text": "Es una plataforma de inteligencia artificial de código abierto para gestionar y automatizar tareas en tu propio servidor. Permite crear agentes que responden en múltiples canales como WhatsApp, correo electrónico, Outlook o en archivos de Nextcloud y ownCloud, además de ejecutar modelos locales o en la nube. Útil para empresas que necesitan control total sobre sus datos y costes de las respuestas de la IA.",
       "detail": null,
       "kinds": [
         "selfhosted"
       ],
       "origin": "llm",
       "basis": {
-        "description": "1vxvoft",
+        "description": "y9gi68",
         "readmeLength": 7488
       },
       "generator": {
@@ -3930,7 +3951,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-08T23:48:10.503Z"
+      "updatedAt": "2026-12-09T11:44:17.361Z"
     },
     "959123498": {
       "id": 959123498,
@@ -4434,6 +4455,27 @@
         "readmeLength": 7797
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
+    },
+    "1093197598": {
+      "id": 1093197598,
+      "fullName": "869413421/ai-moive-studio",
+      "text": "Es una plataforma de creación de videos con IA que se puede instalar en tu propio servidor usando Docker. Permite organizar el proceso creativo en un lienzo infinito donde conectas nodos de texto, imágenes y videos mediante un asistente de lenguaje natural. También gestiona la generación de guiones, diálogos y la publicación final en plataformas como Bilibili.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "y0vfwm",
+        "readmeLength": 1469
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:40:17.689Z"
     },
     "1093596767": {
       "id": 1093596767,
@@ -5825,6 +5867,27 @@
       },
       "updatedAt": "2026-11-30T08:40:55.766Z"
     },
+    "1407412566": {
+      "id": 1407412566,
+      "fullName": "roastme/cyano3ds",
+      "text": "Es un proyecto experimental que ejecuta Android en la consola Nintendo 3DS. Permite arrancar CyanogenMod como un payload desde la tarjeta SD sin escribir en la memoria interna del dispositivo. Útil para desarrolladores que quieren probar sistemas Android en hardware antiguo, aunque con limitaciones como falta de pantalla superior funcional o Bluetooth.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "uraldo",
+        "readmeLength": 3590
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:41:30.214Z"
+    },
     "1407624333": {
       "id": 1407624333,
       "fullName": "R2two/R2RETRO",
@@ -5950,6 +6013,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-06T20:47:12.397Z"
+    },
+    "1412941414": {
+      "id": 1412941414,
+      "fullName": "zzcx88/neo3ds",
+      "text": "Es un emulador de juegos NeoGeo para la consola Nintendo 3DS. Permite convertir archivos MAME en juegos instalables, ejecutarlos a 60 fps sin saltarse cuadros y gestionar configuraciones de botones o guardados rápidos. Está diseñado para funcionar en la consola portátil y requiere preparar el sistema con firmware personalizado antes de usarlo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "10aome",
+        "readmeLength": 14581
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:40:42.066Z"
     },
     "1415749885": {
       "id": 1415749885,
@@ -6511,16 +6595,15 @@
     },
     "1433559443": {
       "id": 1433559443,
-      "fullName": "EstebanPdN/sm64ds-3ds",
-      "text": "Es un proyecto en desarrollo que adapta el videojuego Super Mario 64 DS para la consola Nintendo 3DS. Permite jugar con controles analógicos, pantalla táctil y una interfaz que utiliza ambas pantallas de la consola. Está diseñado para funcionar en sistemas Old y New Nintendo 3DS, aunque su rendimiento aún está siendo probado.",
+      "fullName": "EstebanPdN/super-mario-64-3ds",
+      "text": "Es un proyecto experimental que adapta Super Mario 64 DS para la consola Nintendo 3DS. Permite jugar con controles analógicos, pantalla dividida y modo 3D estereoscópico, además de ofrecer opciones para bloquear el FPS en 30 o 60 cuadros por segundo. Faltan datos sobre la compatibilidad completa y detalles de los requisitos de hardware específicos para cada modelo de consola.",
       "detail": null,
-      "kinds": [
-        "app"
-      ],
+      "kinds": [],
       "origin": "llm",
+      "limited": true,
       "basis": {
-        "description": "vmw1yl",
-        "readmeLength": 4805
+        "description": "bfu2js",
+        "readmeLength": 4416
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -6528,7 +6611,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-27T21:29:44.493Z"
+      "updatedAt": "2026-12-09T11:45:05.127Z"
     },
     "1435370926": {
       "id": 1435370926,
@@ -6891,6 +6974,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-06T07:47:29.829Z"
+    },
+    "1447823515": {
+      "id": 1447823515,
+      "fullName": "techknight/loopy-attorney",
+      "text": "Es un proyecto para convertir la consola Casio Loopy en una versión portátil del juego Phoenix Wright: Ace Attorney. Permite jugar los casos 1 a 4 con soporte para ratón y una función especial de impresora de stickers que extrae evidencias del juego. Requiere que el usuario tenga su propia copia del ROM del Nintendo DS para construir el juego.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "lvguvm",
+        "readmeLength": 7737
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:43:02.697Z"
     },
     "1448514288": {
       "id": 1448514288,
@@ -8421,6 +8525,27 @@
       },
       "updatedAt": "2026-11-26T08:36:15.840Z"
     },
+    "1472473487": {
+      "id": 1472473487,
+      "fullName": "EstebanPdN/forge-3ds-converter",
+      "text": "Es una herramienta de escritorio para Windows, macOS y Linux que prepara datos de juegos para portar en Nintendo 3DS. Permite seleccionar un juego, cargar una imagen de disco o descarga de cartucho y generar archivos convertidos localmente. Útil para usuarios que quieren ejecutar versiones modificadas de juegos en consolas antiguas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1f52q1s",
+        "readmeLength": 3919
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:42:15.796Z"
+    },
     "1472912620": {
       "id": 1472912620,
       "fullName": "mkworldbigfan/MyCoolMusicPlayer",
@@ -9354,6 +9479,28 @@
       },
       "updatedAt": "2026-12-08T02:21:27.136Z"
     },
+    "1485640322": {
+      "id": 1485640322,
+      "fullName": "Nookitlicious/Project-Zomboid-3DS",
+      "text": "Es una versión experimental de Project Zomboid adaptada para la consola Nintendo 3DS, creada por la comunidad y mantenida por Nookitlicious. Permite jugar en modo supervivencia con controles táctiles en la pantalla inferior, gráficos originales convertidos y un mundo persistente con inventario y recursos aleatorios. Requiere una copia legal del juego en PC y no incluye vehículos ni multijugador.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "za2gwv",
+        "readmeLength": 10742
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:43:52.133Z"
+    },
     "1485794004": {
       "id": 1485794004,
       "fullName": "timoshapirozjok/franbow-3ds",
@@ -9561,6 +9708,69 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-08T02:20:56.615Z"
+    },
+    "1489294971": {
+      "id": 1489294971,
+      "fullName": "Zabhahs/Controlcraft3DS",
+      "text": "Es un complemento para Minecraft: Java Edition que convierte una New Nintendo 3DS en un controlador inalámbrico y una pantalla secundaria. Permite jugar con el mando de la consola, ver un mapa en tiempo real en la pantalla superior y gestionar el inventario en la inferior. Funciona mediante la consola y un mod de Fabric en el PC sin instalar drivers en el sistema.",
+      "detail": null,
+      "kinds": [
+        "plugin"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "tqxgfo",
+        "readmeLength": 7054
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:41:54.282Z"
+    },
+    "1489306004": {
+      "id": 1489306004,
+      "fullName": "YayaDaxter/CTW-n3ds",
+      "text": "Este repositorio contiene el código original del juego Grand Theft Auto: Chinatown Wars para que se ejecute directamente en la consola New Nintendo 3DS. Permite cargar tu propia copia del juego y usar un programa de construcción para crear un archivo instalable (.cia) compatible con el sistema. El proyecto no incluye ningún dato del juego, por lo que necesitas tener tu propia copia legal para jugar.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "6ujkhg",
+        "readmeLength": 32468
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:41:06.917Z"
+    },
+    "1489701836": {
+      "id": 1489701836,
+      "fullName": "jcianci12/3ds-aurora-remote",
+      "text": "Es una herramienta escrita en Python que permite instalar aplicaciones en una consola Nintendo 3DS con AuroraOS a través de Wi-Fi. Permite escribir archivos directamente en el sistema sin necesidad de cambiar la tarjeta SD ni usar menús especiales, verificando cada escritura leyendo el archivo de nuevo en la consola. Está diseñada para desarrolladores que trabajan con este sistema específico y su entorno de desarrollo.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1u9nfg3",
+        "readmeLength": 2595
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-09T11:43:27.840Z"
     }
   }
 }

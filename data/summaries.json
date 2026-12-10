@@ -2191,6 +2191,25 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "403291625": {
+      "id": 403291625,
+      "fullName": "FluBBaOfWard/S8DS",
+      "text": "Es un emulador para sistemas de 8 bits de Sega en consolas Nintendo DS y 3DS. Permite cargar juegos de consolas como Sega Master System o Game Gear y gestionar estados guardados o parches IPS. Es útil para jugadores que quieren probar retrojuegos en sus dispositivos portátiles.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "oyauli",
+        "readmeLength": 6667
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:18:51.463Z"
+    },
     "403321149": {
       "id": 403321149,
       "fullName": "FluBBaOfWard/NitroGrafx",
@@ -2709,6 +2728,27 @@
       },
       "updatedAt": "2026-11-19T20:51:03.073Z"
     },
+    "591995344": {
+      "id": 591995344,
+      "fullName": "rush86999/atom",
+      "text": "Atom es una plataforma de automatización de flujos de trabajo para empresas que se instala en un servidor propio. Permite entrenar agentes de inteligencia artificial con reglas de negocio específicas para tareas como la preparación de cotizaciones o la revisión de facturas. Útil para equipos que quieren automatizar procesos internos manteniendo un control total sobre los datos y las decisiones.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "vc0qan",
+        "readmeLength": 13196
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:18:12.439Z"
+    },
     "603501606": {
       "id": 603501606,
       "fullName": "blocksds/libnds",
@@ -3175,16 +3215,16 @@
     "747929369": {
       "id": 747929369,
       "fullName": "logdyhq/logdy-core",
-      "text": "Logdy es una herramienta ligera que funciona como un visor de registros en tiempo real para desarrolladores. Permite filtrar y analizar logs desde archivos, sockets o APIs mediante una interfaz web integrada, además de soportarse como biblioteca en Go. Está disponible como programa independiente o como servicio en Raspberry Pi.",
+      "text": "Logdy es una herramienta para ver registros en tiempo real que funciona como un reemplazo web para comandos de terminal como grep o awk. Permite leer archivos, sockets, contenedores Docker y datos REST directamente en un navegador, además de ofrecer un editor de código con soporte de tipos para la integración con Go. Está diseñada para desarrolladores que necesitan inspeccionar flujos de datos locales de forma segura y sin dependencias externas.",
       "detail": null,
       "kinds": [
-        "app",
+        "selfhosted",
         "library"
       ],
       "origin": "llm",
       "basis": {
         "description": "aetqvl",
-        "readmeLength": 4399
+        "readmeLength": 10488
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -3192,7 +3232,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-08T23:41:52.914Z"
+      "updatedAt": "2026-12-10T03:27:34.754Z"
     },
     "749092533": {
       "id": 749092533,
@@ -3629,6 +3669,25 @@
         "readmeLength": 1855
       },
       "updatedAt": "2026-11-19T08:24:51.773Z"
+    },
+    "890104695": {
+      "id": 890104695,
+      "fullName": "pinkythegawd/MikePinku-unistore-3ds",
+      "text": "Es un archivo de configuración que contiene enlaces a aplicaciones para Nintendo 3DS. Permite añadirlo a Universal-Updater en la consola para descargar 120 aplicaciones curadas y con iconos verificados. Útil para usuarios que quieren acceder a software de terceros en su Nintendo 3DS.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1gbcc2s",
+        "readmeLength": 981
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:26:14.269Z"
     },
     "892394936": {
       "id": 892394936,
@@ -4798,6 +4857,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-22T07:07:58.698Z"
+    },
+    "1178361644": {
+      "id": 1178361644,
+      "fullName": "pinkythegawd/pinky-unistore",
+      "text": "Es una tienda personalizada para la consola Nintendo 3DS y 2DS que incluye 120 aplicaciones de desarrollo comunitario. Permite instalar programas con un solo clic y ofrece enlaces de descarga verificados en tiempo real para cada aplicación. Útil para usuarios con firmware personalizado que buscan gestionar herramientas, emuladores y juegos de forma segura en su dispositivo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1o7fv7c",
+        "readmeLength": 5588
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:25:52.157Z"
     },
     "1192378543": {
       "id": 1192378543,
@@ -9254,6 +9334,27 @@
       },
       "updatedAt": "2026-12-04T13:38:22.859Z"
     },
+    "1483003649": {
+      "id": 1483003649,
+      "fullName": "Tru3onYT/RandoMon-by-Tru3",
+      "text": "Es una aplicación de escritorio para Windows que organiza desafíos y partidas de Pokémon. Permite generar aleatoriamente la partida, gestionar retos, rastrear en tiempo real el equipo en vivo y personalizar superposiciones para transmitir. Útil para jugadores casuales, corredores de retos y creadores de contenido que emiten en Twitch o usan Stream Deck.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "7di10v",
+        "readmeLength": 20487
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:19:26.792Z"
+    },
     "1483025935": {
       "id": 1483025935,
       "fullName": "creator1116/n-gon-3ds",
@@ -9436,6 +9537,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-05T20:44:50.613Z"
+    },
+    "1485237704": {
+      "id": 1485237704,
+      "fullName": "pokyiscool/post-morte-3ds",
+      "text": "Es un instalador para convertir tarjetas microSD de Nintendo 3DS en un sistema Linux real. Permite configurar un entorno de escritorio con Openbox, el panel tint2 y el lanzador rofi, además de añadir soporte para teclado y ratón en pantalla. Útil para usuarios que ya tienen firmware personalizado y quieren ejecutar Linux en sus consolas.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1di0xo8",
+        "readmeLength": 18494
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:26:53.963Z"
     },
     "1485357981": {
       "id": 1485357981,
@@ -9751,6 +9873,27 @@
       },
       "updatedAt": "2026-12-09T11:41:06.917Z"
     },
+    "1489374017": {
+      "id": 1489374017,
+      "fullName": "K0RG-06-CA/ytm-3ds",
+      "text": "Es un cliente de YouTube Music diseñado para funcionar en la consola Nintendo 3DS y 2DS. Permite reproducir música en línea o desde tarjetas SD, con una interfaz estilo Windows Vista y un modo ahorro de batería cuando se cierra la tapa. También incluye una aplicación de acompañamiento para PC en Rust que facilita la gestión de archivos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "17amjsz",
+        "readmeLength": 8507
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:23:17.599Z"
+    },
     "1489701836": {
       "id": 1489701836,
       "fullName": "jcianci12/3ds-aurora-remote",
@@ -9771,6 +9914,153 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-09T11:43:27.840Z"
+    },
+    "1489751042": {
+      "id": 1489751042,
+      "fullName": "amt911/firmsync",
+      "text": "Es una aplicación homebrew para la Nintendo 3DS que actualiza y sincroniza componentes del sistema. Permite mantener al día Luma3DS y GodMode9, sincronizando el archivo boot.firm con CTRNAND para permitir arranques sin tarjeta SD, y gestiona la instalación de otras apps homebrew desde listas personalizadas. Útil para usuarios avanzados que necesitan actualizar herramientas de la consola de forma segura.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1w4kch6",
+        "readmeLength": 5833
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:24:34.950Z"
+    },
+    "1490181346": {
+      "id": 1490181346,
+      "fullName": "SancioPanza88/DSi-VideoRecorder",
+      "text": "Es una aplicación homebrew para la consola Nintendo DSi que graba videos con sus cámaras internas. Permite visualizar la cámara en pantalla, grabar en formato AVI/MJPEG y gestionar los archivos en la tarjeta SD. Útil para usuarios que tienen una DSi real y quieren registrar videos directamente en el dispositivo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "et2vtm",
+        "readmeLength": 8902
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:21:15.887Z"
+    },
+    "1490338804": {
+      "id": 1490338804,
+      "fullName": "pinkythegawd/BrewShop",
+      "text": "Es una tienda de aplicaciones para la consola Nintendo 3DS que permite navegar, buscar e instalar programas de la comunidad. Funciona directamente en el hardware de la consola con una interfaz inspirada en la tienda oficial de Nintendo. Útil para usuarios que quieren acceder a software alternativo sin usar navegadores web externos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "2eyjhb",
+        "readmeLength": 2126
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:20:03.846Z"
+    },
+    "1490339521": {
+      "id": 1490339521,
+      "fullName": "pinkythegawd/LayerForge",
+      "text": "Es una herramienta para gestionar modificaciones en consolas Nintendo 3DS. Permite escanear títulos instalados, activar o desactivar mods con un solo clic y detectar conflictos de archivos. Útil para usuarios que quieren modificar juegos en la consola sin perder datos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "qxb5gv",
+        "readmeLength": 5069
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:22:34.914Z"
+    },
+    "1490494066": {
+      "id": 1490494066,
+      "fullName": "LetLutraCook/gaemboy-3ds-web",
+      "text": "Es un emulador web para consolas Nintendo 3DS, optimizado para funcionar en Safari de iPad. Permite jugar a juegos locales con controles táctiles avanzados y gestionar archivos de forma segura sin descargar nada. Útil para probar emuladores en navegadores modernos sin instalar nada.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "17uqajg",
+        "readmeLength": 6393
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:25:09.446Z"
+    },
+    "1490552553": {
+      "id": 1490552553,
+      "fullName": "oliverdoesshid/browser3ds",
+      "text": "Es un navegador web de texto para la consola Nintendo 3DS, diseñado para funcionar en dispositivos homebrew. Permite navegar por direcciones HTTP y HTTPS, seguir enlaces, mantener un historial de navegación y mostrar el texto de las páginas adaptado a la pantalla de la consola. Además, incluye funciones para bloquear anuncios, buscar en DuckDuckGo y descargar archivos multimedia a la memoria interna de la consola.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1xavqbd",
+        "readmeLength": 10417
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:21:56.067Z"
+    },
+    "1490603880": {
+      "id": 1490603880,
+      "fullName": "violetparr/swiggle",
+      "text": "Swiggle es un programa para la consola Nintendo 3DS que convierte dibujos en música. Al trazar líneas en la pantalla táctil, cada trazo se convierte en un instrumento musical diferente y suena como una melodía. Es útil para jugar y crear música generativa directamente en la consola 3DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "d7pf5x",
+        "readmeLength": 1814
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-10T03:23:49.640Z"
     }
   }
 }

@@ -1749,6 +1749,27 @@
       },
       "updatedAt": "2026-11-20T07:31:29.838Z"
     },
+    "288523518": {
+      "id": 288523518,
+      "fullName": "couler-proj/couler",
+      "text": "Couler es una biblioteca en Python diseñada para optimizar flujos de trabajo de aprendizaje automático en la nube. Permite definir y gestionar tareas de manera unificada que funcionan en motores como Argo Workflows, Tekton Pipelines y Apache Airflow. Está incluida en el paisaje de infraestructura nativa de la nube de CNCF y el paisaje de IA de LF AI.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "9t43jq",
+        "readmeLength": 5334
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:01:01.645Z"
+    },
     "300252678": {
       "id": 300252678,
       "fullName": "lowdefy/lowdefy",
@@ -2731,15 +2752,15 @@
     "591995344": {
       "id": 591995344,
       "fullName": "rush86999/atom",
-      "text": "Atom es una plataforma de automatización de flujos de trabajo para empresas que se instala en un servidor propio. Permite entrenar agentes de inteligencia artificial con reglas de negocio específicas para tareas como la preparación de cotizaciones o la revisión de facturas. Útil para equipos que quieren automatizar procesos internos manteniendo un control total sobre los datos y las decisiones.",
+      "text": "Atom es un sistema autoalojado para equipos de operaciones que automatiza tareas empresariales. Permite enseñar reglas a agentes de IA, revisar sus fuentes y aprobar acciones antes de ejecutarlas. Útil para gestionar procesos que requieren contexto de negocio y auditoría humana.",
       "detail": null,
       "kinds": [
         "selfhosted"
       ],
       "origin": "llm",
       "basis": {
-        "description": "vc0qan",
-        "readmeLength": 13196
+        "description": "joe19y",
+        "readmeLength": 4575
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -2747,7 +2768,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-10T03:18:12.439Z"
+      "updatedAt": "2026-12-11T06:05:35.631Z"
     },
     "603501606": {
       "id": 603501606,
@@ -4319,18 +4340,23 @@
     "1035165731": {
       "id": 1035165731,
       "fullName": "cogwheel0/conduit",
-      "text": "Es una aplicación para iPhone y Android que sirve para chatear con modelos de IA a través de Open WebUI, de tus propios servidores (como Ollama) o de servicios compatibles con OpenAI. Tus conversaciones se guardan en el móvil. Útil si tienes un servidor de IA propio y quieres usarlo desde el teléfono.",
-      "detail": "Permite conectar varios proveedores, adjuntar capturas a las conversaciones y, en iOS, usar el modelo local de Apple. Necesitas tu propio servidor o una clave de API.",
+      "text": "Conduit es una aplicación nativa para iOS, Android y escritorio (macOS, Windows, Linux) que actúa como cliente para asistentes de IA y modelos locales. Permite conectar directamente con servidores propios, Open WebUI, Ollama o endpoints compatibles con OpenAI sin necesidad de cuentas externas. Funciona en dispositivos que ejecutan iOS 16 o Android 7.0 y gestiona claves de API de forma segura en el almacenamiento del sistema operativo.",
+      "detail": null,
       "kinds": [
-        "app",
-        "config"
+        "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
-        "description": "1c2vtu4",
-        "readmeLength": 9719
+        "description": "7ea88z",
+        "readmeLength": 13187
       },
-      "updatedAt": "2026-11-19T08:24:51.773Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:05:07.653Z"
     },
     "1035958830": {
       "id": 1035958830,
@@ -4952,6 +4978,27 @@
         "readmeLength": 10225
       },
       "updatedAt": "2026-11-19T08:29:38.702Z"
+    },
+    "1216199839": {
+      "id": 1216199839,
+      "fullName": "colbyshores/forsaken-3ds",
+      "text": "Es una versión portada para la consola Nintendo 3DS del juego Forsaken Remastered. Permite jugar en 3D estereoscópico nativo con renderizado directo en la GPU de la consola y música decodificada por el hardware de sonido del dispositivo. Útil para jugadores que desean experimentar el título original en su hardware específico.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "3jn6un",
+        "readmeLength": 3292
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:03:49.313Z"
     },
     "1227366635": {
       "id": 1227366635,
@@ -6323,6 +6370,27 @@
       },
       "updatedAt": "2026-11-28T20:19:06.619Z"
     },
+    "1421674907": {
+      "id": 1421674907,
+      "fullName": "Cellenseres/OpenDSP",
+      "text": "OpenDSP es una biblioteca de código abierto en C diseñada para reemplazar el firmware DSP de la Nintendo 3DS. Permite a los desarrolladores de homebrew inicializar y gestionar decodificadores de audio como PCM, AAC, MP3 y Ogg, además de aplicar efectos como reverberación y retardo. Está pensada para integrarse en proyectos que necesitan manejar sonido en esta consola sin depender del código original de Nintendo.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "na3yv1",
+        "readmeLength": 3234
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:01:36.445Z"
+    },
     "1423512945": {
       "id": 1423512945,
       "fullName": "scarletnx/amberlith",
@@ -7100,15 +7168,15 @@
     "1449628373": {
       "id": 1449628373,
       "fullName": "tarikbc/ZyperOS",
-      "text": "ZyperOS es un sistema operativo ligero diseñado para funcionar en la consola portátil GKD Pixel 2 y en el dispositivo TrimUI Brick. Permite ejecutar más de cuarenta sistemas retro, acceder a tu biblioteca personal de música y videos, y gestionar partidas guardadas sin necesidad de sacar la tarjeta de memoria. Está disponible para instalar en Windows, macOS y Linux.",
+      "text": "ZyperOS es un sistema operativo ligero diseñado para consolas retro específicas como el GKD Pixel 2 o el TrimUI Brick. Permite ejecutar hasta cuarenta y cinco sistemas, acceder a tu biblioteca de música y videos, y guardar el progreso de los juegos para retomarlos rápidamente. Es gratuito y de código abierto, funcionando directamente en tarjetas microSD de estos dispositivos.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "1437nkv",
-        "readmeLength": 17405
+        "description": "wscezj",
+        "readmeLength": 22719
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7116,7 +7184,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-22T07:04:23.443Z"
+      "updatedAt": "2026-12-11T06:06:42.936Z"
     },
     "1450078301": {
       "id": 1450078301,
@@ -9831,6 +9899,27 @@
       },
       "updatedAt": "2026-12-08T02:20:56.615Z"
     },
+    "1487837894": {
+      "id": 1487837894,
+      "fullName": "Belligerently/AuroraSSH",
+      "text": "Es una aplicación en C diseñada para funcionar como servidor SSH en el sistema operativo AuroraOS de la Nintendo 3DS. Permite conectar desde un ordenador para gestionar archivos con SFTP, listar carpetas y ejecutar comandos básicos de shell como ls, cp o rm. Requiere configurar claves públicas en la consola antes de poder acceder.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1ulowpb",
+        "readmeLength": 4618
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:02:45.286Z"
+    },
     "1489294971": {
       "id": 1489294971,
       "fullName": "Zabhahs/Controlcraft3DS",
@@ -10061,6 +10150,68 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-10T03:23:49.640Z"
+    },
+    "1492083358": {
+      "id": 1492083358,
+      "fullName": "wgsgmilo-bit/DroidBrew",
+      "text": "Es un proyecto que conecta una consola Nintendo 3DS con un teléfono Android para transmitir la pantalla del móvil y usarla como mando. Permite enviar el video desde el teléfono a la 3DS y recibir los pulsos de los botones como un controlador PlayStation, adaptándose a diferentes modelos de consola. Es útil para jugar a juegos de turnos o menús en dispositivos antiguos que no tienen mando integrado.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1c3bvqy",
+        "readmeLength": 3734
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:02:13.188Z"
+    },
+    "1492116618": {
+      "id": 1492116618,
+      "fullName": "Gogo-Fogo/gogos-ports",
+      "text": "Faltan datos sobre qué hace exactamente este proyecto, ya que no hay documentación disponible. Se trata de un repositorio en JavaScript que parece mostrar versiones portadas de Gogo para la consola New Nintendo 3DS, pero no se especifica su función ni su uso.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "1li5hby",
+        "readmeLength": null
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:04:33.384Z"
+    },
+    "1492135662": {
+      "id": 1492135662,
+      "fullName": "SoyMrClement/DDLC-ESP",
+      "text": "Es una versión traducida al castellano del juego Doki Doki Literature Club diseñada para la consola Nintendo 3DS y 2DS. Permite jugar con finales rejugables, acceder a una colección de poemas y cartas, y disfrutar de un modo cita interactivo tras completar la historia. Útil para fans que desean probar la obra en español en sus dispositivos portátiles.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "mqmbw",
+        "readmeLength": 2207
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-11T06:04:20.505Z"
     }
   }
 }

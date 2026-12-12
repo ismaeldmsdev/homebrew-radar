@@ -3185,17 +3185,23 @@
     "715842891": {
       "id": 715842891,
       "fullName": "xoureldeen/Vectras-VM-Android",
-      "text": "Es una aplicación para Android que crea máquinas virtuales basadas en QEMU. Permite ejecutar otros sistemas operativos dentro del móvil o la tableta y configurar su memoria, disco y arranque. Útil para experimentar con sistemas distintos desde el teléfono.",
-      "detail": "Permite importar paquetes de ROM preparados o tus propias imágenes de disco e incluye una terminal con Alpine Linux. La versión de Play Store es un producto distinto.",
+      "text": "Es una aplicación para Android que permite ejecutar máquinas virtuales basadas en QEMU desde tu teléfono o tablet. Permite crear y configurar máquinas virtuales, importar paquetes ROM propios o usar el entorno de Alpine Linux integrado con terminal. Funciona en dispositivos Android 6.0 o superiores con procesadores Snapdragon 855 o mejores.",
+      "detail": null,
       "kinds": [
         "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
-        "description": "1isgadz",
+        "description": "1wj0nf4",
         "readmeLength": 8038
       },
-      "updatedAt": "2026-11-19T08:24:51.773Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:05:16.108Z"
     },
     "721069510": {
       "id": 721069510,
@@ -7168,15 +7174,15 @@
     "1449628373": {
       "id": 1449628373,
       "fullName": "tarikbc/ZyperOS",
-      "text": "ZyperOS es un sistema operativo ligero diseñado para consolas retro específicas como el GKD Pixel 2 o el TrimUI Brick. Permite ejecutar hasta cuarenta y cinco sistemas, acceder a tu biblioteca de música y videos, y guardar el progreso de los juegos para retomarlos rápidamente. Es gratuito y de código abierto, funcionando directamente en tarjetas microSD de estos dispositivos.",
+      "text": "ZyperOS es un sistema operativo ligero diseñado específicamente para consolas retro como el GKD Pixel 2, el TrimUI Brick, el TrimUI Smart Pro y el R36S. Permite ejecutar hasta cuarenta y cinco sistemas, acceder a tu biblioteca personal de música y videos, y recuperar el estado exacto de un juego al volver a encender el dispositivo. Está disponible de forma gratuita y de código abierto para estas consolas específicas.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "wscezj",
-        "readmeLength": 22719
+        "description": "1qi9x7v",
+        "readmeLength": 23832
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7184,7 +7190,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-11T06:06:42.936Z"
+      "updatedAt": "2026-12-12T06:05:54.028Z"
     },
     "1450078301": {
       "id": 1450078301,
@@ -7570,6 +7576,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-25T21:58:42.654Z"
+    },
+    "1458800205": {
+      "id": 1458800205,
+      "fullName": "CheatoOfficial/gta-san-andreas-3ds-port",
+      "text": "Es un proyecto experimental que intenta ejecutar la versión de PlayStation 2 de GTA San Andreas en consolas Nintendo 3DS. Permite jugar en modelos New 3DS con perfiles de rendimiento ajustables o en modelos antiguos con gráficos compactados, aunque la velocidad de los cuadros por segundo es baja. Es útil para fans que quieran probar la versión original en hardware retro, pero requiere que traigas tu propio disco y no está totalmente jugable todavía.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1b9zf0e",
+        "readmeLength": 9795
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:02:05.507Z"
     },
     "1459360503": {
       "id": 1459360503,
@@ -9483,6 +9510,48 @@
       },
       "updatedAt": "2026-12-04T13:36:22.075Z"
     },
+    "1483686742": {
+      "id": 1483686742,
+      "fullName": "jorgechavezxyz/RoadTrip",
+      "text": "Roadtrip es un lanzador de juegos offline para consolas Nintendo 3DS y PSP. Permite jugar 18 juegos de mesa y cartas con bots, 40 logros y tres slots para guardar partidas, además de ofrecer soporte para pantalla táctil en la versión de 3DS. Es útil para usuarios que quieren jugar sin conexión a internet en sus dispositivos portátiles.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "n7p03q",
+        "readmeLength": 24886
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:00:22.294Z"
+    },
+    "1483811702": {
+      "id": 1483811702,
+      "fullName": "DarknessMetal7/Tomodachi-Life-Save-Editor-V3",
+      "text": "Es un editor de guardados para la consola Nintendo 3DS y el juego Tomodachi Life. Permite añadir automáticamente todo el contenido del juego, como dinero, ropa y accesorios, detectando la región del archivo de guardado para escribir solo lo que el juego acepta. Útil para usuarios de 3DS que quieran modificar sus partidas sin editar elementos uno por uno.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "44y7kd",
+        "readmeLength": 18636
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:03:14.373Z"
+    },
     "1483861183": {
       "id": 1483861183,
       "fullName": "onurerensavci/PicOs",
@@ -9522,6 +9591,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-07T08:30:24.234Z"
+    },
+    "1484068517": {
+      "id": 1484068517,
+      "fullName": "DarknessMetal7/Pokedex-3DS-edition",
+      "text": "Es una aplicación para la consola Nintendo 3DS que sirve como guía completa de todos los Pokémon y sus formas. Permite consultar estadísticas, habilidades y las mejores combinaciones de golpes para competiciones en singles o dobles, además de buscar y filtrar por generación o tipo. Útil para estudiar la base de datos sin modificar ningún archivo guardado del juego.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "128onh5",
+        "readmeLength": 8064
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:04:46.222Z"
     },
     "1484527436": {
       "id": 1484527436,
@@ -9899,6 +9989,27 @@
       },
       "updatedAt": "2026-12-08T02:20:56.615Z"
     },
+    "1487825805": {
+      "id": 1487825805,
+      "fullName": "yaboimanguy-a11y/revcs-3ds-release",
+      "text": "Es un proyecto de software para ejecutar Vice City Stories en consolas Nintendo 3DS con firmware personalizado. Permite crear datos del juego a partir de una copia de PS2 y gestionar salas de juego online para hasta ocho jugadores. Requiere una consola New Nintendo 3DS, una tarjeta SD y un ordenador para convertir los archivos antes de instalarlo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "6ioad3",
+        "readmeLength": 9135
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:02:39.486Z"
+    },
     "1487837894": {
       "id": 1487837894,
       "fullName": "Belligerently/AuroraSSH",
@@ -10151,6 +10262,27 @@
       },
       "updatedAt": "2026-12-10T03:23:49.640Z"
     },
+    "1492056913": {
+      "id": 1492056913,
+      "fullName": "mindsurf0176/PIEMU",
+      "text": "PIEMU es un emulador de consolas para iOS y iPadOS que integra varios sistemas en una sola aplicación. Permite jugar a juegos de Nintendo 3DS, DS, GBA y sus variantes, además de gestionar controles externos y guardar partidas en múltiples carpetas. Está diseñado para funcionar en dispositivos móviles sin necesidad de servidores externos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "wnmccb",
+        "readmeLength": 4068
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T05:59:48.625Z"
+    },
     "1492083358": {
       "id": 1492083358,
       "fullName": "wgsgmilo-bit/DroidBrew",
@@ -10212,6 +10344,67 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-11T06:04:20.505Z"
+    },
+    "1492177194": {
+      "id": 1492177194,
+      "fullName": "terry2010/retrovid",
+      "text": "Es una aplicación de escritorio para Windows, macOS y Linux que convierte videos para consolas retro. Permite transformar archivos en formatos compatibles con Nintendo 3DS, PSP y PS Vita, incluyendo soporte para videos en 3D y subtítulos grabados. También incluye una cola para convertir varios archivos a la vez sin necesidad de instalar nada extra.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "ldduli",
+        "readmeLength": 3143
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:01:28.100Z"
+    },
+    "1493428755": {
+      "id": 1493428755,
+      "fullName": "DarknessMetal7/Guigo-Fighters-3DS",
+      "text": "Es un proyecto de lucha en 2D creado en Python para consolas Nintendo 3DS y móviles. Permite jugar con personajes basados en fotos, con movimientos rápidos y combos estilo KOF 2002. Está disponible en versiones ligeras para 3DS y una APK con botones virtuales para móviles.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1haefjl",
+        "readmeLength": 1529
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:04:12.482Z"
+    },
+    "1493513381": {
+      "id": 1493513381,
+      "fullName": "Belligerently/HardwareTest",
+      "text": "Es una aplicación para la consola Nintendo 3DS que verifica el estado de sus componentes. Permite comprobar botones, palancas, pantalla, altavoces y cámara para detectar fallos o desgaste. Útil para usuarios que compran una consola nueva o quieren diagnosticar problemas técnicos.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "4b3hkd",
+        "readmeLength": 2126
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-12T06:00:52.702Z"
     }
   }
 }

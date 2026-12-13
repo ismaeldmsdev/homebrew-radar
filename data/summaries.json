@@ -1076,6 +1076,27 @@
       },
       "updatedAt": "2026-11-19T08:28:38.807Z"
     },
+    "131679443": {
+      "id": 131679443,
+      "fullName": "libretro/ludo",
+      "text": "Ludo es una biblioteca o interfaz para desarrolladores que permite crear aplicaciones de emulación retro utilizando el núcleo Libretro. Está escrita en Go y soporta renderizado por software o OpenGL en sistemas como Windows, Linux y macOS. Los programadores pueden usarla para construir sus propios juegos emulados si tienen instalados los núcleos compatibles.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1b1xnnr",
+        "readmeLength": 1124
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:40:11.435Z"
+    },
     "133830411": {
       "id": 133830411,
       "fullName": "argoproj/argo-events",
@@ -1900,6 +1921,27 @@
         "readmeLength": 1701
       },
       "updatedAt": "2026-11-19T08:28:38.807Z"
+    },
+    "323121488": {
+      "id": 323121488,
+      "fullName": "oblador/hush",
+      "text": "Hush es una aplicación para iOS y macOS que bloquea notificaciones molestas de cookies y rastreo en Safari. Permite filtrar scripts y elementos específicos sin acceder a tus contraseñas ni guardar hábitos de navegación. Útil para usuarios de Apple que quieren navegar de forma privada y rápida sin configuraciones complejas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "dhr2ld",
+        "readmeLength": 3100
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:39:02.818Z"
     },
     "323279421": {
       "id": 323279421,
@@ -2784,6 +2826,27 @@
         "readmeLength": 274
       },
       "updatedAt": "2026-11-19T08:29:38.702Z"
+    },
+    "614695583": {
+      "id": 614695583,
+      "fullName": "EpicenterHQ/epicenter",
+      "text": "Es un framework de desarrollo en TypeScript para crear aplicaciones personales en tu ordenador. Permite definir acciones que se ejecutan desde la terminal, agentes de código o páginas web, todo gestionado por un único repositorio Git. Útil para programadores que quieren construir software privado y autoadministrado en sus propios sistemas operativos.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1nyveq0",
+        "readmeLength": 5914
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:39:27.119Z"
     },
     "627024850": {
       "id": 627024850,
@@ -4407,6 +4470,27 @@
         "readmeLength": 9810
       },
       "updatedAt": "2026-11-19T08:29:38.702Z"
+    },
+    "1057975087": {
+      "id": 1057975087,
+      "fullName": "modu-ai/moai-adk",
+      "text": "MoAI ADK es un kit de desarrollo para programadores que automatiza flujos de trabajo dentro de Claude Code mediante una única habilidad compartida. Permite ejecutar procesos completos que incluyen planificación, implementación, verificación independiente y revisión antes de integrar cambios en una rama. Está disponible como un único binario en Rust para Windows, macOS y Linux.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1d4dlkw",
+        "readmeLength": 11509
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:39:54.178Z"
     },
     "1060778441": {
       "id": 1060778441,
@@ -7948,6 +8032,27 @@
       },
       "updatedAt": "2026-12-01T02:28:00.882Z"
     },
+    "1465895715": {
+      "id": 1465895715,
+      "fullName": "Basis4ajake/sonnis",
+      "text": "Es una aplicación de software para consolas Nintendo 2DS y 3DS que funciona como control remoto para altavoces Sonos. Permite gestionar los altavoces a través de la red Wi-Fi local sin necesidad de crear cuentas ni usar la nube. La pantalla táctil muestra qué música se está reproduciendo y ofrece los controles para hacerlo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "hvu00r",
+        "readmeLength": 13706
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:41:29.062Z"
+    },
     "1465985425": {
       "id": 1465985425,
       "fullName": "aamiso/A-brick-cube",
@@ -8806,6 +8911,27 @@
       },
       "updatedAt": "2026-12-06T07:50:14.992Z"
     },
+    "1474649735": {
+      "id": 1474649735,
+      "fullName": "Clutch0011/melonDS-NX2",
+      "text": "Es un emulador de consola para la Nintendo Switch 2 que permite jugar a juegos de Nintendo DS. Permite ejecutar juegos como Pokémon Black a velocidad completa y ofrece renderizado en resolución de 1080p tanto en modo portátil como en dock. También soporta conexión a internet para servidores de WFC y permite cargar ROMs dentro de archivos .zip sin descomprimirlos al disco.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "juirqy",
+        "readmeLength": 9947
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:40:37.627Z"
+    },
     "1474679434": {
       "id": 1474679434,
       "fullName": "Nathan1188101/3DS-EDOG-SIM",
@@ -9388,6 +9514,27 @@
       },
       "updatedAt": "2026-12-03T15:13:39.004Z"
     },
+    "1481191065": {
+      "id": 1481191065,
+      "fullName": "javierbule/aoe2-dc-recomp",
+      "text": "Es una herramienta de compilación estática para convertir el motor del videojuego Age of Empires II: The Age of Kings de PlayStation 2 a código nativo para la consola Sega Dreamcast. Permite ejecutar partidas en hardware real de Dreamcast o en Flycast, con hasta tres jugadores contra IA, y soporta la selección de idioma original y texto localizado. Requiere que el usuario tenga su propia copia original del juego para funcionar.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1dt0eik",
+        "readmeLength": 8139
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:42:22.163Z"
+    },
     "1482706150": {
       "id": 1482706150,
       "fullName": "unowncollectables/Serious-Sam-New3ds",
@@ -9592,6 +9739,27 @@
       },
       "updatedAt": "2026-12-07T08:30:24.234Z"
     },
+    "1484055651": {
+      "id": 1484055651,
+      "fullName": "DarknessMetal7/Pokemon-Comparator",
+      "text": "Es una aplicación para la consola Nintendo 3DS que compara dos Pokémon lado a lado. Permite ver estadísticas, habilidades y tipos de cada uno, además de indicar quién tiene ventaja por tipo. Útil para analizar diferencias entre Pokémon sin editar guardados.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1k58itu",
+        "readmeLength": 10704
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:43:41.692Z"
+    },
     "1484068517": {
       "id": 1484068517,
       "fullName": "DarknessMetal7/Pokedex-3DS-edition",
@@ -9612,6 +9780,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-12T06:04:46.222Z"
+    },
+    "1484138607": {
+      "id": 1484138607,
+      "fullName": "DarknessMetal7/Pokemon-Cloner",
+      "text": "Es un programa para la consola Nintendo 3DS que clona versiones competitivas de Pokémon en tus partidas guardadas. Permite seleccionar entre varias variantes predefinidas de cada Pokémon y clonarlas directamente en el equipo o en la caja sin editar los datos. Funciona solo con archivos de respaldo del juego y no permite modificar los atributos de los Pokémon.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1c9u5xk",
+        "readmeLength": 21574
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:43:16.663Z"
     },
     "1484527436": {
       "id": 1484527436,
@@ -10031,6 +10220,26 @@
       },
       "updatedAt": "2026-12-11T06:02:45.286Z"
     },
+    "1488696512": {
+      "id": 1488696512,
+      "fullName": "DarknessMetal7/Terraria-Editor-3DS",
+      "text": "Es una herramienta para modificar los archivos de guardado de Terraria en la consola Nintendo 3DS. Permite añadir íconos, nombres en portugués y cantidades a los objetos dentro de la partida, aunque actualmente no lee ni escribe datos reales del juego. Faltan datos sobre el formato exacto del guardado, por lo que no se puede confirmar si realmente guarda cambios.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "1pe53w9",
+        "readmeLength": 8948
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:44:30.810Z"
+    },
     "1489294971": {
       "id": 1489294971,
       "fullName": "Zabhahs/Controlcraft3DS",
@@ -10366,6 +10575,27 @@
       },
       "updatedAt": "2026-12-12T06:01:28.100Z"
     },
+    "1493164514": {
+      "id": 1493164514,
+      "fullName": "soka575-wawa/WAWIctrl",
+      "text": "Es una herramienta que conecta una consola Nintendo 3DS a un dispositivo Android mediante Wi-Fi local. Permite enviar los pulsaciones del D-pad, botones y el Circle Pad para que funcionen como controles de juego o teclado en la pantalla del móvil. Requiere que ambos dispositivos estén en la misma red y, para el modo de juego, instalar Shizuku en Android.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1yr0jkk",
+        "readmeLength": 3496
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:41:03.514Z"
+    },
     "1493428755": {
       "id": 1493428755,
       "fullName": "DarknessMetal7/Guigo-Fighters-3DS",
@@ -10405,6 +10635,48 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-12T06:00:52.702Z"
+    },
+    "1494444760": {
+      "id": 1494444760,
+      "fullName": "Gogo-Fogo/SlothSlot",
+      "text": "Es un parche para la consola Nintendo 3DS que permite iniciar juegos directamente desde el menú principal. Funciona integrándose en el sistema Luma3DS para que, al insertar una tarjeta, el menú seleccione y abra el juego automáticamente sin necesidad de pulsar botones. Solo es compatible con versiones específicas del menú HOME de la región USA.",
+      "detail": null,
+      "kinds": [
+        "plugin"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "94xjg2",
+        "readmeLength": 5482
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:42:48.755Z"
+    },
+    "1494553743": {
+      "id": 1494553743,
+      "fullName": "wgsgmilo-bit/tiktok-3ds",
+      "text": "Es una aplicación para la consola Nintendo 3DS que simula el feed de TikTok. Permite ver videos dibujados por el propio procesador con una calidad que baja y sube artificialmente, sin descargar clips reales. Útil como broma o demostración técnica sobre las limitaciones de hardware de la consola.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "180cljg",
+        "readmeLength": 3471
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-13T04:41:54.805Z"
     }
   }
 }

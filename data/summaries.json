@@ -680,17 +680,23 @@
     "65464094": {
       "id": 65464094,
       "fullName": "BlitterStudio/amiberry",
-      "text": "Es un emulador del ordenador Amiga para Linux, macOS, Windows, Android y otros sistemas, incluida la Raspberry Pi. Permite jugar y usar programas clásicos de Amiga en equipos actuales con buena velocidad. Útil para aficionados al retro y a los juegos de Amiga.",
-      "detail": "Se basa en el núcleo de emulación de WinUAE y solo funciona en sistemas de 64 bits.",
+      "text": "Es un emulador optimizado para sistemas como Raspberry Pi, Windows o Android que permite ejecutar juegos de la consola Amiga. Permite cargar títulos directamente con WHDLoad, usar configuraciones de monitores CRT y gestionar archivos de expansión como A4092 o DaynaPORT. Útil para jugar en hardware moderno o portátiles sin necesidad de un ordenador antiguo.",
+      "detail": null,
       "kinds": [
         "app"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
         "description": "icmt2z",
-        "readmeLength": 8626
+        "readmeLength": 13278
       },
-      "updatedAt": "2026-11-19T08:27:41.922Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-14T03:56:44.632Z"
     },
     "67674352": {
       "id": 67674352,
@@ -3492,6 +3498,27 @@
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
     },
+    "799527113": {
+      "id": 799527113,
+      "fullName": "abhinavxd/libredesk",
+      "text": "Es un sistema de soporte al cliente de código abierto que se instala en un servidor propio. Permite gestionar conversaciones por correo, chat en vivo y WhatsApp desde un mismo lugar, además de ofrecer un centro de ayuda y un asistente de IA. Útil para empresas que quieren automatizar su atención al usuario sin depender de servicios externos.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "330d9b",
+        "readmeLength": 2976
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-14T03:53:48.368Z"
+    },
     "812362660": {
       "id": 812362660,
       "fullName": "ViscousPot/GitSync",
@@ -3759,6 +3786,25 @@
         "readmeLength": 1855
       },
       "updatedAt": "2026-11-19T08:24:51.773Z"
+    },
+    "880172668": {
+      "id": 880172668,
+      "fullName": "Nateram/Nintendo-cv",
+      "text": "Es una biblioteca en Python que simula una consola estilo Nintendo 3DS usando OpenCV. Permite dibujar la consola y sus juegos como Snake o Tetris fotograma a fotograma, además de cargar partidas desde una carpeta específica. Útil para programadores que quieren crear simuladores de videojuegos o versiones con cámara web.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1yt0146",
+        "readmeLength": 1578
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-14T03:54:56.638Z"
     },
     "890104695": {
       "id": 890104695,
@@ -4792,7 +4838,7 @@
     "1110882844": {
       "id": 1110882844,
       "fullName": "oipoistar/tinta",
-      "text": "Tinta es una aplicación de escritorio para Windows que lee y edita archivos Markdown y Mermaid. Permite visualizar diagramas matemáticos nativos, navegar con una tabla de contenidos y cambiar entre diez temas predefinidos. Está diseñada para funcionar muy rápido sin necesidad de instalar nada extra en el sistema.",
+      "text": "Tinta es una aplicación nativa para Windows que lee y edita archivos Markdown. Permite abrir notas con índice de contenidos, editar texto directamente o añadir notas al margen, y exportar diagramas o tablas a PDF, HTML o Word. Es útil para gestionar documentación técnica o apuntes sin depender de navegadores pesados.",
       "detail": null,
       "kinds": [
         "app"
@@ -4800,7 +4846,7 @@
       "origin": "llm",
       "basis": {
         "description": "5e4h0w",
-        "readmeLength": 23978
+        "readmeLength": 1918
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -4808,7 +4854,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-06T07:46:15.416Z"
+      "updatedAt": "2026-12-14T03:56:59.197Z"
     },
     "1110905532": {
       "id": 1110905532,
@@ -10677,6 +10723,67 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-13T04:41:54.805Z"
+    },
+    "1495578055": {
+      "id": 1495578055,
+      "fullName": "juanpernett1299/DSInGameMenu",
+      "text": "Es un menú integrado para juegos en la consola Nintendo DS. Permite guardar partidas en momentos específicos y activar trucos sin reiniciar el juego. Útil para jugadores que necesitan pausar la acción en la consola DSpico.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "145wep1",
+        "readmeLength": 9677
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-14T03:56:13.862Z"
+    },
+    "1495724608": {
+      "id": 1495724608,
+      "fullName": "CheeserLPC/Crash-PSX2CTR-N3DS",
+      "text": "Es una biblioteca de código abierto llamada PSX2CTR que permite recompilar juegos de PlayStation 1 para que funcionen en consolas Nintendo 3DS. Permite construir archivos de juego personalizados desde tus propios discos y aplicar trucos como gráficos en 60 cuadros por segundo o modo 3D estereoscópico. Está diseñada específicamente para hardware de Nintendo 3DS y requiere que el usuario tenga sus propias copias de los juegos para ejecutarlos.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "13bkuvx",
+        "readmeLength": 4348
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-14T03:54:42.790Z"
+    },
+    "1495724705": {
+      "id": 1495724705,
+      "fullName": "CheeserLPC/Crash-PSX2CTR-O3DS",
+      "text": "Es un proyecto experimental en desarrollo que recompila la consola original de Crash Bandicoot para ejecutarla en hardware de Nintendo 3DS. Permite construir un archivo único directamente desde tu copia del disco original y configurarlo en la tarjeta SD de tu consola. Está pensado para usuarios que poseen el hardware original y tienen su propia copia del juego.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "p3m577",
+        "readmeLength": 1488
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-14T03:55:45.276Z"
     }
   }
 }

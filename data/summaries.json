@@ -2996,7 +2996,7 @@
     "656227310": {
       "id": 656227310,
       "fullName": "darriousliu/PiPixiv",
-      "text": "Es una aplicación para Android, iOS, Windows, macOS y Linux que funciona como cliente de Pixiv. Permite leer y descargar ilustraciones y novelas, con funciones como traducción automática de texto mediante IA y gestión de cuentas múltiples. Útil para usuarios que quieren acceder a contenido de Pixiv en varios dispositivos sin usar el navegador web.",
+      "text": "Es una aplicación de escritorio para Windows, macOS, Linux, Android e iOS que funciona como cliente de Pixiv. Permite descargar imágenes y animaciones, leer novelas con opciones de traducción por IA y gestionar múltiples cuentas de usuario. Útil para fans de ilustraciones y mangás que quieren acceder a la plataforma desde varios dispositivos.",
       "detail": null,
       "kinds": [
         "app"
@@ -3004,7 +3004,7 @@
       "origin": "llm",
       "basis": {
         "description": "y0ks6y",
-        "readmeLength": 3030
+        "readmeLength": 5119
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -3012,7 +3012,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-28T20:18:20.677Z"
+      "updatedAt": "2026-12-15T10:16:20.830Z"
     },
     "656923427": {
       "id": 656923427,
@@ -4347,6 +4347,27 @@
       },
       "updatedAt": "2026-11-19T08:25:51.666Z"
     },
+    "1011137032": {
+      "id": 1011137032,
+      "fullName": "ggml-org/Llama-macOS",
+      "text": "Es una aplicación de menú para macOS que ejecuta modelos de lenguaje localmente. Permite instalar modelos GGUF desde Hugging Face, conversar mediante una interfaz web integrada o conectarla con otras aplicaciones como editores de código. Los modelos se cargan y descargan automáticamente según la demanda para ahorrar memoria.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "ubh38f",
+        "readmeLength": 3498
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:13:10.233Z"
+    },
     "1012823239": {
       "id": 1012823239,
       "fullName": "DevYukine/rom-converto",
@@ -5326,16 +5347,15 @@
     "1292438658": {
       "id": 1292438658,
       "fullName": "TetraSsky/DualRip",
-      "text": "DualRip es una herramienta de línea de comandos y con interfaz gráfica para extraer audio de consolas Nintendo DS y 3DS. Permite convertir efectos de sonido y música en archivos WAV simulando los drivers de audio originales, manteniendo puntos de repetición y canales múltiples. Útil para desarrolladores o entusiastas que necesitan audio de juegos retro en formato estándar.",
+      "text": "DualRip es una herramienta de línea de comandos en Rust diseñada para extraer audio de consolas Nintendo DS y 3DS. Permite convertir efectos de sonido y música en archivos WAV emulando los drivers de audio originales de cada consola, incluyendo soporte para secuencias complejas y formatos de bucle específicos. Es útil para desarrolladores de homebrew o investigadores que necesitan analizar o reproducir el audio original de juegos antiguos en sistemas modernos.",
       "detail": null,
       "kinds": [
-        "app",
         "cli"
       ],
       "origin": "llm",
       "basis": {
         "description": "ffd66w",
-        "readmeLength": 5391
+        "readmeLength": 8762
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -5343,7 +5363,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-25T08:49:46.793Z"
+      "updatedAt": "2026-12-15T10:16:49.077Z"
     },
     "1298231915": {
       "id": 1298231915,
@@ -6590,6 +6610,28 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-21T19:31:39.251Z"
+    },
+    "1426205383": {
+      "id": 1426205383,
+      "fullName": "Mango77x/MHForever",
+      "text": "MHForever es un proyecto experimental que convierte versiones antiguas de Monster Hunter en programas nativos para Windows, Linux y Android. Permite ejecutar juegos como Freedom Unite o Freedom 2 sin emuladores, con opciones para cambiar la resolución, añadir texturas HD y usar controles externos. Requiere que el usuario posea una copia legítima del juego original y no incluye ningún archivo de datos.",
+      "detail": null,
+      "kinds": [
+        "app",
+        "experimental"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "p4vx7w",
+        "readmeLength": 9255
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:13:36.633Z"
     },
     "1426340523": {
       "id": 1426340523,
@@ -10517,6 +10559,48 @@
       },
       "updatedAt": "2026-12-10T03:23:49.640Z"
     },
+    "1491586661": {
+      "id": 1491586661,
+      "fullName": "ievy3/Peel-3DS",
+      "text": "Es un emulador independiente para consola Nintendo 3DS diseñado para funcionar en el sistema BananaOS. Permite jugar juegos con opciones como guardar partidas en cinco slots, aplicar modificaciones y gestionar archivos .cia propios. Está pensado para usuarios que quieren emular esta consola en un dispositivo portátil específico.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "sm9ykq",
+        "readmeLength": 5147
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:14:19.622Z"
+    },
+    "1492056311": {
+      "id": 1492056311,
+      "fullName": "starboard-nx/starboard-ctr",
+      "text": "Es una biblioteca de código abierto para programadores que permite crear juegos para Nintendo 3DS que se ejecutan nativamente en consola Switch. Proporciona las capas del sistema operativo, gráficos, audio y de la plataforma Switch necesarias para títulos compilados estáticamente con Starboard. Está diseñada para desarrolladores que quieren portar juegos desde 3DS a Switch sin archivos de juego ni claves de encriptación.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "iawjpm",
+        "readmeLength": 883
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:13:57.604Z"
+    },
     "1492056913": {
       "id": 1492056913,
       "fullName": "mindsurf0176/PIEMU",
@@ -10603,15 +10687,15 @@
     "1492177194": {
       "id": 1492177194,
       "fullName": "terry2010/retrovid",
-      "text": "Es una aplicación de escritorio para Windows, macOS y Linux que convierte videos para consolas retro. Permite transformar archivos en formatos compatibles con Nintendo 3DS, PSP y PS Vita, incluyendo soporte para videos en 3D y subtítulos grabados. También incluye una cola para convertir varios archivos a la vez sin necesidad de instalar nada extra.",
+      "text": "Es una aplicación de escritorio para Windows, macOS y Linux que transmite videos por WiFi o los convierte para consolas retro como la Nintendo 3DS, PSP y PS Vita. Permite reproducir contenido en tiempo real con soporte para video en 3D automático y subtítulos, además de transformar archivos normales en formatos específicos para cada dispositivo. Útil para jugar o ver películas en hardware antiguo sin necesidad de modificarlo.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "ldduli",
-        "readmeLength": 3143
+        "description": "15rvvto",
+        "readmeLength": 8018
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -10619,7 +10703,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-12T06:01:28.100Z"
+      "updatedAt": "2026-12-15T10:17:17.260Z"
     },
     "1493164514": {
       "id": 1493164514,
@@ -10724,6 +10808,44 @@
       },
       "updatedAt": "2026-12-13T04:41:54.805Z"
     },
+    "1494770047": {
+      "id": 1494770047,
+      "fullName": "terry2010/homebrew-tap",
+      "text": "Es un paquete de instalación para el programa RetroVid que permite reproducir o convertir videos en consolas como Nintendo 3DS, PSP y PS Vita. Funciona mediante Homebrew, un sistema de software para dispositivos emulados, y requiere una configuración específica de firma en dispositivos Apple Silicon. Está diseñado para usuarios que quieren ver contenido multimedia en estas máquinas antiguas.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "14au8t8",
+        "readmeLength": 559
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:15:07.955Z"
+    },
+    "1495197315": {
+      "id": 1495197315,
+      "fullName": "AlPeFe/nagoya-3ds-assets",
+      "text": "Es un conjunto de activos 3D y una guía de estilo para crear escenas urbanas realistas en consolas Nintendo 3DS. Permite diseñar vehículos y edificios optimizados para el hardware PICA200, reduciendo drásticamente la geometría y ajustando las texturas para evitar sobrecargar la memoria. Está pensado para desarrolladores que quieran replicar ese estilo visual específico en sus propios juegos.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1kmnvlw",
+        "readmeLength": 9092
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:14:49.138Z"
+    },
     "1495578055": {
       "id": 1495578055,
       "fullName": "juanpernett1299/DSInGameMenu",
@@ -10784,6 +10906,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-14T03:55:45.276Z"
+    },
+    "1496655091": {
+      "id": 1496655091,
+      "fullName": "johnpaolodsanpedro19/Pixel-Hoops---Nintendo-ds-hombrew-port",
+      "text": "Es un juego creado para la consola Nintendo DS mediante una versión modificada de la plataforma. Se puede jugar instalando el archivo .nds en TWiLight Menu++, un menú de gestión para esa consola. Está pensado para usuarios que quieran probar este título en su dispositivo portátil.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1exq30k",
+        "readmeLength": null
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-15T10:15:21.808Z"
     }
   }
 }

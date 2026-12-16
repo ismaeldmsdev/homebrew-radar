@@ -795,18 +795,23 @@
     "74436942": {
       "id": 74436942,
       "fullName": "prest/prest",
-      "text": "Es un servidor que crea automáticamente una API REST sobre una base de datos PostgreSQL o MySQL existente. Permite leer y modificar datos desde otras aplicaciones sin programar un backend, con autenticación y permisos. Está dirigido a programadores que necesitan una API rápida para su base de datos.",
-      "detail": "También ofrece un punto de acceso MCP de solo lectura para asistentes de IA. Se instala con Docker, Homebrew o Go y se configura con variables de entorno.",
+      "text": "Es un servicio que convierte bases de datos SQL en APIs REST y endpoints MCP sin necesidad de escribir código de backend. Permite gestionar datos con operaciones CRUD, definir rutas SQL personalizadas y configurar autenticación y permisos. Funciona como una aplicación alojada en tu propio servidor, compatible con PostgreSQL y MySQL.",
+      "detail": null,
       "kinds": [
-        "selfhosted",
-        "config"
+        "selfhosted"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
         "description": "a5o9au",
-        "readmeLength": 7453
+        "readmeLength": 1642
       },
-      "updatedAt": "2026-11-19T08:24:51.773Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:16:20.259Z"
     },
     "74630515": {
       "id": 74630515,
@@ -2279,6 +2284,25 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "401419006": {
+      "id": 401419006,
+      "fullName": "FluBBaOfWard/NGPDS",
+      "text": "Es un emulador para consola SNK Neogeo Pocket diseñado para funcionar en Nintendo DS y 3DS. Permite cargar juegos, guardar estados de partida y ajustar controles o gráficos. Requiere que el usuario configure archivos específicos en una tarjeta flash y tenga un bios instalado para guardar datos.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1ii7lq9",
+        "readmeLength": 4904
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:14:30.602Z"
+    },
     "403291625": {
       "id": 403291625,
       "fullName": "FluBBaOfWard/S8DS",
@@ -2639,6 +2663,27 @@
       },
       "updatedAt": "2026-11-19T08:27:41.922Z"
     },
+    "516725401": {
+      "id": 516725401,
+      "fullName": "inovector/mixpost",
+      "text": "Mixpost es una plataforma de gestión de redes sociales que se instala en tu propio servidor. Permite programar publicaciones para Facebook, X, Mastodon, Bluesky y Pixelfed desde tu servidor y ofrece un sistema de análisis detallado por plataforma. Es útil para empresas, agencias de marketing y emprendedores que quieren centralizar su presencia online.",
+      "detail": null,
+      "kinds": [
+        "selfhosted"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1pho9b4",
+        "readmeLength": 4531
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:14:06.050Z"
+    },
     "524272985": {
       "id": 524272985,
       "fullName": "pulsejet/memories",
@@ -2819,15 +2864,15 @@
     "591995344": {
       "id": 591995344,
       "fullName": "rush86999/atom",
-      "text": "Atom es un sistema autoalojado para equipos de operaciones que automatiza tareas empresariales. Permite enseñar reglas a agentes de IA, revisar sus fuentes y aprobar acciones antes de ejecutarlas. Útil para gestionar procesos que requieren contexto de negocio y auditoría humana.",
+      "text": "Atom es una herramienta de automatización de flujos de trabajo para negocios que se instala en un servidor propio. Permite enseñar a agentes de IA las reglas de tu empresa, revisar la evidencia de sus acciones y aprobar o corregir tareas antes de que se ejecuten. Es útil para equipos que necesitan supervisión humana en procesos automatizados.",
       "detail": null,
       "kinds": [
         "selfhosted"
       ],
       "origin": "llm",
       "basis": {
-        "description": "joe19y",
-        "readmeLength": 4575
+        "description": "18d4bgu",
+        "readmeLength": 5459
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -2835,7 +2880,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-11T06:05:35.631Z"
+      "updatedAt": "2026-12-16T21:16:45.307Z"
     },
     "603501606": {
       "id": 603501606,
@@ -5105,15 +5150,15 @@
     "1193901804": {
       "id": 1193901804,
       "fullName": "JeremKOYTB/TriCoreDownloader",
-      "text": "Es una herramienta gráfica para descargar firmwares oficiales de consolas Nintendo como Switch, Wii U y 3DS directamente desde sus servidores. Permite descargar, descriptificar, ensamblar y verificar estos archivos para instalarlos en una consola real o en un emulador. Funciona en Windows, macOS y Linux, aunque requiere un sistema operativo reciente compatible con Python 3.12 y PyQt 6 si se usa la versión de código fuente.",
+      "text": "Es una herramienta de escritorio para Windows, Linux y macOS que descarga firmwares oficiales de consolas Nintendo. Permite descargar, descifrar, ensamblar y verificar estos archivos para instalarlos en una consola real o en un emulador. Útil para la preservación de software en sistemas como Switch, Wii U o 3DS.",
       "detail": null,
       "kinds": [
         "app"
       ],
       "origin": "llm",
       "basis": {
-        "description": "hqccby",
-        "readmeLength": 14235
+        "description": "cdfs8j",
+        "readmeLength": 15731
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -5121,7 +5166,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-30T08:40:16.011Z"
+      "updatedAt": "2026-12-16T21:17:09.484Z"
     },
     "1201960789": {
       "id": 1201960789,
@@ -5984,6 +6029,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-23T07:51:57.654Z"
+    },
+    "1399457943": {
+      "id": 1399457943,
+      "fullName": "sashkinbro/EmuCoreD",
+      "text": "EmuCoreD es una aplicación para Android que funciona como lanzador y emulador de consolas retro. Permite ejecutar juegos de múltiples familias de consolas, como Nintendo 3DS, GameCube o SNES, mediante núcleos de emulación integrados en el programa. Está en desarrollo activo y soporta controles táctiles, gestión de estados guardados y soporte para tarjetas SD de la 3DS.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1p9a5dv",
+        "readmeLength": 9686
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:14:57.364Z"
     },
     "1399733514": {
       "id": 1399733514,
@@ -9665,15 +9731,16 @@
     "1482707354": {
       "id": 1482707354,
       "fullName": "unowncollectables/Jak-and-Daxter-New3ds",
-      "text": "Es un proyecto experimental que portó el videojuego Jak and Daxter a la consola New Nintendo 3DS. Permite ejecutar el juego a 60 cuadros por segundo utilizando un motor de renderizado propio y un backend ARM11, aunque requiere que el usuario proporcione su propia imagen del disco original de PS2 para funcionar. Está en desarrollo temprano y está diseñado para ejecutarse en hardware real de la consola.",
+      "text": "Es un proyecto experimental que adapta el videojuego Jak and Daxter para la consola New Nintendo 3DS. Actualmente permite jugar una parte del juego en un entorno de pruebas llamado Azahar, aunque no está listo para hardware físico. Faltan datos sobre su funcionamiento completo en la consola real.",
       "detail": null,
       "kinds": [
         "experimental"
       ],
       "origin": "llm",
+      "limited": true,
       "basis": {
         "description": "sga851",
-        "readmeLength": 3685
+        "readmeLength": 7322
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -9681,7 +9748,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-04T13:38:22.859Z"
+      "updatedAt": "2026-12-16T21:17:32.974Z"
     },
     "1483003649": {
       "id": 1483003649,
@@ -11031,6 +11098,27 @@
       },
       "updatedAt": "2026-12-16T06:05:39.811Z"
     },
+    "1498289483": {
+      "id": 1498289483,
+      "fullName": "Rodricell19/Orcs-Elves-II-3DS-port",
+      "text": "Es una versión no oficial del juego Orcs & Elves II adaptada para la consola Nintendo 3DS. Permite jugar con gráficos mejorados, una interfaz de pantalla dual inspirada en la DS, soporte para español e inglés, y hasta 30 FPS. Está en fase beta y requiere instalar un archivo CIA mediante FBI o usar Homebrew Launcher en el dispositivo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1lo3c9d",
+        "readmeLength": 1322
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:15:16.860Z"
+    },
     "1498456024": {
       "id": 1498456024,
       "fullName": "bryanhull/muse-for-3ds",
@@ -11072,6 +11160,46 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-16T06:06:01.853Z"
+    },
+    "1499659408": {
+      "id": 1499659408,
+      "fullName": "Henriquehnnm/Epiphyllum_Neo",
+      "text": "Epiphyllum Neo es una versión moderna y escrita en Rust del emulador Nintendo 3DS Epiphyllum. Permite ejecutar juegos de la consola Nintendo 3DS con un objetivo a largo plazo de sustituir al código original, manteniendo la compatibilidad con datos existentes. Está en desarrollo activo y busca funcionar lo suficiente para reemplazar la base de código actual.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "1lb2nj9",
+        "readmeLength": 2527
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:15:58.688Z"
+    },
+    "1499698566": {
+      "id": 1499698566,
+      "fullName": "Foxyplays610/-Zombie-Arcade-3DS",
+      "text": "Es un juego de supervivencia contra zombies para la consola Nintendo 3DS. Permite jugar en un escenario lleno de obstáculos con combate cuerpo a cuerpo y disparos, además de gestionar la salud de los enemigos que aumenta con el tiempo. Requiere una consola 3DS con firmware personalizado y herramientas específicas para instalarlo.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1xq6sm6",
+        "readmeLength": 1099
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T21:15:33.206Z"
     }
   }
 }

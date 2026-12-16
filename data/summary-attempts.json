@@ -100,6 +100,18 @@
         "El nombre «Ucrania» no aparece en la documentación."
       ]
     },
+    "1269538482": {
+      "fullName": "colbyshores/turok",
+      "basis": {
+        "description": "16u2hwj",
+        "readmeLength": 6454
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-16T06:07:15.066Z",
+      "problems": [
+        "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
     "1278652388": {
       "fullName": "Riyoway/HomePad",
       "basis": {
@@ -235,6 +247,19 @@
       "at": "2026-11-24T00:09:43.961Z",
       "problems": [
         "Menciona «libre» pero la documentación no lo respalda.",
+        "Con documentación escasa el texto debe decir que faltan datos."
+      ]
+    },
+    "1430483889": {
+      "fullName": "NathanKneT/DuskOnVita",
+      "basis": {
+        "description": "fd2k5",
+        "readmeLength": 18967
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-16T06:04:52.249Z",
+      "problems": [
+        "Menciona «código abierto» pero la documentación no lo respalda.",
         "Con documentación escasa el texto debe decir que faltan datos."
       ]
     },

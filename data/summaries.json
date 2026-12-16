@@ -874,6 +874,25 @@
       },
       "updatedAt": "2026-11-19T08:26:45.260Z"
     },
+    "88736150": {
+      "id": 88736150,
+      "fullName": "diskoverdata/diskover-community",
+      "text": "Es una plataforma de gestión de archivos y análisis de datos de código abierto que funciona en Linux, macOS y Windows. Permite crear un índice de archivos para buscarlos fácilmente, detectar duplicados y visualizar el uso del almacenamiento en servidores propios. Útil para administradores de sistemas o usuarios que quieren entender su infraestructura de datos sin pagar licencias.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "zuqvm7",
+        "readmeLength": 2018
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:04:01.872Z"
+    },
     "98585722": {
       "id": 98585722,
       "fullName": "pgaskin/kepubify",
@@ -3981,15 +4000,15 @@
     "927847000": {
       "id": 927847000,
       "fullName": "Roy3838/Observer",
-      "text": "Observer es un framework de agentes de IA que monitoriza tu pantalla, cámara y audio para actuar ante eventos específicos. Permite configurar reglas como llamar cuando una partida se cuelga o enviar un mensaje de WhatsApp cuando un artículo vuelve a estar disponible. Funciona ejecutando modelos locales para mantener tus datos privados, aunque también soporta servidores externos como Ollama.",
+      "text": "Observer es un framework de microagentes para supervisar tareas en tu ordenador localmente. Permite que agentes autónomos ejecuten acciones específicas, como verificar resultados de simulaciones, subir renders a la nube o notificar errores de entrenamiento, utilizando modelos de decisión locales. Funciona integrándose con clientes como Claude Code, OpenCode o Hermes, y soporta sistemas Windows, macOS y Linux.",
       "detail": null,
       "kinds": [
         "library"
       ],
       "origin": "llm",
       "basis": {
-        "description": "tbo5yw",
-        "readmeLength": 4189
+        "description": "3hxpgg",
+        "readmeLength": 4997
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -3997,7 +4016,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-26T21:47:55.744Z"
+      "updatedAt": "2026-12-16T06:08:38.079Z"
     },
     "936331478": {
       "id": 936331478,
@@ -10517,6 +10536,27 @@
       },
       "updatedAt": "2026-12-10T03:25:09.446Z"
     },
+    "1490497997": {
+      "id": 1490497997,
+      "fullName": "gggrrgggrr66-ship-it/ps-multi-tools-backup-manager",
+      "text": "Es una aplicación para Windows 10 o 11 que gestiona copias de seguridad de consolas PlayStation. Permite cargar carpetas de backups para ver títulos, editar archivos PARAM.SFO, convertir imágenes de disco y navegar en tarjetas de memoria de PS2. Está diseñada para usuarios que trabajan con firmware, homebrew y archivos SFO en sus sistemas Windows.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "2bkpxz",
+        "readmeLength": 2625
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:06:27.234Z"
+    },
     "1490552553": {
       "id": 1490552553,
       "fullName": "oliverdoesshid/browser3ds",
@@ -10600,6 +10640,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-15T10:13:57.604Z"
+    },
+    "1492056527": {
+      "id": 1492056527,
+      "fullName": "starboard-nx/sm3dl-switch",
+      "text": "Es un proyecto de código abierto que permite ejecutar Super Mario 3D Land en consolas Nintendo Switch modificadas. Requiere instalarlo en un sistema con Atmosphère y proporcionar tu propia copia descifrada del juego en formatos como .3ds o .cia. Útil para jugadores que desean probar versiones nativas en hardware modificado.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "e9qlhu",
+        "readmeLength": 3055
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:05:18.964Z"
     },
     "1492056913": {
       "id": 1492056913,
@@ -10766,6 +10827,27 @@
       },
       "updatedAt": "2026-12-12T06:00:52.702Z"
     },
+    "1493896110": {
+      "id": 1493896110,
+      "fullName": "Unpugged/RpgPug",
+      "text": "Es una herramienta para convertir juegos creados con RPG Maker en archivos instalables para consola Nintendo 3DS. Permite transformar la carpeta de un juego en un archivo .cia, detectando automáticamente el motor, el título y los iconos, y convierte los videos para que funcionen en el sistema. Útil para desarrolladores que quieren publicar sus juegos en la consola 3DS.",
+      "detail": null,
+      "kinds": [
+        "cli"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "108cq9j",
+        "readmeLength": 7113
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:07:43.274Z"
+    },
     "1494444760": {
       "id": 1494444760,
       "fullName": "Gogo-Fogo/SlothSlot",
@@ -10927,6 +11009,69 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-15T10:15:21.808Z"
+    },
+    "1496960639": {
+      "id": 1496960639,
+      "fullName": "ughhlarpers/dub-pocket",
+      "text": "Es una aplicación para consola Nintendo 3DS que permite crear música offline. Permite dibujar líneas de bajo, grabar con el micrófono y editar cortes de la última parte de la canción para superponerlos sobre la base. Funciona en modelos originales y nuevos, aunque el soporte para las consolas originales está marcado como experimental.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1tpgpkg",
+        "readmeLength": 1622
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:05:39.811Z"
+    },
+    "1498456024": {
+      "id": 1498456024,
+      "fullName": "bryanhull/muse-for-3ds",
+      "text": "Es un cliente de chat y gadget para la consola Nintendo 3DS. Permite acceder a la aplicación Muse desde la consola con una interfaz personalizada y gestionar la conexión a través de la red local. Está diseñado para funcionar en hardware físico con firmware personalizado o en emuladores como Azahar.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1790og4",
+        "readmeLength": 13468
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:08:11.094Z"
+    },
+    "1498661606": {
+      "id": 1498661606,
+      "fullName": "YanSGod/AoT-3DS-HD-Textures",
+      "text": "Es un conjunto de texturas mejoradas para los tres juegos japoneses de Attack on Titan en Nintendo 3DS, diseñados para usarse en emuladores Citra, Azahar y Android. Permite reemplazar los gráficos originales de personajes, titanes y entornos con versiones de alta resolución sin modificar los archivos del juego. Útil para jugadores que quieren mejorar la calidad visual en sus emuladores de consola portátil.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1b7amk7",
+        "readmeLength": 1578
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-16T06:06:01.853Z"
     }
   }
 }

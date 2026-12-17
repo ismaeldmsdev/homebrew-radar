@@ -2921,15 +2921,15 @@
     "627024850": {
       "id": 627024850,
       "fullName": "OpenAdaptAI/OpenAdapt",
-      "text": "Es una herramienta para programadores que permite compilar, verificar y reparar automáticamente agentes de IA que interactúan con interfaces gráficas. Permite añadir comprobaciones antes de hacer clic, recargar páginas y generar recibidos firmados con Ed25519 para garantizar la fiabilidad de cada acción. Útil para automatizar tareas en escritorio o navegador sin errores silenciosos.",
+      "text": "OpenAdapt es una herramienta de código abierto en Python para automatizar tareas en interfaces gráficas locales. Permite verificar acciones antes de ejecutarlas, registrar comprobaciones después de cada escritura y generar recibos firmados para auditoría. Funciona integrándose con agentes en Python, Playwright o herramientas MCP sin necesidad de cuentas externas.",
       "detail": null,
       "kinds": [
         "library"
       ],
       "origin": "llm",
       "basis": {
-        "description": "1exx1ch",
-        "readmeLength": 6428
+        "description": "1dxewqb",
+        "readmeLength": 9403
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -2937,7 +2937,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-11-25T21:58:16.339Z"
+      "updatedAt": "2026-12-17T06:04:55.753Z"
     },
     "627369610": {
       "id": 627369610,
@@ -7911,6 +7911,27 @@
       },
       "updatedAt": "2026-11-29T20:44:48.611Z"
     },
+    "1461111718": {
+      "id": 1461111718,
+      "fullName": "GuyShtainer/libazahar-py",
+      "text": "Es una biblioteca en Python que permite ejecutar pruebas automatizadas del núcleo de emulación Azahar para la consola 3DS. Permite ejecutar múltiples copias simultáneas, capturar pantallas, guardar partidas y leer la memoria del invitado sin mostrar ventanas. Está diseñada para desarrolladores que necesitan probar software propio (homebrew) en entornos Windows x64 o macOS arm64, aunque no funciona en Linux ni en consolas con ventanas.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1jwv9zt",
+        "readmeLength": 7123
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T06:04:05.264Z"
+    },
     "1461374590": {
       "id": 1461374590,
       "fullName": "ThoraldM/chiaki-ng-ps3",
@@ -11200,6 +11221,25 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-16T21:15:33.206Z"
+    },
+    "1500135715": {
+      "id": 1500135715,
+      "fullName": "LeoTwiliErT7/Maxwells-Puzzling-Demon-3DS-Showcase",
+      "text": "Es un proyecto de desarrollo personal que muestra el progreso de un intento de portar un juego para la consola New Nintendo 3DS. Permite revisar cómo se han completado 47 niveles en el ordenador y documenta la falta de audio y la necesidad de pruebas en consola. Útil para ver el avance de un trabajo no oficial sin ofrecer descargas de juegos ni archivos instalables.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "27kb7j",
+        "readmeLength": 1104
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T06:04:32.278Z"
     }
   }
 }

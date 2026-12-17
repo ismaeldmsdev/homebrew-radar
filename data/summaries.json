@@ -2723,7 +2723,7 @@
     "530567234": {
       "id": 530567234,
       "fullName": "rafsoh/dimeApp",
-      "text": "Dime es una aplicación gratuita para gestionar finanzas personales diseñada siguiendo las pautas de diseño de iOS. Permite crear presupuestos por categorías, establecer gastos recurrentes con marcos de tiempo personalizados y sincronizar tus datos entre dispositivos mediante iCloud. Además, incluye autenticación biométrica para proteger la información y ofrece temas nocturnos y widgets informativos en la pantalla de bloqueo.",
+      "text": "Dime es una aplicación gratuita para gestionar finanzas personales siguiendo las directrices de diseño de iOS. Permite crear presupuestos por categorías, establecer gastos recurrentes con marcos de tiempo personalizados y sincronizar datos entre dispositivos mediante iCloud. También incluye autenticación biométrica y una función de reloj inteligente para ver transacciones recientes.",
       "detail": null,
       "kinds": [
         "app"
@@ -2731,7 +2731,7 @@
       "origin": "llm",
       "basis": {
         "description": "viynql",
-        "readmeLength": 7387
+        "readmeLength": 11112
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -2739,7 +2739,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-01T02:31:14.232Z"
+      "updatedAt": "2026-12-17T18:06:04.024Z"
     },
     "535751429": {
       "id": 535751429,
@@ -3838,18 +3838,23 @@
     "875146326": {
       "id": 875146326,
       "fullName": "Portabase/portabase",
-      "text": "Es una herramienta para hacer y restaurar copias de seguridad de bases de datos como PostgreSQL, MySQL, MariaDB, SQLite, MongoDB o Redis, además de archivos y volúmenes de Docker. Se gestiona desde una web que instalas en tu propio servidor. Útil para quien administra servidores y quiere centralizar sus copias.",
-      "detail": "Se instala con Docker, Docker Compose, Unraid o Kubernetes y trabaja junto a unos agentes que realizan las operaciones.",
+      "text": "Portabase es una herramienta para gestionar copias de seguridad y restauración de bases de datos. Permite realizar estas operaciones de forma segura e integrada con agentes Portabase, soportando múltiples sistemas como PostgreSQL, MySQL, MongoDB y Docker. Es útil para desarrolladores y administradores que necesitan mantener sus datos protegidos en entornos complejos.",
+      "detail": null,
       "kinds": [
-        "selfhosted",
-        "config"
+        "selfhosted"
       ],
-      "origin": "curated",
+      "origin": "llm",
       "basis": {
-        "description": "14kwuaf",
-        "readmeLength": 1855
+        "description": "1dizym5",
+        "readmeLength": 1897
       },
-      "updatedAt": "2026-11-19T08:24:51.773Z"
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:05:42.651Z"
     },
     "880172668": {
       "id": 880172668,
@@ -5344,6 +5349,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-11-20T08:32:15.337Z"
+    },
+    "1285491210": {
+      "id": 1285491210,
+      "fullName": "loststreamtackle/Nintendo-3DS-Emulator-Setup",
+      "text": "Es una página de descarga y guía de instalación para el Nintendo 3DS Emulator en Windows 10 y 11. Permite obtener el instalador, ejecutarlo como administrador y completar la activación necesaria para usar el emulador en el ordenador. Útil para usuarios que quieren jugar en PC sin tener la consola original.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1358e7f",
+        "readmeLength": 593
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:04:37.748Z"
     },
     "1287234459": {
       "id": 1287234459,
@@ -7570,6 +7596,27 @@
       },
       "updatedAt": "2026-11-25T21:54:04.831Z"
     },
+    "1453417059": {
+      "id": 1453417059,
+      "fullName": "Alexispher/pocketport-anything",
+      "text": "Es un framework de código abierto en Python diseñado para adaptar juegos a la consola Nintendo 3DS. Permite investigar, adaptar y optimizar juegos, además de ejecutar pruebas de rendimiento y validación de funcionamiento. Está pensado para desarrolladores que buscan portar juegos a esta plataforma específica.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1gryods",
+        "readmeLength": 36900
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:04:22.287Z"
+    },
     "1453471566": {
       "id": 1453471566,
       "fullName": "HFYKratos/3ds2apple",
@@ -9353,6 +9400,27 @@
       },
       "updatedAt": "2026-12-05T08:06:54.592Z"
     },
+    "1475992678": {
+      "id": 1475992678,
+      "fullName": "KaliLugu/hbmenu-plus",
+      "text": "Es una versión reescrita en Rust del lanzador de juegos Homebrew para la consola Nintendo 3DS. Permite navegar por archivos, gestionar favoritos, cargar temas personalizados y usar cargadores externos como Rosalina o Hax 2.x. También incluye soporte para redes locales y actualizaciones automáticas de temas.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1y3uc94",
+        "readmeLength": 5888
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:02:14.497Z"
+    },
     "1476126935": {
       "id": 1476126935,
       "fullName": "MicheleYin/apricot-native",
@@ -10189,13 +10257,15 @@
     "1486034091": {
       "id": 1486034091,
       "fullName": "sansy02/azahar-fold3ds",
-      "text": "Es un emulador de Nintendo 3DS diseñado para dispositivos Android plegables como el Samsung Galaxy Z Fold7. Permite ejecutar juegos en formato .3ds, .z3ds o .cia con soporte para decryption y descarga de archivos oficiales, además de simular la apariencia física de diferentes consolas con botones táctiles y vibración. Está basado en Azahar RF y AzaharPlus.",
+      "text": "Es un emulador de Nintendo 3DS diseñado específicamente para dispositivos Android plegables como el Samsung Galaxy Z Fold7. Permite ejecutar juegos en formatos como .3ds, .z3ds y .cia, ofreciendo una interfaz de sistema en chino nativo con efectos visuales y táctiles personalizados. Está basado en Azahar RF y AzaharPlus, y se centra en la simulación de hardware y la experiencia de usuario en pantallas flexibles.",
       "detail": null,
-      "kinds": [],
+      "kinds": [
+        "app"
+      ],
       "origin": "llm",
       "basis": {
         "description": "hdlgo2",
-        "readmeLength": 1632
+        "readmeLength": 3133
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -10203,7 +10273,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-07T08:36:59.897Z"
+      "updatedAt": "2026-12-17T18:06:50.760Z"
     },
     "1486081564": {
       "id": 1486081564,
@@ -11182,6 +11252,28 @@
       },
       "updatedAt": "2026-12-16T06:06:01.853Z"
     },
+    "1498867413": {
+      "id": 1498867413,
+      "fullName": "mujingaesther08-dev/Citra-MUTANDA-Edition.",
+      "text": "Es un proyecto experimental que busca adaptar un emulador de Nintendo 3DS a dispositivos Android antiguos como la tablet MUTANDA. Actualmente está en fase de preparación y no cuenta con una aplicación funcional disponible para descargar. Faltan datos sobre el estado técnico final y la compatibilidad confirmada con los juegos específicos mencionados.",
+      "detail": null,
+      "kinds": [
+        "experimental"
+      ],
+      "origin": "llm",
+      "limited": true,
+      "basis": {
+        "description": "1nf529s",
+        "readmeLength": 1598
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:04:57.642Z"
+    },
     "1499659408": {
       "id": 1499659408,
       "fullName": "Henriquehnnm/Epiphyllum_Neo",
@@ -11240,6 +11332,48 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-17T06:04:32.278Z"
+    },
+    "1500607080": {
+      "id": 1500607080,
+      "fullName": "ColtinDS/DS-Download-Play-Sender-Generator-ESP-32S3",
+      "text": "Es una herramienta para construir emuladores en ESP32-S3 que ejecutan programas de Nintendo DS. Permite generar imágenes de firmware combinando un archivo de descarga, un BIOS de GBA y un programa .nds seleccionado por el usuario. Útil para desarrolladores que quieren crear hardware personalizado en Windows.",
+      "detail": null,
+      "kinds": [
+        "config"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1f7j8k6",
+        "readmeLength": 5205
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:03:41.803Z"
+    },
+    "1500908791": {
+      "id": 1500908791,
+      "fullName": "quatric/libdsupdate",
+      "text": "Es una biblioteca escrita en C diseñada para desarrolladores de aplicaciones para consola Nintendo DS y DSi. Permite verificar si existe una versión más reciente de una aplicación específica en GitHub y comparar sus números de versión. Útil para integrar la actualización automática en proyectos que utilizan el entorno de desarrollo BlocksDS.",
+      "detail": null,
+      "kinds": [
+        "library"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "t2h156",
+        "readmeLength": 1644
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-17T18:04:01.161Z"
     }
   }
 }

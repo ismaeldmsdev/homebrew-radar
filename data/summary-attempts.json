@@ -167,7 +167,7 @@
         "readmeLength": 1570
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-11-27T08:47:53.853Z",
+      "at": "2026-12-17T18:02:54.725Z",
       "problems": [
         "Menciona «código abierto» pero la documentación no lo respalda.",
         "Con documentación escasa el texto debe decir que faltan datos."
@@ -177,10 +177,10 @@
       "fullName": "KakarottoCake/Riftwii",
       "basis": {
         "description": "74jg8k",
-        "readmeLength": 13810
+        "readmeLength": 7158
       },
       "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
-      "at": "2026-12-03T15:12:10.240Z",
+      "at": "2026-12-17T18:01:49.223Z",
       "problems": [
         "No menciona la plataforma principal que indica la descripción del autor."
       ]

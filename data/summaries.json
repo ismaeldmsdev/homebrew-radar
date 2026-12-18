@@ -1106,6 +1106,27 @@
       },
       "updatedAt": "2026-11-19T08:28:38.807Z"
     },
+    "131286494": {
+      "id": 131286494,
+      "fullName": "flyinghead/flycast",
+      "text": "Flycast es un emulador multiplataforma para consolas Sega como Dreamcast, Naomi y Atomiswave. Permite jugar títulos de estas máquinas en sistemas modernos como Windows, macOS, Linux, Android y Xbox One/Series mediante instalaciones específicas para cada dispositivo. Se basa en el código reicast y ofrece versiones estables, de desarrollo y experimentales.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1oe53ee",
+        "readmeLength": 1947
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-18T05:35:06.905Z"
+    },
     "131679443": {
       "id": 131679443,
       "fullName": "libretro/ludo",
@@ -6701,6 +6722,27 @@
       },
       "updatedAt": "2026-11-28T20:19:31.097Z"
     },
+    "1424165249": {
+      "id": 1424165249,
+      "fullName": "venomshine/Cloud3DS",
+      "text": "Es una aplicación para gestionar la tarjeta SD de una consola Nintendo 3DS desde un móvil o PC. Permite escanear un código QR para acceder a la consola sin cables y navegar por los archivos directamente desde el navegador. Útil para usuarios que tienen una 3DS, 2DS, New 3DS o New 2DS y quieren acceder a sus datos desde otros dispositivos en la misma red Wi-Fi.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "uq64lb",
+        "readmeLength": 13783
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-18T05:36:03.651Z"
+    },
     "1425852533": {
       "id": 1425852533,
       "fullName": "ricowp81/SalsaDS",
@@ -7596,6 +7638,25 @@
       },
       "updatedAt": "2026-11-25T21:54:04.831Z"
     },
+    "1453274123": {
+      "id": 1453274123,
+      "fullName": "estyseesghosts/coffeepot",
+      "text": "Es una enciclopedia técnica que explica cómo funcionan las consolas Nintendo 3DS, Switch y Switch 2 para ayudar a programar aplicaciones propias. Permite consultar guías detalladas sobre hardware, sistemas operativos y herramientas de desarrollo, además de ver ejemplos de código y pruebas de rendimiento. Es útil para desarrolladores que quieren crear juegos o programas para estas máquinas.",
+      "detail": null,
+      "kinds": [],
+      "origin": "llm",
+      "basis": {
+        "description": "w6einb",
+        "readmeLength": 1713
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-18T05:37:42.887Z"
+    },
     "1453417059": {
       "id": 1453417059,
       "fullName": "Alexispher/pocketport-anything",
@@ -7620,15 +7681,15 @@
     "1453471566": {
       "id": 1453471566,
       "fullName": "HFYKratos/3ds2apple",
-      "text": "3ds2apple es una herramienta para convertir tus propios juegos de Nintendo 3DS en código ARM64 nativo y ejecutarlos en iPhone o iPad. Permite importar ROMs descifradas para que un lanzador en Windows, macOS o Linux compile el juego y lo instale en el dispositivo usando tu cuenta Apple. Útil para jugadores que quieren ejecutar sus juegos sin emulación tradicional.",
+      "text": "3ds2apple es una herramienta para convertir juegos de Nintendo 3DS en código ARM64 nativo para ejecutarse en iPhone y iPad. Permite importar ROMs descifradas que el usuario posee, compilarlas con LLVM o Apple clang y ejecutarlas directamente mediante el runtime Zakuro HLE y Metal, sin emulación ni intérprete. Útil para jugadores que quieren jugar sus propios juegos en dispositivos iOS sin usar emuladores tradicionales.",
       "detail": null,
       "kinds": [
-        "app"
+        "config"
       ],
       "origin": "llm",
       "basis": {
         "description": "o44qs1",
-        "readmeLength": 75805
+        "readmeLength": 6183
       },
       "generator": {
         "model": "Qwen3.5-4B (Q4_K_M)",
@@ -7636,7 +7697,7 @@
         "llamaCpp": "b12532",
         "promptVersion": "2026-11-19.3"
       },
-      "updatedAt": "2026-12-03T15:15:28.408Z"
+      "updatedAt": "2026-12-18T05:38:13.684Z"
     },
     "1453857537": {
       "id": 1453857537,
@@ -9941,6 +10002,27 @@
       },
       "updatedAt": "2026-12-12T06:00:22.294Z"
     },
+    "1483705702": {
+      "id": 1483705702,
+      "fullName": "Olmectron/3ds-nx",
+      "text": "Es un proyecto que convierte tus propios juegos de Nintendo 3DS en aplicaciones nativas para consola Switch mediante recompilación estática. Permite gestionar texturas, parches de código y trucos desde una ventana unificada en Windows, Linux o macOS experimental, enviándolos a la consola sin necesidad de reconstruir el juego. Útil para usuarios que poseen sus propios juegos y quieren ejecutarlos en Switch sin usar emuladores.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "1u1cg5o",
+        "readmeLength": 9081
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-18T05:35:33.968Z"
+    },
     "1483811702": {
       "id": 1483811702,
       "fullName": "DarknessMetal7/Tomodachi-Life-Save-Editor-V3",
@@ -11374,6 +11456,27 @@
         "promptVersion": "2026-11-19.3"
       },
       "updatedAt": "2026-12-17T18:04:01.161Z"
+    },
+    "1501524756": {
+      "id": 1501524756,
+      "fullName": "DapperMickie/T3DS",
+      "text": "Es un cliente nativo para consola Nintendo 3DS que permite usar T3 Code a través de Tailscale. Permite navegar por proyectos, iniciar hilos de conversación y enviar mensajes utilizando la pantalla táctil y el controlador de la consola. Útil para programadores que desean trabajar en la consola sin necesidad de puente en Python.",
+      "detail": null,
+      "kinds": [
+        "app"
+      ],
+      "origin": "llm",
+      "basis": {
+        "description": "rzvtx6",
+        "readmeLength": 4961
+      },
+      "generator": {
+        "model": "Qwen3.5-4B (Q4_K_M)",
+        "file": "Qwen3.5-4B-Q4_K_M.gguf",
+        "llamaCpp": "b12532",
+        "promptVersion": "2026-11-19.3"
+      },
+      "updatedAt": "2026-12-18T05:37:22.501Z"
     }
   }
 }

@@ -448,6 +448,18 @@
         "No menciona la plataforma principal que indica la descripción del autor."
       ]
     },
+    "1482236765": {
+      "fullName": "Nikita56792/acnh-wiiu-recomp",
+      "basis": {
+        "description": "1acpok1",
+        "readmeLength": 16324
+      },
+      "generator": "Qwen3.5-4B (Q4_K_M)|b12532|2026-11-19.3",
+      "at": "2026-12-18T05:36:58.343Z",
+      "problems": [
+        "Menciona «código abierto» pero la documentación no lo respalda."
+      ]
+    },
     "1482469917": {
       "fullName": "bukovinianforest/DarkSouls3DS",
       "basis": {
